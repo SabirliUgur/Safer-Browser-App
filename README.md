@@ -1,0 +1,1 @@
+# Səfər Browser — Android Releases
