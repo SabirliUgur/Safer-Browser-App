@@ -2,7 +2,7 @@
 
 Məxfilik yönümlü, GeckoView mühərrikli, daxili reklam bloklayıcılı və biometrik şifrə anbarlı Android brauzeri.
 
-## Son Versiya: **v0.1.3.4** (2026-12-14)
-- **Yeniliklər:** Tam Zümrüd dizayn yeniləməsi (Açıq və AMOLED Qaranlıq tema), bütün səhifə və konturlu ikonların yenilənməsi, sağdan açılan popover menyu, redaktə edilə bilən real veb qısayolları və yeni Parametrlər mərkəzi.
-- **Birbaşa Endirmə:** [Safer-v0.1.3.4.apk](https://github.com/SabirliUgur/Safer-Browser-App/releases/download/v0.1.3.4/Safer-v0.1.3.4.apk)
+## Son Versiya: **v0.1.3.5** (2026-12-14)
+- **Yeniliklər:** Klaviatura alt mesaj qutusunu örtməsi düzəldildi (Instagram DM, X Chat/Grok), YouTube tam ekran video və avtomatik üfüqi dönmə əlavə edildi, sistem şrift miqyası dəstəyi aktivləşdirildi.
+- **Birbaşa Endirmə:** [Safer-v0.1.3.5.apk](https://github.com/SabirliUgur/Safer-Browser-App/releases/download/v0.1.3.5/Safer-v0.1.3.5.apk)
 - **Bütün Buraxılışlar və Dəyişikliklər:** [Releases](https://github.com/SabirliUgur/Safer-Browser-App/releases) · [CHANGELOG.md](./CHANGELOG.md)
