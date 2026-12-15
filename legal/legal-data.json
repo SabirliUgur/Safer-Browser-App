@@ -1,0 +1,78 @@
+﻿{
+  "tos": {
+    "az": {
+      "title": "Səfər Brauzer — İstifadə Şərtləri",
+      "updated": "Son yenilənmə: 15.12.2026 | Versiya 1.0",
+      "sections": [
+        {
+          "heading": "1. Şərtlərin Qəbulu",
+          "body": "Səfər Brauzer tətbiqini quraşdırmaqla və ya istifadə etməklə bu şərtləri qəbul etmiş olursunuz."
+        },
+        {
+          "heading": "2. İstifadə Məhdudiyyətləri",
+          "body": "Tətbiq yalnız şəxsi və qeyri-kommersiya məqsədləri üçün təqdim olunur. APK paketinin icazəsiz dəyişdirilməsi və yayılması qadağandır."
+        },
+        {
+          "heading": "3. Məsuliyyətdən İmtina",
+          "body": "Üçüncü tərəf veb-saytlarının məzmununa, .xpi genişlənmələrinə və məlumat xarakterli maliyyə/xəbər göstəricilərinə görə tərtibatçı məsuliyyət daşımır."
+        }
+      ]
+    },
+    "en": {
+      "title": "Safer Browser — Terms of Service",
+      "updated": "Last updated: 2026-12-15 | Version 1.0",
+      "sections": [
+        {
+          "heading": "1. Acceptance of Terms",
+          "body": "By installing or using Safer Browser, you agree to these Terms of Service."
+        },
+        {
+          "heading": "2. License & Restrictions",
+          "body": "The application is licensed for personal, non-commercial use. Unauthorized modification or redistribution of the APK is prohibited."
+        },
+        {
+          "heading": "3. Disclaimer",
+          "body": "The developer is not responsible for third-party website content, user-installed .xpi extensions, or informational news and financial market feeds."
+        }
+      ]
+    }
+  },
+  "privacy": {
+    "az": {
+      "title": "Səfər Brauzer — Məxfilik Siyasəti",
+      "updated": "Son yenilənmə: 15.12.2026 | Versiya 1.0",
+      "sections": [
+        {
+          "heading": "1. Lokal Məlumat Prinsipi",
+          "body": "Səfər Brauzer istifadəçi hesabı tələb etmir. Tarama tarixçəsi, əlfəcinlər və kukilər yalnız cihazınızın lokal yaddaşında saxlanılır."
+        },
+        {
+          "heading": "2. Təhlükəsizlik və Şifrələmə",
+          "body": "Yadda saxlanılan şifrələr Android Keystore vasitəsilə qorunur. Biometrik doğrulama sistem səviyyəsində icra olunur və tərtibatçıya ötürülmür."
+        },
+        {
+          "heading": "3. Şəbəkə Sorğuları",
+          "body": "Tətbiq yalnız ziyarət etdiyiniz saytlara, GitHub Releases yeniləmə yoxlanışına və aktivləşdirilmiş xəbər/maliyyə məlumat mənbələrinə sorğu göndərir."
+        }
+      ]
+    },
+    "en": {
+      "title": "Safer Browser — Privacy Policy",
+      "updated": "Last updated: 2026-12-15 | Version 1.0",
+      "sections": [
+        {
+          "heading": "1. Local-First Data",
+          "body": "Safer Browser requires no user account. Browsing history, bookmarks, and cookies remain stored locally on your device."
+        },
+        {
+          "heading": "2. Security & Encryption",
+          "body": "Saved credentials are encrypted via Android Keystore. Biometric authentication is handled by Android OS and never leaves your device."
+        },
+        {
+          "heading": "3. Network Requests",
+          "body": "Network connections are made strictly to websites you visit, GitHub Releases for update checks, and enabled news or market data feeds."
+        }
+      ]
+    }
+  }
+}
