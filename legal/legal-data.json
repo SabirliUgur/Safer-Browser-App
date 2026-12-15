@@ -1,101 +1,618 @@
-﻿{
-  "tos": {
+{
+  "version": "1.0.0",
+  "lastUpdated": "2026-12-15",
+  "languages": {
     "az": {
-      "title": "Səfər Brauzer — İstifadə Şərtləri",
-      "updated": "Son yenilənmə: 15.12.2026 | Versiya 1.0",
-      "sections": [
-        { "heading": "1. Şərtlərin Qəbulu", "body": "Səfər Brauzer tətbiqini quraşdırmaqla və ya istifadə etməklə bu İstifadə Şərtlərini qəbul etmiş olursunuz." },
-        { "heading": "2. İstifadə Lisenziyası", "body": "Tətbiq şəxsi və qeyri-kommersiya məqsədləri üçün təqdim olunur. APK paketinin icazəsiz dəyişdirilməsi və rəsmi GitHub buraxılışından kənar mənbələrdə yenidən yayılması qadağandır." },
-        { "heading": "3. Üçüncü Tərəf Saytları və Genişlənmələr", "body": "Brauzer vasitəsilə açılan veb-saytların məzmununa və istifadəçinin quraşdırdığı .xpi genişlənmələrinə görə tərtibatçı məsuliyyət daşımır." },
-        { "heading": "4. Xəbər və Maliyyə Məlumatları", "body": "Ana ekrandakı xəbər lenti və FinTrack bazar göstəriciləri yalnız məlumat xarakteri daşıyır, investisiya və ya maliyyə məsləhəti hesab edilmir." }
-      ]
+      "tos": {
+        "title": "İstifadə Şərtləri",
+        "lastUpdated": "Son yenilənmə: 15 Dekabr 2026",
+        "summary": "Səfər Brauzerdən istifadə etməklə aşağıdakı şərtləri qəbul etmiş olursunuz.",
+        "sections": [
+          {
+            "heading": "1. Şərtlərin Qəbulu",
+            "body": "Səfər Brauzeri (bundan sonra \"Tətbiq\") cihazınızda quraşdırmaqla və ya istifadə etməklə bu İstifadə Şərtləri və Məxfilik Siyasəti ilə razılaşırsınız. Bu şərtlərlə razı deyilsinizsə, tətbiqdən istifadə etməyin."
+          },
+          {
+            "heading": "2. Məxfilik Yönümlü Mühərrik və Funksiyalar",
+            "body": "Səfər Brauzer Mozilla GeckoView mühərriki üzərində qurulub və gücləndirilmiş izləmə qoruması (ETP), Yalnız-HTTPS rejimi, Qlobal Məxfilik Nəzarəti (GPC), sessiyanın dərhal təmizlənməsi (Yandır və Sil) və yerli şifrələnmiş biometrik şifrə anbarı kimi təhlükəsizlik alətləri təqdim edir."
+          },
+          {
+            "heading": "3. İstifadəçi Məsuliyyəti və Qanuni İstifadə",
+            "body": "Tətbiqdən yalnız qüvvədə olan qanunlara uyğun məqsədlər üçün istifadə etməlisiniz. Ziyarət etdiyiniz veb saytlar, endirdiyiniz fayllar, quraşdırdığınız Firefox (.xpi) əlavələri və ya yaratdığınız UserScript skriptlərinin məzmunu və təhlükəsizliyinə görə istifadəçi özü məsuliyyət daşıyır."
+          },
+          {
+            "heading": "4. Üçüncü Tərəf Xidmətləri və Əlavələr",
+            "body": "Brauzerdə seçilən axtarış mühərrikləri (DuckDuckGo, Google, Bing, Yahoo, Yandex, Brave Search, Startpage), daxil olduğunuz veb saytlar və quraşdırdığınız xarici genişlənmələr müvafiq üçüncü tərəflərin öz şərtləri və məxfilik siyasətləri ilə tənzimlənir."
+          },
+          {
+            "heading": "5. Açıq Mənbə Komponentləri",
+            "body": "Səfər Brauzer Mozilla GeckoView (MPL-2.0) və digər açıq mənbəli kitabxanalardan istifadə edir. Müvafiq lisenziya bildirişləri tətbiq daxilində \"Açıq Mənbə Lisenziyaları\" bölməsində tam şəkildə göstərilir."
+          },
+          {
+            "heading": "6. Zəmanətdən İmtina və Məsuliyyət Məhdudiyyəti",
+            "body": "Tətbiq \"OLDUĞU KİMİ\" və \"MÖVCUD OLDUĞU KİMİ\" təqdim edilir. Qanunvericiliyin icazə verdiyi maksimum həddə tərtibatçı fasiləsiz işləmə, üçüncü tərəf saytların uyğunluğu və ya dolayı zərərlərə görə zəmanət vermir."
+          },
+          {
+            "heading": "7. Şərtlərin Yenilənməsi",
+            "body": "Bu İstifadə Şərtləri tətbiqin yeni versiyaları ilə yenilənə bilər. Yeniləmələrdən sonra tətbiqdən istifadəyə davam etməyiniz yenilənmiş şərtləri qəbul etdiyiniz anlamına gəlir."
+          }
+        ]
+      },
+      "privacy": {
+        "title": "Məxfilik Siyasəti",
+        "lastUpdated": "Son yenilənmə: 15 Dekabr 2026",
+        "summary": "Səfər Brauzer baxış tarixçənizi, axtarışlarınızı və şifrələrinizi toplamır və xarici serverlərə göndərmir.",
+        "sections": [
+          {
+            "heading": "1. Sıfır Telemetriya və Şəxsi Məlumatların Toplanmaması",
+            "body": "Səfər Brauzer baxış tarixçənizi, ziyarət etdiyiniz ünvanları, əlfəcinlərinizi, axtarış sorğularınızı və ya istifadəçi davranışınızı izləyən heç bir telemetriya və ya analitika toplamır, saxlamır və satmır."
+          },
+          {
+            "heading": "2. Cihazdaxili Lokal Saxlama",
+            "body": "Brauzer parametrləri (DataStore Preferences), baxış tarixçəsi, sayt icazələri, sürətli keçidlər və UserScript skriptləri yalnız sizin cihazınızda lokal yaddaşda saxlanılır. İstənilən vaxt \"Sessiyanı Yandır və Sil\" və ya \"Tarixçəni Təmizlə\" funksiyası ilə bütün sessiya məlumatlarını, kukiləri və keşi dərhal silə bilərsiniz."
+          },
+          {
+            "heading": "3. Gizli Rejim (Incognito) və FLAG_SECURE",
+            "body": "Gizli vərəqlər baxış tarixçəsini qeyd etmir, kukiləri təcrid edir və ekran görüntüsü ilə ekran yazılmasının qarşısını almaq üçün sistem səviyyəli FLAG_SECURE qorumasını aktivləşdirir."
+          },
+          {
+            "heading": "4. Biometrik Şifrə Anbarı",
+            "body": "Şifrə anbarında saxladığınız giriş məlumatları Android Keystore və AES-256-GCM şifrələməsi ilə qorunur, yalnız biometrik təsdiqdən (barmaq izi, üz tanıma və ya cihaz PIN-i) sonra lokal olaraq açılır və heç vaxt cihazdan kənara göndərilmir."
+          },
+          {
+            "heading": "5. Şəbəkə Sorğuları və Üçüncü Tərəf Bağlantıları",
+            "body": "Ünvan sətrində yazdığınız sorğular və ya aktivləşdirilmiş axtarış təklifləri yalnız seçdiyiniz axtarış mühərrikinə göndərilir. Tətbiq yeniləmələrini yoxlayarkən cihaz GitHub Releases API (SabirliUgur/Safer-Browser-App) üzərindən yalnız ən son buraxılış versiyasını sorğulayır."
+          },
+          {
+            "heading": "6. Cihaz İcazələri",
+            "body": "Kamera, mikrofon və məkan icazələri yalnız saytlar tərəfindən tələb edildikdə və Təhlükəsizlik Panelindən sizin verdiyiniz qərar əsasında tətbiq olunur."
+          }
+        ]
+      }
     },
     "en": {
-      "title": "Safer Browser — Terms of Service",
-      "updated": "Last updated: 2026-12-15 | Version 1.0",
-      "sections": [
-        { "heading": "1. Acceptance of Terms", "body": "By installing or using Safer Browser, you agree to these Terms of Service." },
-        { "heading": "2. License & Restrictions", "body": "The app is provided for personal, non-commercial use. Unauthorized modification or redistribution of the APK outside official GitHub releases is prohibited." },
-        { "heading": "3. Third-Party Sites & Extensions", "body": "The developer is not responsible for third-party website content or user-installed .xpi extensions." },
-        { "heading": "4. News & Financial Feeds", "body": "Home screen news feeds and FinTrack market quotes are provided for informational purposes only and do not constitute financial advice." }
-      ]
+      "tos": {
+        "title": "Terms of Service",
+        "lastUpdated": "Last updated: December 15, 2026",
+        "summary": "By using Səfər Browser, you agree to the following terms and conditions.",
+        "sections": [
+          {
+            "heading": "1. Acceptance of Terms",
+            "body": "By installing or using Səfər Browser (\"the App\"), you agree to be bound by these Terms of Service and our Privacy Policy. If you do not agree with these terms, please discontinue use of the App."
+          },
+          {
+            "heading": "2. Privacy-First Browser Engine",
+            "body": "Səfər Browser is built on Mozilla GeckoView and provides privacy and security tools including Enhanced Tracking Protection (ETP Strict), HTTPS-Only mode, Global Privacy Control (GPC), instant session wipe (Burn Session), and a local encrypted Biometric Credential Vault."
+          },
+          {
+            "heading": "3. Acceptable Use & User Responsibility",
+            "body": "You agree to use the App only for lawful purposes. You are solely responsible for the websites you visit, files you download, third-party Firefox (.xpi) add-ons you install, and custom UserScripts you run."
+          },
+          {
+            "heading": "4. Third-Party Websites & Services",
+            "body": "Selected search engines (DuckDuckGo, Google, Bing, Yahoo, Yandex, Brave Search, Startpage), external websites, and third-party extensions operate independently and are governed by their own terms and privacy policies."
+          },
+          {
+            "heading": "5. Open Source Software",
+            "body": "Səfər Browser incorporates open-source components such as Mozilla GeckoView (MPL-2.0) and Android Jetpack libraries. Full attributions and license texts are available inside the App under Open Source Licenses."
+          },
+          {
+            "heading": "6. Disclaimer of Warranties & Limitation of Liability",
+            "body": "The App is provided \"AS IS\" and \"AS AVAILABLE\" without warranties of any kind. To the maximum extent permitted by applicable law, the developer is not liable for indirect, incidental, or consequential damages resulting from use of the App."
+          },
+          {
+            "heading": "7. Changes to These Terms",
+            "body": "These Terms of Service may be updated alongside new releases of the App. Continued use after updates takes effect constitutes acceptance of the revised terms."
+          }
+        ]
+      },
+      "privacy": {
+        "title": "Privacy Policy",
+        "lastUpdated": "Last updated: December 15, 2026",
+        "summary": "Səfər Browser does not collect, track, or transmit your browsing history, searches, or passwords to developer servers.",
+        "sections": [
+          {
+            "heading": "1. Zero Telemetry & No Personal Data Collection",
+            "body": "Səfər Browser does not collect, sell, or upload browsing history, visited URLs, search queries, bookmarks, or behavioral analytics to any developer-controlled servers."
+          },
+          {
+            "heading": "2. On-Device Local Storage",
+            "body": "Preferences (DataStore), browsing history, per-site permissions, quick shortcuts, and UserScripts are stored strictly on your device. You can wipe cookies, cache, site storage, and browsing history at any time using Burn & Wipe Session or Clear History."
+          },
+          {
+            "heading": "3. Incognito Mode & FLAG_SECURE",
+            "body": "Incognito tabs do not record browsing history, isolate site cookies, and enforce Android's FLAG_SECURE screen protection to block screenshots and screen recording while active."
+          },
+          {
+            "heading": "4. Biometric Credential Vault",
+            "body": "Saved logins in Səfər Vault are encrypted on-device using Android Keystore and AES-256-GCM. Credentials can only be decrypted locally after biometric or device credential authentication and never leave your device."
+          },
+          {
+            "heading": "5. Network Connections & Search Providers",
+            "body": "Search queries and optional search suggestions are sent only to the search engine you select. When checking for app updates, Səfər queries the public GitHub Releases endpoint (SabirliUgur/Safer-Browser-App) solely to check version availability."
+          },
+          {
+            "heading": "6. Device Permissions",
+            "body": "Camera, microphone, and location permissions are requested only when a website requires them and are governed by your explicit per-site settings in the Security Dashboard."
+          }
+        ]
+      }
     },
     "tr": {
-      "title": "Səfər Tarayıcı — Kullanım Koşulları",
-      "updated": "Son güncelleme: 15.12.2026 | Sürüm 1.0",
-      "sections": [
-        { "heading": "1. Koşulların Kabulü", "body": "Səfər Tarayıcı uygulamasını yükleyerek veya kullanarak bu Kullanım Koşullarını kabul etmiş olursunuz." },
-        { "heading": "2. Kullanım Lisansı", "body": "Uygulama kişisel ve ticari olmayan kullanım içindir. APK paketinin izinsiz değiştirilmesi ve resmi GitHub sürümleri dışında dağıtılması yasaktır." },
-        { "heading": "3. Üçüncü Taraf Siteler ve Eklentiler", "body": "Ziyaret edilen web sitelerinin içeriğinden ve kullanıcının yüklediği .xpi eklentilerinden geliştirici sorumlu değildir." },
-        { "heading": "4. Haber ve Finans Verileri", "body": "Ana ekrandaki haber akışı ve FinTrack piyasa verileri yalnızca bilgilendirme amaçlıdır, yatırım tavsiyesi niteliği taşımaz." }
-      ]
-    },
-    "ru": {
-      "title": "Браузер Səfər — Условия использования",
-      "updated": "Обновлено: 15.12.2026 | Версия 1.0",
-      "sections": [
-        { "heading": "1. Принятие условий", "body": "Устанавливая или используя браузер Səfər, вы соглашаетесь с настоящими Условиями использования." },
-        { "heading": "2. Лицензия и ограничения", "body": "Приложение предоставляется для личного некоммерческого использования. Несанкционированное изменение и распространение APK вне официальных релизов GitHub запрещено." },
-        { "heading": "3. Сторонние сайты и расширения", "body": "Разработчик не несет ответственности за содержимое сторонних сайтов и установленные пользователем расширения .xpi." },
-        { "heading": "4. Новости и финансовые данные", "body": "Лента новостей и рыночные котировки FinTrack носят исключительно информационный характер и не являются финансовой рекомендацией." }
-      ]
+      "tos": {
+        "title": "Kullanım Şartları",
+        "lastUpdated": "Son güncelleme: 15 Aralık 2026",
+        "summary": "Səfər Tarayıcıyı kullanarak aşağıdaki şartları kabul etmiş olursunuz.",
+        "sections": [
+          {
+            "heading": "1. Şartların Kabulü",
+            "body": "Səfər Tarayıcıyı (\"Uygulama\") yükleyerek veya kullanarak bu Kullanım Şartlarını ve Gizlilik Politikasını kabul etmiş sayılırsınız. Şartları kabul etmiyorsanız lütfen uygulamayı kullanmayın."
+          },
+          {
+            "heading": "2. Gizlilik Odaklı Tarayıcı Altyapısı",
+            "body": "Səfər Tarayıcı, Mozilla GeckoView motoru üzerine inşa edilmiştir ve Gelişmiş İzlenme Koruması (ETP), Yalnızca HTTPS modu, Küresel Gizlilik Kontrolü (GPC), tek dokunuşla oturum silme ve yerel şifreli Biyometrik Şifre Kasası gibi araçlar sunar."
+          },
+          {
+            "heading": "3. Kullanıcı Sorumluluğu",
+            "body": "Uygulamayı yalnızca yürürlükteki yasalara uygun şekilde kullanmalısınız. Ziyaret ettiğiniz web siteleri, indirdiğiniz dosyalar, yüklediğiniz Firefox (.xpi) eklentileri ve özel UserScript betiklerinin güvenliği ve içeriğinden kullanıcı sorumludur."
+          },
+          {
+            "heading": "4. Üçüncü Taraf Hizmetler",
+            "body": "Seçtiğiniz arama motorları (DuckDuckGo, Google, Bing, Yahoo, Yandex, Brave Search, Startpage), ziyaret edilen web siteleri ve harici eklentiler kendi şartları ve gizlilik politikalarına tabidir."
+          },
+          {
+            "heading": "5. Açık Kaynak Bileşenler",
+            "body": "Səfər Tarayıcı, Mozilla GeckoView (MPL-2.0) ve Android Jetpack kütüphaneleri dahil açık kaynaklı yazılımlar içerir. İlgili lisans bildirimleri uygulama içindeki Açık Kaynak Lisansları bölümünde yer alır."
+          },
+          {
+            "heading": "6. Garanti Reddi ve Sorumluluk Sınırı",
+            "body": "Uygulama \"OLDUĞU GİBİ\" sunulmaktadır. Uygulanabilir hukukun izin verdiği azami ölçüde geliştirici, kesintisiz çalışma veya dolaylı zararlardan sorumlu tutulamaz."
+          },
+          {
+            "heading": "7. Şartlardaki Değişiklikler",
+            "body": "Bu şartlar yeni uygulama sürümleriyle güncellenebilir. Güncellemeden sonra uygulamayı kullanmaya devam etmeniz yeni şartları kabul ettiğiniz anlamına gelir."
+          }
+        ]
+      },
+      "privacy": {
+        "title": "Gizlilik Politikası",
+        "lastUpdated": "Son güncelleme: 15 Aralık 2026",
+        "summary": "Səfər Tarayıcı tarama geçmişinizi, aramalarınızı veya şifrelerinizi toplamaz ve harici sunuculara göndermez.",
+        "sections": [
+          {
+            "heading": "1. Sıfır Telemetri ve Veri Toplamama",
+            "body": "Səfər Tarayıcı; tarama geçmişinizi, ziyaret ettiğiniz adresleri, arama sorgularınızı veya kullanım alışkanlıklarınızı geliştirici sunucularına aktarmaz, saklamaz ve üçüncü taraflara satmaz."
+          },
+          {
+            "heading": "2. Cihaz İçi Yerel Depolama",
+            "body": "Tercihler (DataStore), tarama geçmişi, site izinleri, hızlı kısayollar ve UserScript betikleri yalnızca cihazınızda yerel olarak saklanır. Çerezleri, önbelleği ve geçmişi istediğiniz zaman tek dokunuşla tamamen silebilirsiniz."
+          },
+          {
+            "heading": "3. Gizli Mod ve FLAG_SECURE",
+            "body": "Gizli sekmeler geçmiş tutmaz, site çerezlerini izole eder ve aktifken ekran görüntüsü ile ekran kaydını engellemek için sistem düzeyinde FLAG_SECURE korumasını etkinleştirir."
+          },
+          {
+            "heading": "4. Biyometrik Şifre Kasası",
+            "body": "Səfər Kasasına kaydedilen şifreler Android Keystore ve AES-256-GCM şifrelemesi ile korunur; yalnızca biyometrik doğrulama ile cihaz üzerinde çözülür ve asla cihaz dışına çıkarılmaz."
+          },
+          {
+            "heading": "5. Ağ Bağlantıları ve Güncelleme Denetimi",
+            "body": "Arama sorguları ve isteğe bağlı arama önerileri yalnızca seçtiğiniz arama motoruna iletilir. Uygulama güncellemesi kontrol edildiğinde yalnızca GitHub Releases API (SabirliUgur/Safer-Browser-App) üzerinden sürüm bilgisi sorgulanır."
+          },
+          {
+            "heading": "6. Cihaz İzinleri",
+            "body": "Kamera, mikrofon ve konum izinleri yalnızca web siteleri talep ettiğinde ve Güvenlik Merkezindeki site izin ayarlarınıza göre uygulanır."
+          }
+        ]
+      }
     },
     "de": {
-      "title": "Safer Browser — Nutzungsbedingungen",
-      "updated": "Stand: 15.12.2026 | Version 1.0",
-      "sections": [
-        { "heading": "1. Zustimmung zu den Bedingungen", "body": "Durch die Installation oder Nutzung von Safer Browser stimmen Sie diesen Nutzungsbedingungen zu." },
-        { "heading": "2. Nutzungslizenz", "body": "Die App wird für den persönlichen, nicht-kommerzielle Gebrauch bereitgestellt. Eine unbefugte Änderung oder Weiterverbreitung der APK außerhalb offizieller GitHub-Releases ist untersagt." },
-        { "heading": "3. Websites Dritter und Erweiterungen", "body": "Der Entwickler übernimmt keine Verantwortung für Inhalte externer Websites oder vom Nutzer installierte .xpi-Erweiterungen." },
-        { "heading": "4. Nachrichten und Finanzdaten", "body": "Nachrichten-Feeds und FinTrack-Marktdaten dienen ausschließlich Informationszwecken und stellen keine Anlageberatung dar." }
-      ]
-    }
-  },
-  "privacy": {
-    "az": {
-      "title": "Səfər Brauzer — Məxfilik Siyasəti",
-      "updated": "Son yenilənmə: 15.12.2026 | Versiya 1.0",
-      "sections": [
-        { "heading": "1. Lokal Məlumat Prinsipi", "body": "Səfər Brauzer istifadəçi hesabı tələb etmir. Baxış tarixçəsi, əlfəcinlər, açıq tablar və kukilər yalnız cihazınızın lokal yaddaşında saxlanılır." },
-        { "heading": "2. Şifrələr və Biometrik Qoruma", "body": "Yadda saxlanılan şifrələr Android Keystore vasitəsilə şifrələnir. Biometrik doğrulama birbaşa Android sistemi tərəfindən icra olunur və kənar serverlərə ötürülmür." },
-        { "heading": "3. Reklam Bloku və Şəbəkə Sorğuları", "body": "Reklam və izləyici süzgəci cihaz daxilində işləyir. Şəbəkə sorğuları yalnız ziyarət etdiyiniz saytlara, GitHub yeniləmə yoxlanışına və aktivləşdirilmiş xəbər/FinTrack mənbələrinə göndərilir." }
-      ]
+      "tos": {
+        "title": "Nutzungsbedingungen",
+        "lastUpdated": "Stand: 15. Dezember 2026",
+        "summary": "Durch die Nutzung von Səfər Browser erklären Sie sich mit den folgenden Bedingungen einverstanden.",
+        "sections": [
+          {
+            "heading": "1. Annahme der Bedingungen",
+            "body": "Mit der Installation oder Nutzung von Səfər Browser (\"die App\") stimmen Sie diesen Nutzungsbedingungen und der Datenschutzerklärung zu. Wenn Sie nicht einverstanden sind, nutzen Sie die App bitte nicht."
+          },
+          {
+            "heading": "2. Datenschutzorientierte Browser-Funktionen",
+            "body": "Səfər Browser basiert auf Mozilla GeckoView und bietet erweiterten Tracking-Schutz (ETP), Nur-HTTPS-Modus, Global Privacy Control (GPC), sofortiges Sitzungslöschen sowie einen lokal verschlüsselten biometrischen Passwort-Tresor."
+          },
+          {
+            "heading": "3. Verantwortung der Nutzer",
+            "body": "Sie verpflichten sich, die App ausschließlich im Rahmen geltender Gesetze zu nutzen. Für besuchte Websites, heruntergeladene Dateien, installierte Firefox-Erweiterungen (.xpi) und eigene UserScripts sind Sie selbst verantwortlich."
+          },
+          {
+            "heading": "4. Dienste Dritter",
+            "body": "Ausgewählte Suchmaschinen (DuckDuckGo, Google, Bing, Yahoo, Yandex, Brave Search, Startpage), externe Websites und Drittanbieter-Erweiterungen unterliegen den jeweiligen Bedingungen und Datenschutzrichtlinien ihrer Anbieter."
+          },
+          {
+            "heading": "5. Open-Source-Software",
+            "body": "Səfər Browser verwendet Open-Source-Komponenten wie Mozilla GeckoView (MPL-2.0) und Android-Jetpack-Bibliotheken. Vollständige Lizenzhinweise finden Sie im Bereich Open-Source-Lizenzen."
+          },
+          {
+            "heading": "6. Haftungsbeschränkung",
+            "body": "Die App wird \"WIE BESEHEN\" ohne ausdrückliche oder stillschweigende Gewährleistung bereitgestellt, soweit gesetzlich zulässig."
+          },
+          {
+            "heading": "7. Änderungen",
+            "body": "Diese Nutzungsbedingungen können mit künftigen App-Versionen aktualisiert werden. Die fortgesetzte Nutzung gilt als Zustimmung zu den aktualisierten Bedingungen."
+          }
+        ]
+      },
+      "privacy": {
+        "title": "Datenschutzerklärung",
+        "lastUpdated": "Stand: 15. Dezember 2026",
+        "summary": "Səfər Browser erhebt keine Telemetrie und sendet weder Ihren Verlauf noch Ihre Passwörter an Entwicklerserver.",
+        "sections": [
+          {
+            "heading": "1. Keine Telemetrie & keine Datenerfassung",
+            "body": "Səfər Browser erfasst, speichert oder verkauft keinen Browserverlauf, keine besuchten URLs, Suchanfragen oder Nutzungsstatistiken auf externen Entwicklerservern."
+          },
+          {
+            "heading": "2. Lokale Speicherung auf dem Gerät",
+            "body": "Einstellungen (DataStore), Browserverlauf, Website-Berechtigungen, Schnellzugriffe und UserScripts werden ausschließlich lokal auf Ihrem Gerät gespeichert und können jederzeit gelöscht werden."
+          },
+          {
+            "heading": "3. Inkognito-Modus & FLAG_SECURE",
+            "body": "Inkognito-Tabs speichern keinen Verlauf, isolieren Cookies und aktivieren FLAG_SECURE zum Schutz vor Screenshots und Bildschirmaufnahmen."
+          },
+          {
+            "heading": "4. Biometrischer Passwort-Tresor",
+            "body": "Im Tresor gespeicherte Zugangsdaten werden mit Android Keystore und AES-256-GCM verschlüsselt, nur nach biometrischer Authentifizierung lokal entschlüsselt und verlassen niemals das Gerät."
+          },
+          {
+            "heading": "5. Netzwerkverbindungen",
+            "body": "Suchanfragen und optionale Suchvorschläge werden nur an die von Ihnen gewählte Suchmaschine gesendet. Die Update-Prüfung fragt lediglich die GitHub-Releases-API (SabirliUgur/Safer-Browser-App) ab."
+          },
+          {
+            "heading": "6. Geräteberechtigungen",
+            "body": "Kamera-, Mikrofon- und Standortberechtigungen werden nur bei Bedarf angefordert und über Ihre Website-Einstellungen im Sicherheitscenter gesteuert."
+          }
+        ]
+      }
     },
-    "en": {
-      "title": "Safer Browser — Privacy Policy",
-      "updated": "Last updated: 2026-12-15 | Version 1.0",
-      "sections": [
-        { "heading": "1. Local-First Principle", "body": "Safer Browser requires no user account. Browsing history, bookmarks, open tabs, and cookies remain stored locally on your device." },
-        { "heading": "2. Passwords & Biometrics", "body": "Saved credentials are encrypted via Android Keystore. Biometric authentication is handled directly by Android OS and never transmitted to external servers." },
-        { "heading": "3. Ad Blocking & Network Requests", "body": "Ad and tracker filtering runs locally on your device. Network requests are sent strictly to websites you visit, GitHub update checks, and enabled news or FinTrack feeds." }
-      ]
+    "es": {
+      "tos": {
+        "title": "Términos de uso",
+        "lastUpdated": "Última actualización: 15 de diciembre de 2026",
+        "summary": "Al usar Səfər Browser, aceptas los siguientes términos y condiciones.",
+        "sections": [
+          {
+            "heading": "1. Aceptación de los términos",
+            "body": "Al instalar o utilizar Səfər Browser (\"la Aplicación\"), aceptas cumplir estos Términos de uso y la Política de privacidad. Si no estás de acuerdo, deja de utilizar la Aplicación."
+          },
+          {
+            "heading": "2. Navegador centrado en la privacidad",
+            "body": "Səfər Browser funciona con el motor Mozilla GeckoView e incluye protección antirrastreo mejorada (ETP), modo solo HTTPS, Control Global de Privacidad (GPC), borrado inmediato de sesión y bóveda biométrica cifrada local."
+          },
+          {
+            "heading": "3. Uso aceptable y responsabilidad",
+            "body": "Debes usar la Aplicación conforme a la ley vigente. Eres el único responsable de los sitios que visitas, archivos que descargas, complementos Firefox (.xpi) que instalas y scripts UserScript que ejecutas."
+          },
+          {
+            "heading": "4. Servicios de terceros",
+            "body": "Los motores de búsqueda seleccionados (DuckDuckGo, Google, Bing, Yahoo, Yandex, Brave Search, Startpage), sitios web externos y extensiones de terceros se rigen por sus propias políticas."
+          },
+          {
+            "heading": "5. Software de código abierto",
+            "body": "Səfər Browser incluye componentes de código abierto como Mozilla GeckoView (MPL-2.0) y bibliotecas Android Jetpack. Los avisos completos están disponibles en Licencias de código abierto."
+          },
+          {
+            "heading": "6. Exención de garantías y responsabilidad",
+            "body": "La Aplicación se proporciona \"TAL CUAL\" sin garantías de ningún tipo dentro de los límites permitidos por la legislación aplicable."
+          },
+          {
+            "heading": "7. Modificaciones",
+            "body": "Estos términos pueden actualizarse con nuevas versiones de la Aplicación. El uso continuado implica la aceptación de los cambios."
+          }
+        ]
+      },
+      "privacy": {
+        "title": "Política de privacidad",
+        "lastUpdated": "Última actualización: 15 de diciembre de 2026",
+        "summary": "Səfər Browser no recopila telemetría ni envía tu historial o contraseñas a servidores del desarrollador.",
+        "sections": [
+          {
+            "heading": "1. Cero telemetría y sin recopilación de datos",
+            "body": "Səfər Browser no recopila, almacena ni vende tu historial de navegación, URLs visitadas, búsquedas ni métricas de uso en servidores externos."
+          },
+          {
+            "heading": "2. Almacenamiento local en el dispositivo",
+            "body": "Las preferencias (DataStore), el historial, los permisos por sitio, los accesos rápidos y los UserScripts se guardan únicamente en tu dispositivo y pueden borrarse al instante en cualquier momento."
+          },
+          {
+            "heading": "3. Modo incógnito y FLAG_SECURE",
+            "body": "Las pestañas de incógnito no guardan historial, aíslan las cookies de terceros y activan FLAG_SECURE para impedir capturas y grabaciones de pantalla."
+          },
+          {
+            "heading": "4. Bóveda biométrica de contraseñas",
+            "body": "Las credenciales guardadas se cifran localmente mediante Android Keystore y AES-256-GCM, se descifran solo tras autenticación biométrica y nunca salen de tu dispositivo."
+          },
+          {
+            "heading": "5. Conexiones de red",
+            "body": "Las búsquedas y sugerencias opcionales se envían únicamente al buscador elegido. La comprobación de actualizaciones consulta únicamente la API pública de GitHub Releases (SabirliUgur/Safer-Browser-App)."
+          },
+          {
+            "heading": "6. Permisos del dispositivo",
+            "body": "Los permisos de cámara, micrófono y ubicación se solicitan solo cuando un sitio los requiere y se controlan desde el Centro de seguridad."
+          }
+        ]
+      }
     },
-    "tr": {
-      "title": "Səfər Tarayıcı — Gizlilik Politikası",
-      "updated": "Son güncelleme: 15.12.2026 | Sürüm 1.0",
-      "sections": [
-        { "heading": "1. Yerel Veri İlkesi", "body": "Səfər Tarayıcı kullanıcı hesabı gerektirmez. Tarama geçmişi, yer imleri, açık sekmeler ve çerezler yalnızca cihazınızın yerel depolama alanında saklanır." },
-        { "heading": "2. Şifreler ve Biyometrik Güvenlik", "body": "Kaydedilen şifreler Android Keystore ile şifrelenir. Biyometrik doğrulama doğrudan Android işletim sistemi tarafından gerçekleştirilir ve dış sunuculara aktarılmaz." },
-        { "heading": "3. Reklam Engelleme ve Ağ İstekleri", "body": "Reklam ve izleyici filtrelemesi cihaz içinde çalışır. Ağ istekleri yalnızca ziyaret ettiğiniz sitelere, GitHub güncelleme kontrolüne ve etkinleştirilen haber/FinTrack kaynaklarına gönderilir." }
-      ]
+    "fr": {
+      "tos": {
+        "title": "Conditions d'utilisation",
+        "lastUpdated": "Dernière mise à jour : 15 décembre 2026",
+        "summary": "En utilisant Səfər Browser, vous acceptez les conditions suivantes.",
+        "sections": [
+          {
+            "heading": "1. Acceptation des conditions",
+            "body": "En installant ou en utilisant Səfər Browser (« l'Application »), vous acceptez les présentes Conditions d'utilisation et la Politique de confidentialité. Si vous n'êtes pas d'accord, veuillez cesser d'utiliser l'Application."
+          },
+          {
+            "heading": "2. Navigateur axé sur la confidentialité",
+            "body": "Səfər Browser repose sur Mozilla GeckoView et propose la protection renforcée contre le pistage (ETP), le mode HTTPS uniquement, le Global Privacy Control (GPC), l'effacement instantané de session et un coffre biométrique chiffré local."
+          },
+          {
+            "heading": "3. Utilisation responsable",
+            "body": "Vous vous engagez à utiliser l'Application conformément aux lois applicables. Vous êtes seul responsable des sites visités, des fichiers téléchargés, des extensions Firefox (.xpi) installées et des UserScripts exécutés."
+          },
+          {
+            "heading": "4. Services tiers",
+            "body": "Les moteurs de recherche choisis (DuckDuckGo, Google, Bing, Yahoo, Yandex, Brave Search, Startpage), les sites web tiers et les extensions externes relèvent de leurs propres conditions et politiques de confidentialité."
+          },
+          {
+            "heading": "5. Logiciels open source",
+            "body": "Səfər Browser intègre des composants open source, dont Mozilla GeckoView (MPL-2.0) et les bibliothèques Android Jetpack. Les mentions complètes figurent dans la section Licences open source."
+          },
+          {
+            "heading": "6. Exclusion de garantie et responsabilité",
+            "body": "L'Application est fournie « EN L'ÉTAT », sans garantie d'aucune sorte, dans toute la mesure permise par la loi applicable."
+          },
+          {
+            "heading": "7. Mises à jour des conditions",
+            "body": "Ces conditions peuvent être modifiées lors de futures mises à jour. La poursuite de l'utilisation vaut acceptation des conditions révisées."
+          }
+        ]
+      },
+      "privacy": {
+        "title": "Politique de confidentialité",
+        "lastUpdated": "Dernière mise à jour : 15 décembre 2026",
+        "summary": "Səfər Browser ne collecte aucune télémétrie et ne transmet ni votre historique ni vos mots de passe.",
+        "sections": [
+          {
+            "heading": "1. Zéro télémétrie et aucune collecte",
+            "body": "Səfər Browser ne collecte, ne conserve et ne vend ni votre historique de navigation, ni les URL visitées, ni vos recherches sur des serveurs du développeur."
+          },
+          {
+            "heading": "2. Stockage local sur l'appareil",
+            "body": "Les paramètres (DataStore), l'historique, les autorisations par site, les raccourcis rapides et les UserScripts restent stockés localement sur votre appareil et peuvent être effacés à tout moment."
+          },
+          {
+            "heading": "3. Navigation privée et FLAG_SECURE",
+            "body": "Les onglets privés n'enregistrent aucun historique, isolent les cookies et activent la protection FLAG_SECURE contre les captures et enregistrements d'écran."
+          },
+          {
+            "heading": "4. Coffre biométrique",
+            "body": "Les identifiants enregistrés sont chiffrés localement via Android Keystore et AES-256-GCM, déchiffrés uniquement après authentification biométrique et ne quittent jamais votre appareil."
+          },
+          {
+            "heading": "5. Connexions réseau",
+            "body": "Les requêtes et suggestions de recherche sont envoyées uniquement au moteur sélectionné. La vérification des mises à jour interroge uniquement l'API publique GitHub Releases (SabirliUgur/Safer-Browser-App)."
+          },
+          {
+            "heading": "6. Autorisations de l'appareil",
+            "body": "L'accès à la caméra, au microphone et à la localisation n'est demandé que lorsqu'un site le requiert et reste géré depuis le Centre de sécurité."
+          }
+        ]
+      }
+    },
+    "it": {
+      "tos": {
+        "title": "Termini di utilizzo",
+        "lastUpdated": "Ultimo aggiornamento: 15 dicembre 2026",
+        "summary": "Utilizzando Səfər Browser accetti i seguenti termini e condizioni.",
+        "sections": [
+          {
+            "heading": "1. Accettazione dei termini",
+            "body": "Installando o utilizzando Səfər Browser (\"l'App\"), accetti i presenti Termini di utilizzo e l'Informativa sulla privacy. Se non sei d'accordo, interrompi l'utilizzo dell'App."
+          },
+          {
+            "heading": "2. Motore orientato alla privacy",
+            "body": "Səfər Browser si basa su Mozilla GeckoView e offre protezione antitracciamento avanzata (ETP), modalità solo HTTPS, Global Privacy Control (GPC), cancellazione immediata della sessione e una cassaforte biometrica cifrata locale."
+          },
+          {
+            "heading": "3. Uso consentito e responsabilità",
+            "body": "L'utente accetta di utilizzare l'App nel rispetto delle leggi vigenti ed è l'unico responsabile dei siti visitati, dei file scaricati, dei componenti Firefox (.xpi) installati e degli UserScript eseguiti."
+          },
+          {
+            "heading": "4. Servizi di terze parti",
+            "body": "I motori di ricerca selezionati (DuckDuckGo, Google, Bing, Yahoo, Yandex, Brave Search, Startpage), i siti web esterni e le estensioni di terze parti sono regolati dai rispettivi termini e informative."
+          },
+          {
+            "heading": "5. Componenti open source",
+            "body": "Səfər Browser include software open source tra cui Mozilla GeckoView (MPL-2.0) e librerie Android Jetpack. I testi delle licenze sono consultabili nella sezione Licenze open source."
+          },
+          {
+            "heading": "6. Esclusione di garanzie",
+            "body": "L'App è fornita \"COSÌ COM'È\" senza garanzie di alcun tipo, nei limiti consentiti dalla legge applicabile."
+          },
+          {
+            "heading": "7. Modifiche ai termini",
+            "body": "I presenti termini possono essere aggiornati nelle versioni future dell'App. L'uso continuato implica l'accettazione delle modifiche."
+          }
+        ]
+      },
+      "privacy": {
+        "title": "Informativa sulla privacy",
+        "lastUpdated": "Ultimo aggiornamento: 15 dicembre 2026",
+        "summary": "Səfər Browser non raccoglie telemetria e non invia cronologia o password a server esterni.",
+        "sections": [
+          {
+            "heading": "1. Zero telemetria e nessuna raccolta dati",
+            "body": "Səfər Browser non raccoglie, conserva o vende la cronologia di navigazione, gli URL visitati, le ricerche o statistiche d'uso su server dello sviluppatore."
+          },
+          {
+            "heading": "2. Archiviazione locale sul dispositivo",
+            "body": "Preferenze (DataStore), cronologia, permessi per sito, scorciatoie rapide e UserScript vengono salvati esclusivamente sul dispositivo e possono essere cancellati in qualsiasi momento."
+          },
+          {
+            "heading": "3. Modalità in incognito e FLAG_SECURE",
+            "body": "Le schede in incognito non registrano cronologia, isolano i cookie e attivano FLAG_SECURE per bloccare screenshot e registrazioni dello schermo."
+          },
+          {
+            "heading": "4. Cassaforte biometrica delle password",
+            "body": "Le credenziali salvate sono cifrate localmente tramite Android Keystore e AES-256-GCM, vengono decifrate solo previa autenticazione biometrica e non lasciano mai il dispositivo."
+          },
+          {
+            "heading": "5. Connessioni di rete",
+            "body": "Le ricerche e i suggerimenti opzionali vengono inviati esclusivamente al motore scelto. Il controllo aggiornamenti interroga solo l'API pubblica GitHub Releases (SabirliUgur/Safer-Browser-App)."
+          },
+          {
+            "heading": "6. Permessi del dispositivo",
+            "body": "I permessi per fotocamera, microfono e posizione vengono utilizzati solo su richiesta dei siti e secondo le tue scelte nel Centro sicurezza."
+          }
+        ]
+      }
+    },
+    "pl": {
+      "tos": {
+        "title": "Warunki korzystania",
+        "lastUpdated": "Ostatnia aktualizacja: 15 grudnia 2026",
+        "summary": "Korzystając z przeglądarki Səfər, akceptujesz poniższe warunki.",
+        "sections": [
+          {
+            "heading": "1. Akceptacja warunków",
+            "body": "Instalując lub używając przeglądarki Səfər („Aplikacja”), akceptujesz niniejsze Warunki korzystania oraz Politykę prywatności. Jeśli się z nimi nie zgadzasz, nie korzystaj z Aplikacji."
+          },
+          {
+            "heading": "2. Funkcje ochrony prywatności",
+            "body": "Przeglądarka Səfər oparta jest na silniku Mozilla GeckoView i zapewnia wzmocnioną ochronę przed śledzeniem (ETP), tryb tylko HTTPS, Global Privacy Control (GPC), natychmiastowe czyszczenie sesji oraz lokalny szyfrowany sejf biometryczny."
+          },
+          {
+            "heading": "3. Odpowiedzialność użytkownika",
+            "body": "Użytkownik zobowiązuje się korzystać z Aplikacji zgodnie z obowiązującym prawem i ponosi wyłączną odpowiedzialność za odwiedzane witryny, pobierane pliki, instalowane dodatki Firefox (.xpi) oraz uruchamiane skrypty UserScript."
+          },
+          {
+            "heading": "4. Usługi podmiotów trzecich",
+            "body": "Wybrane wyszukiwarki (DuckDuckGo, Google, Bing, Yahoo, Yandex, Brave Search, Startpage), zewnętrzne strony internetowe i rozszerzenia podlegają własnym regulaminom i politykom prywatności."
+          },
+          {
+            "heading": "5. Oprogramowanie open source",
+            "body": "Səfər wykorzystuje komponenty open source, w tym Mozilla GeckoView (MPL-2.0) oraz biblioteki Android Jetpack. Pełne informacje o licencjach znajdują się w sekcji Licencje open source."
+          },
+          {
+            "heading": "6. Wyłączenie gwarancji",
+            "body": "Aplikacja jest dostarczana „TAK JAK JEST”, bez jakichkolwiek gwarancji w maksymalnym zakresie dopuszczalnym przez prawo."
+          },
+          {
+            "heading": "7. Zmiany warunków",
+            "body": "Warunki korzystania mogą być aktualizowane wraz z kolejnymi wydaniami Aplikacji. Dalsze korzystanie oznacza akceptację zaktualizowanych warunków."
+          }
+        ]
+      },
+      "privacy": {
+        "title": "Polityka prywatności",
+        "lastUpdated": "Ostatnia aktualizacja: 15 grudnia 2026",
+        "summary": "Przeglądarka Səfər nie zbiera telemetrii i nie wysyła historii ani haseł na zewnętrzne serwery.",
+        "sections": [
+          {
+            "heading": "1. Brak telemetrii i gromadzenia danych",
+            "body": "Przeglądarka Səfər nie gromadzi, nie przechowuje ani nie sprzedaje historii przeglądania, odwiedzanych adresów URL, zapytań ani statystyk użycia na serwerach twórcy."
+          },
+          {
+            "heading": "2. Przechowywanie lokalne na urządzeniu",
+            "body": "Ustawienia (DataStore), historia przeglądania, uprawnienia witryn, skróty i skrypty UserScript są zapisywane wyłącznie lokalnie na Twoim urządzeniu i można je usunąć w dowolnym momencie."
+          },
+          {
+            "heading": "3. Tryb incognito i FLAG_SECURE",
+            "body": "Karty incognito nie zapisują historii, izolują pliki cookie i aktywują flagę FLAG_SECURE chroniącą przed zrzutami i nagrywaniem ekranu."
+          },
+          {
+            "heading": "4. Biometryczny sejf haseł",
+            "body": "Zapisane dane logowania są szyfrowane lokalnie przy użyciu Android Keystore i AES-256-GCM, odszyfrowywane wyłącznie po uwierzytelnieniu biometrycznym i nigdy nie opuszczają urządzenia."
+          },
+          {
+            "heading": "5. Połączenia sieciowe",
+            "body": "Zapytania i opcjonalne podpowiedzi wyszukiwania są wysyłane wyłącznie do wybranej wyszukiwarki. Sprawdzanie aktualizacji odpytuje jedynie publiczne API GitHub Releases (SabirliUgur/Safer-Browser-App)."
+          },
+          {
+            "heading": "6. Uprawnienia urządzenia",
+            "body": "Dostęp do aparatu, mikrofonu i lokalizacji jest stosowany wyłącznie na żądanie witryn zgodnie z ustawieniami w Centrum bezpieczeństwa."
+          }
+        ]
+      }
     },
     "ru": {
-      "title": "Браузер Səfər — Политика конфиденциальности",
-      "updated": "Обновлено: 15.12.2026 | Версия 1.0",
-      "sections": [
-        { "heading": "1. Локальное хранение данных", "body": "Браузер Səfər не требует учетной записи. История просмотров, закладки, открытые вкладки и файлы cookie хранятся исключительно локально на вашем устройстве." },
-        { "heading": "2. Пароли и биометрия", "body": "Сохраненные пароли шифруются с помощью Android Keystore. Биометрическая аутентификация выполняется системой Android и не передается на сторонние серверы." },
-        { "heading": "3. Блокировка рекламы и сетевые запросы", "body": "Фильтрация рекламы и трекеров выполняется локально. Сетевые запросы отправляются только на посещаемые сайты, в GitHub для проверки обновлений и к выбранным источникам новостей/FinTrack." }
-      ]
-    },
-    "de": {
-      "title": "Safer Browser — Datenschutzerklärung",
-      "updated": "Stand: 15.12.2026 | Version 1.0",
-      "sections": [
-        { "heading": "1. Lokale Datenspeicherung", "body": "Safer Browser erfordert kein Benutzerkonto. Browserverlauf, Lesezeichen, geöffnete Tabs und Cookies werden ausschließlich lokal auf Ihrem Gerät gespeichert." },
-        { "heading": "2. Passwörter & Biometrie", "body": "Gespeicherte Zugangsdaten werden über den Android Keystore verschlüsselt. Die biometrische Authentifizierung erfolgt direkt durch Android und wird nicht an externe Server übertragen." },
-        { "heading": "3. Werbeblocker & Netzwerkanfragen", "body": "Die Filterung von Werbung und Trackern erfolgt lokal. Netzwerkanfragen werden nur an besuchte Websites, GitHub-Updateprüfungen sowie aktivierte Nachrichten- oder FinTrack-Dienste gesendet." }
-      ]
+      "tos": {
+        "title": "Условия использования",
+        "lastUpdated": "Последнее обновление: 15 декабря 2026",
+        "summary": "Используя браузер Səfər, вы соглашаетесь со следующими условиями.",
+        "sections": [
+          {
+            "heading": "1. Принятие условий",
+            "body": "Устанавливая или используя браузер Səfər («Приложение»), вы соглашаетесь с настоящими Условиями использования и Политикой конфиденциальности. Если вы не согласны с ними, прекратите использование Приложения."
+          },
+          {
+            "heading": "2. Приватный браузерный движок",
+            "body": "Браузер Səfər построен на движке Mozilla GeckoView и предоставляет усиленную защиту от отслеживания (ETP), режим «Только HTTPS», Global Privacy Control (GPC), мгновенную очистку сессии и локальный зашифрованный биометрический сейф паролей."
+          },
+          {
+            "heading": "3. Ответственность пользователя",
+            "body": "Вы обязуетесь использовать Приложение только в законных целях и несёте полную ответственность за посещаемые сайты, загружаемые файлы, устанавливаемые дополнения Firefox (.xpi) и пользовательские скрипты UserScript."
+          },
+          {
+            "heading": "4. Сторонние сервисы",
+            "body": "Выбранные поисковые системы (DuckDuckGo, Google, Bing, Yahoo, Yandex, Brave Search, Startpage), внешние сайты и сторонние расширения действуют по собственным правилам и политикам конфиденциальности."
+          },
+          {
+            "heading": "5. Открытое программное обеспечение",
+            "body": "Səfər использует компоненты с открытым исходным кодом, включая Mozilla GeckoView (MPL-2.0) и библиотеки Android Jetpack. Полные лицензионные уведомления доступны в разделе «Лицензии открытого ПО»."
+          },
+          {
+            "heading": "6. Отказ от гарантий",
+            "body": "Приложение предоставляется «КАК ЕСТЬ» без каких-либо гарантий в максимальной степени, допустимой применимым законодательством."
+          },
+          {
+            "heading": "7. Изменение условий",
+            "body": "Настоящие условия могут обновляться с выходом новых версий Приложения. Продолжение использования означает согласие с обновлёнными условиями."
+          }
+        ]
+      },
+      "privacy": {
+        "title": "Политика конфиденциальности",
+        "lastUpdated": "Последнее обновление: 15 декабря 2026",
+        "summary": "Браузер Səfər не собирает телеметрию и не передаёт вашу историю или пароли на внешние серверы.",
+        "sections": [
+          {
+            "heading": "1. Нулевая телеметрия и отсутствие сбора данных",
+            "body": "Браузер Səfər не собирает, не хранит и не продаёт историю просмотров, посещённые адреса, поисковые запросы и статистику использования на серверах разработчика."
+          },
+          {
+            "heading": "2. Локальное хранение на устройстве",
+            "body": "Настройки (DataStore), история просмотров, разрешения сайтов, быстрые закладки и UserScript хранятся исключительно локально на вашем устройстве и могут быть полностью удалены в любой момент."
+          },
+          {
+            "heading": "3. Режим инкогнито и FLAG_SECURE",
+            "body": "Вкладки инкогнито не сохраняют историю, изолируют сторонние куки и включают системную защиту FLAG_SECURE от снимков и записи экрана."
+          },
+          {
+            "heading": "4. Биометрический сейф паролей",
+            "body": "Сохранённые учётные данные шифруются локально с помощью Android Keystore и AES-256-GCM, расшифровываются только после биометрической проверки и никогда не покидают устройство."
+          },
+          {
+            "heading": "5. Сетевые запросы",
+            "body": "Поисковые запросы и необязательные подсказки отправляются только выбранной вами поисковой системе. При проверке обновлений приложение обращается только к публичному API GitHub Releases (SabirliUgur/Safer-Browser-App)."
+          },
+          {
+            "heading": "6. Разрешения устройства",
+            "body": "Доступ к камере, микрофону и геолокации предоставляется только по запросу сайтов и согласно вашим настройкам в Центре безопасности."
+          }
+        ]
+      }
     }
   }
 }
