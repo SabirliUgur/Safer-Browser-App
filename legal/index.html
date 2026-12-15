@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="az">
 <head>
   <meta charset="UTF-8">
@@ -21,11 +21,13 @@
       a { color: #4ade80; }
       .meta { color: #9ca3af; border-bottom-color: #262626; }
       .card { background: #1a1a1a; border-color: #2a2a2a; }
+      .summary { background: #13221a; border-color: #1f4d36; color: #d1fae5; }
     }
     h1 { font-size: 1.45rem; margin-bottom: 6px; }
     h2 { font-size: 1.1rem; margin-top: 22px; margin-bottom: 8px; }
     .meta { font-size: 0.85rem; color: #555; padding-bottom: 16px; margin-bottom: 20px; border-bottom: 1px solid #e5e7eb; }
     .card { background: #f9fafb; border: 1px solid #e5e7eb; border-radius: 12px; padding: 14px 16px; margin-bottom: 14px; }
+    .summary { background: #ecfdf5; border: 1px solid #a7f3d0; color: #065f46; border-radius: 12px; padding: 14px 16px; margin-bottom: 16px; font-weight: 500; }
   </style>
 </head>
 <body>
@@ -35,35 +37,106 @@
 
   <script>
     const params = new URLSearchParams(window.location.search);
-    const type = params.get("type") || "privacy"; // tos | privacy
-    const lang = (params.get("lang") || "az").toLowerCase();
+    const rawType = (params.get("type") || "privacy").toLowerCase();
+    const type = rawType === "tos" ? "tos" : "privacy";
+    const lang = ((params.get("lang") || "az").toLowerCase().split(/[-_]/)[0]) || "az";
 
-    fetch("./legal-data.json")
-      .then(res => res.json())
+    const ERROR_MESSAGES = {
+      az: "Məlumat yüklənmədi",
+      en: "Unable to load legal document",
+      tr: "Belge yüklenemedi",
+      ru: "Не удалось загрузить документ",
+      de: "Dokument konnte nicht geladen werden",
+      fr: "Impossible de charger le document",
+      es: "No se pudo cargar el documento",
+      it: "Impossibile caricare il documento",
+      pl: "Nie udało się wczytać dokumentu"
+    };
+
+    function resolveLegalDocument(data, docType, requestedLang) {
+      if (!data || typeof data !== "object") return null;
+
+      // Primary schema (v0.1.3.8+): { languages: { az: { tos: {...}, privacy: {...} }, ... } }
+      if (data.languages && typeof data.languages === "object") {
+        const resolvedLang = data.languages[requestedLang]
+          ? requestedLang
+          : (data.languages.en ? "en" : (data.languages.az ? "az" : Object.keys(data.languages)[0]));
+        const langObj = resolvedLang ? data.languages[resolvedLang] : null;
+        const localized = langObj ? (langObj[docType] || langObj.privacy || langObj.tos) : null;
+        if (localized && Array.isArray(localized.sections)) {
+          return {
+            lang: resolvedLang,
+            title: localized.title || "",
+            meta: localized.lastUpdated || localized.updated || data.lastUpdated || "",
+            summary: localized.summary || "",
+            sections: localized.sections
+          };
+        }
+      }
+
+      // Legacy schema fallback: { tos: { az: {...} }, privacy: { az: {...} } }
+      const docGroup = data[docType] || data.privacy || data.tos;
+      if (docGroup && typeof docGroup === "object") {
+        const resolvedLang = docGroup[requestedLang]
+          ? requestedLang
+          : (docGroup.en ? "en" : (docGroup.az ? "az" : Object.keys(docGroup)[0]));
+        const localized = resolvedLang ? docGroup[resolvedLang] : null;
+        if (localized && Array.isArray(localized.sections)) {
+          return {
+            lang: resolvedLang,
+            title: localized.title || "",
+            meta: localized.lastUpdated || localized.updated || "",
+            summary: localized.summary || "",
+            sections: localized.sections
+          };
+        }
+      }
+
+      return null;
+    }
+
+    fetch("./legal-data.json", { cache: "no-cache" })
+      .then(res => {
+        if (!res.ok) throw new Error("HTTP " + res.status);
+        return res.json();
+      })
       .then(data => {
-        const docGroup = data[type] || data.privacy;
-        const localized = docGroup[lang] || docGroup.en || docGroup.az;
-        document.documentElement.lang = lang;
-        document.title = localized.title;
-        document.getElementById("doc-title").textContent = localized.title;
-        document.getElementById("doc-meta").textContent = localized.updated;
+        const resolved = resolveLegalDocument(data, type, lang);
+        if (!resolved) {
+          throw new Error("Invalid legal document structure");
+        }
+
+        document.documentElement.lang = resolved.lang;
+        document.title = resolved.title;
+        document.getElementById("doc-title").textContent = resolved.title;
+        document.getElementById("doc-meta").textContent = resolved.meta;
 
         const container = document.getElementById("doc-content");
-        localized.sections.forEach(sec => {
+        container.textContent = "";
+
+        if (resolved.summary) {
+          const summaryBox = document.createElement("div");
+          summaryBox.className = "summary";
+          summaryBox.textContent = resolved.summary;
+          container.append(summaryBox);
+        }
+
+        resolved.sections.forEach(sec => {
           const card = document.createElement("div");
           card.className = "card";
           const h2 = document.createElement("h2");
           h2.style.marginTop = "0";
-          h2.textContent = sec.heading;
+          h2.textContent = sec.heading || "";
           const p = document.createElement("p");
           p.style.marginBottom = "0";
-          p.textContent = sec.body;
+          p.textContent = sec.body || "";
           card.append(h2, p);
           container.append(card);
         });
       })
       .catch(() => {
-        document.getElementById("doc-title").textContent = "Məlumat yüklənmədi";
+        document.getElementById("doc-title").textContent =
+          ERROR_MESSAGES[lang] || ERROR_MESSAGES.az;
       });
   </script>
 </body>
