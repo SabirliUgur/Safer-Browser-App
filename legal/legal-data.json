@@ -4,36 +4,50 @@
       "title": "Səfər Brauzer — İstifadə Şərtləri",
       "updated": "Son yenilənmə: 15.12.2026 | Versiya 1.0",
       "sections": [
-        {
-          "heading": "1. Şərtlərin Qəbulu",
-          "body": "Səfər Brauzer tətbiqini quraşdırmaqla və ya istifadə etməklə bu şərtləri qəbul etmiş olursunuz."
-        },
-        {
-          "heading": "2. İstifadə Məhdudiyyətləri",
-          "body": "Tətbiq yalnız şəxsi və qeyri-kommersiya məqsədləri üçün təqdim olunur. APK paketinin icazəsiz dəyişdirilməsi və yayılması qadağandır."
-        },
-        {
-          "heading": "3. Məsuliyyətdən İmtina",
-          "body": "Üçüncü tərəf veb-saytlarının məzmununa, .xpi genişlənmələrinə və məlumat xarakterli maliyyə/xəbər göstəricilərinə görə tərtibatçı məsuliyyət daşımır."
-        }
+        { "heading": "1. Şərtlərin Qəbulu", "body": "Səfər Brauzer tətbiqini quraşdırmaqla və ya istifadə etməklə bu İstifadə Şərtlərini qəbul etmiş olursunuz." },
+        { "heading": "2. İstifadə Lisenziyası", "body": "Tətbiq şəxsi və qeyri-kommersiya məqsədləri üçün təqdim olunur. APK paketinin icazəsiz dəyişdirilməsi və rəsmi GitHub buraxılışından kənar mənbələrdə yenidən yayılması qadağandır." },
+        { "heading": "3. Üçüncü Tərəf Saytları və Genişlənmələr", "body": "Brauzer vasitəsilə açılan veb-saytların məzmununa və istifadəçinin quraşdırdığı .xpi genişlənmələrinə görə tərtibatçı məsuliyyət daşımır." },
+        { "heading": "4. Xəbər və Maliyyə Məlumatları", "body": "Ana ekrandakı xəbər lenti və FinTrack bazar göstəriciləri yalnız məlumat xarakteri daşıyır, investisiya və ya maliyyə məsləhəti hesab edilmir." }
       ]
     },
     "en": {
       "title": "Safer Browser — Terms of Service",
       "updated": "Last updated: 2026-12-15 | Version 1.0",
       "sections": [
-        {
-          "heading": "1. Acceptance of Terms",
-          "body": "By installing or using Safer Browser, you agree to these Terms of Service."
-        },
-        {
-          "heading": "2. License & Restrictions",
-          "body": "The application is licensed for personal, non-commercial use. Unauthorized modification or redistribution of the APK is prohibited."
-        },
-        {
-          "heading": "3. Disclaimer",
-          "body": "The developer is not responsible for third-party website content, user-installed .xpi extensions, or informational news and financial market feeds."
-        }
+        { "heading": "1. Acceptance of Terms", "body": "By installing or using Safer Browser, you agree to these Terms of Service." },
+        { "heading": "2. License & Restrictions", "body": "The app is provided for personal, non-commercial use. Unauthorized modification or redistribution of the APK outside official GitHub releases is prohibited." },
+        { "heading": "3. Third-Party Sites & Extensions", "body": "The developer is not responsible for third-party website content or user-installed .xpi extensions." },
+        { "heading": "4. News & Financial Feeds", "body": "Home screen news feeds and FinTrack market quotes are provided for informational purposes only and do not constitute financial advice." }
+      ]
+    },
+    "tr": {
+      "title": "Səfər Tarayıcı — Kullanım Koşulları",
+      "updated": "Son güncelleme: 15.12.2026 | Sürüm 1.0",
+      "sections": [
+        { "heading": "1. Koşulların Kabulü", "body": "Səfər Tarayıcı uygulamasını yükleyerek veya kullanarak bu Kullanım Koşullarını kabul etmiş olursunuz." },
+        { "heading": "2. Kullanım Lisansı", "body": "Uygulama kişisel ve ticari olmayan kullanım içindir. APK paketinin izinsiz değiştirilmesi ve resmi GitHub sürümleri dışında dağıtılması yasaktır." },
+        { "heading": "3. Üçüncü Taraf Siteler ve Eklentiler", "body": "Ziyaret edilen web sitelerinin içeriğinden ve kullanıcının yüklediği .xpi eklentilerinden geliştirici sorumlu değildir." },
+        { "heading": "4. Haber ve Finans Verileri", "body": "Ana ekrandaki haber akışı ve FinTrack piyasa verileri yalnızca bilgilendirme amaçlıdır, yatırım tavsiyesi niteliği taşımaz." }
+      ]
+    },
+    "ru": {
+      "title": "Браузер Səfər — Условия использования",
+      "updated": "Обновлено: 15.12.2026 | Версия 1.0",
+      "sections": [
+        { "heading": "1. Принятие условий", "body": "Устанавливая или используя браузер Səfər, вы соглашаетесь с настоящими Условиями использования." },
+        { "heading": "2. Лицензия и ограничения", "body": "Приложение предоставляется для личного некоммерческого использования. Несанкционированное изменение и распространение APK вне официальных релизов GitHub запрещено." },
+        { "heading": "3. Сторонние сайты и расширения", "body": "Разработчик не несет ответственности за содержимое сторонних сайтов и установленные пользователем расширения .xpi." },
+        { "heading": "4. Новости и финансовые данные", "body": "Лента новостей и рыночные котировки FinTrack носят исключительно информационный характер и не являются финансовой рекомендацией." }
+      ]
+    },
+    "de": {
+      "title": "Safer Browser — Nutzungsbedingungen",
+      "updated": "Stand: 15.12.2026 | Version 1.0",
+      "sections": [
+        { "heading": "1. Zustimmung zu den Bedingungen", "body": "Durch die Installation oder Nutzung von Safer Browser stimmen Sie diesen Nutzungsbedingungen zu." },
+        { "heading": "2. Nutzungslizenz", "body": "Die App wird für den persönlichen, nicht-kommerzielle Gebrauch bereitgestellt. Eine unbefugte Änderung oder Weiterverbreitung der APK außerhalb offizieller GitHub-Releases ist untersagt." },
+        { "heading": "3. Websites Dritter und Erweiterungen", "body": "Der Entwickler übernimmt keine Verantwortung für Inhalte externer Websites oder vom Nutzer installierte .xpi-Erweiterungen." },
+        { "heading": "4. Nachrichten und Finanzdaten", "body": "Nachrichten-Feeds und FinTrack-Marktdaten dienen ausschließlich Informationszwecken und stellen keine Anlageberatung dar." }
       ]
     }
   },
@@ -42,36 +56,45 @@
       "title": "Səfər Brauzer — Məxfilik Siyasəti",
       "updated": "Son yenilənmə: 15.12.2026 | Versiya 1.0",
       "sections": [
-        {
-          "heading": "1. Lokal Məlumat Prinsipi",
-          "body": "Səfər Brauzer istifadəçi hesabı tələb etmir. Tarama tarixçəsi, əlfəcinlər və kukilər yalnız cihazınızın lokal yaddaşında saxlanılır."
-        },
-        {
-          "heading": "2. Təhlükəsizlik və Şifrələmə",
-          "body": "Yadda saxlanılan şifrələr Android Keystore vasitəsilə qorunur. Biometrik doğrulama sistem səviyyəsində icra olunur və tərtibatçıya ötürülmür."
-        },
-        {
-          "heading": "3. Şəbəkə Sorğuları",
-          "body": "Tətbiq yalnız ziyarət etdiyiniz saytlara, GitHub Releases yeniləmə yoxlanışına və aktivləşdirilmiş xəbər/maliyyə məlumat mənbələrinə sorğu göndərir."
-        }
+        { "heading": "1. Lokal Məlumat Prinsipi", "body": "Səfər Brauzer istifadəçi hesabı tələb etmir. Baxış tarixçəsi, əlfəcinlər, açıq tablar və kukilər yalnız cihazınızın lokal yaddaşında saxlanılır." },
+        { "heading": "2. Şifrələr və Biometrik Qoruma", "body": "Yadda saxlanılan şifrələr Android Keystore vasitəsilə şifrələnir. Biometrik doğrulama birbaşa Android sistemi tərəfindən icra olunur və kənar serverlərə ötürülmür." },
+        { "heading": "3. Reklam Bloku və Şəbəkə Sorğuları", "body": "Reklam və izləyici süzgəci cihaz daxilində işləyir. Şəbəkə sorğuları yalnız ziyarət etdiyiniz saytlara, GitHub yeniləmə yoxlanışına və aktivləşdirilmiş xəbər/FinTrack mənbələrinə göndərilir." }
       ]
     },
     "en": {
       "title": "Safer Browser — Privacy Policy",
       "updated": "Last updated: 2026-12-15 | Version 1.0",
       "sections": [
-        {
-          "heading": "1. Local-First Data",
-          "body": "Safer Browser requires no user account. Browsing history, bookmarks, and cookies remain stored locally on your device."
-        },
-        {
-          "heading": "2. Security & Encryption",
-          "body": "Saved credentials are encrypted via Android Keystore. Biometric authentication is handled by Android OS and never leaves your device."
-        },
-        {
-          "heading": "3. Network Requests",
-          "body": "Network connections are made strictly to websites you visit, GitHub Releases for update checks, and enabled news or market data feeds."
-        }
+        { "heading": "1. Local-First Principle", "body": "Safer Browser requires no user account. Browsing history, bookmarks, open tabs, and cookies remain stored locally on your device." },
+        { "heading": "2. Passwords & Biometrics", "body": "Saved credentials are encrypted via Android Keystore. Biometric authentication is handled directly by Android OS and never transmitted to external servers." },
+        { "heading": "3. Ad Blocking & Network Requests", "body": "Ad and tracker filtering runs locally on your device. Network requests are sent strictly to websites you visit, GitHub update checks, and enabled news or FinTrack feeds." }
+      ]
+    },
+    "tr": {
+      "title": "Səfər Tarayıcı — Gizlilik Politikası",
+      "updated": "Son güncelleme: 15.12.2026 | Sürüm 1.0",
+      "sections": [
+        { "heading": "1. Yerel Veri İlkesi", "body": "Səfər Tarayıcı kullanıcı hesabı gerektirmez. Tarama geçmişi, yer imleri, açık sekmeler ve çerezler yalnızca cihazınızın yerel depolama alanında saklanır." },
+        { "heading": "2. Şifreler ve Biyometrik Güvenlik", "body": "Kaydedilen şifreler Android Keystore ile şifrelenir. Biyometrik doğrulama doğrudan Android işletim sistemi tarafından gerçekleştirilir ve dış sunuculara aktarılmaz." },
+        { "heading": "3. Reklam Engelleme ve Ağ İstekleri", "body": "Reklam ve izleyici filtrelemesi cihaz içinde çalışır. Ağ istekleri yalnızca ziyaret ettiğiniz sitelere, GitHub güncelleme kontrolüne ve etkinleştirilen haber/FinTrack kaynaklarına gönderilir." }
+      ]
+    },
+    "ru": {
+      "title": "Браузер Səfər — Политика конфиденциальности",
+      "updated": "Обновлено: 15.12.2026 | Версия 1.0",
+      "sections": [
+        { "heading": "1. Локальное хранение данных", "body": "Браузер Səfər не требует учетной записи. История просмотров, закладки, открытые вкладки и файлы cookie хранятся исключительно локально на вашем устройстве." },
+        { "heading": "2. Пароли и биометрия", "body": "Сохраненные пароли шифруются с помощью Android Keystore. Биометрическая аутентификация выполняется системой Android и не передается на сторонние серверы." },
+        { "heading": "3. Блокировка рекламы и сетевые запросы", "body": "Фильтрация рекламы и трекеров выполняется локально. Сетевые запросы отправляются только на посещаемые сайты, в GitHub для проверки обновлений и к выбранным источникам новостей/FinTrack." }
+      ]
+    },
+    "de": {
+      "title": "Safer Browser — Datenschutzerklärung",
+      "updated": "Stand: 15.12.2026 | Version 1.0",
+      "sections": [
+        { "heading": "1. Lokale Datenspeicherung", "body": "Safer Browser erfordert kein Benutzerkonto. Browserverlauf, Lesezeichen, geöffnete Tabs und Cookies werden ausschließlich lokal auf Ihrem Gerät gespeichert." },
+        { "heading": "2. Passwörter & Biometrie", "body": "Gespeicherte Zugangsdaten werden über den Android Keystore verschlüsselt. Die biometrische Authentifizierung erfolgt direkt durch Android und wird nicht an externe Server übertragen." },
+        { "heading": "3. Werbeblocker & Netzwerkanfragen", "body": "Die Filterung von Werbung und Trackern erfolgt lokal. Netzwerkanfragen werden nur an besuchte Websites, GitHub-Updateprüfungen sowie aktivierte Nachrichten- oder FinTrack-Dienste gesendet." }
       ]
     }
   }
