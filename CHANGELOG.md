@@ -2,6 +2,9 @@
 
 Səfər Browser buraxılış tarixçəsi.
 
+## [v0.1.4.0] - 2026-12-16
+- Arxa planda video və audio oynatma (Brave Background Play), 3 qatlı daxili reklam və izləyici qalxanı (Güvənlik Qalxanı 2.0) və 3 qatlı buraxılış/yeniləyici qoruması
+
 ## [v0.1.3.9] - 2026-12-15
 - Tətbiqdaxili yeniləmə versiya uyğunsuzluğu (sonsuz yeniləmə döngüsü) aradan qaldırıldı, release skriptinə versiya yoxlaması əlavə edildi, onlayn hüquqi məlumat səhifələri (İstifadə Şərtləri və Məxfilik Siyasəti) düzəldildi və debug build-lərdə x86_64 emulator dəstəyi təmin edildi.
 
