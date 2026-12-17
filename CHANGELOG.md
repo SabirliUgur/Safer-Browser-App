@@ -2,6 +2,9 @@
 
 Səfər Browser buraxılış tarixçəsi.
 
+## [v0.1.4.1] - 2026-12-17
+- Axtarış çubuğunda dinamik axtarış mühərriki seçicisi, kompakt domen görünüşü (toxunduqda tam URL avtomatik seçilir), bildirim panelində tam media idarəetməsi (əvvəlki/növbəti və irəliləmə çubuğu), qorunan DRM məzmun dəstəyi və daxili ağıllı qaranlıq rejim inteqrasiyası.
+
 ## [v0.1.4.0] - 2026-12-16
 - Arxa planda video və audio oynatma (Brave Background Play), 3 qatlı daxili reklam və izləyici qalxanı (Güvənlik Qalxanı 2.0) və 3 qatlı buraxılış/yeniləyici qoruması
 
