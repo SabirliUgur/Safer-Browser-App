@@ -2,6 +2,9 @@
 
 Səfər Browser buraxılış tarixçəsi.
 
+## [v0.1.4.3] - 2026-12-19
+- Qısa video axınlarında dinamik alt panelin titrəməsi və sabit alt menyuların sürüşməsi aradan qaldırıldı; sürüşdürülə bilən sağ menyunun hizalanması yeniləndi; Ayarlar bölməsində 3 altparametrdən ibarət Etkinlik (Keçmiş, Sayt İcazələri, Baxış Məlumatları) əlavə edildi; klaviatura üstü avtodoldurma, əlifba sırası ilə şifrə siyahısı, güclü şifrə generatoru, CSV/JSON idxalı və çoxüsullu Səfər Vault doğrulaması (biometrik, cihaz kilidi və daxili usta şifrə + bərpa kodu) əlavə olundu.
+
 ## [v0.1.4.2] - 2026-12-17
 - Yeni tab/pəncərə (target=_blank) və xarici sxem bağlantı keçidləri düzəldildi (news.google.com, Instagram bio və s.); Instagram mobil görünüş, üfüqi sürüşmə və qaranlıq temada ağ fon yanıb-sönməsi aradan qaldırıldı; az.wikipedia.org qaranlıq tema ağ kart problemi həll edildi; Kaydırmada Alt Çubuğu Gizle, Yumuşak Kaydırma, Okuma Modu, Bul, Çeviri, Sayfayı Yakala (yalnız veb səhifə) və Yazdır / PDF funksiyaları işlək edildi; sağ menyu yenidən düzənləndi, təkrarlanan daxili UserScript-lər təmizlənərək Kalkan/menyu ilə birləşdirildi və Eklentiler bölməsinə uyğunluq xəbərdarlığı (9 dildə) əlavə edildi.
 
