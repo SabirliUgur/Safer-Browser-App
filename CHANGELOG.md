@@ -2,6 +2,9 @@
 
 Səfər Browser buraxılış tarixçəsi.
 
+## [v0.1.4.4] - 2026-12-20
+- Material 3 keçid və toxunma animasiyaları, Android Audio Focus idarəetməsi, digər tətbiqlərlə paralel media seçimi və bildiriş panelində media örtük şəkli (artwork) dəstəyi əlavə edildi.
+
 ## [v0.1.4.3] - 2026-12-19
 - Qısa video axınlarında dinamik alt panelin titrəməsi və sabit alt menyuların sürüşməsi aradan qaldırıldı; sürüşdürülə bilən sağ menyunun hizalanması yeniləndi; Ayarlar bölməsində 3 altparametrdən ibarət Etkinlik (Keçmiş, Sayt İcazələri, Baxış Məlumatları) əlavə edildi; klaviatura üstü avtodoldurma, əlifba sırası ilə şifrə siyahısı, güclü şifrə generatoru, CSV/JSON idxalı və çoxüsullu Səfər Vault doğrulaması (biometrik, cihaz kilidi və daxili usta şifrə + bərpa kodu) əlavə olundu.
 
