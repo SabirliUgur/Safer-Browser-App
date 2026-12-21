@@ -2,6 +2,9 @@
 
 Səfər Browser buraxılış tarixçəsi.
 
+## [v0.1.4.5] - 2026-12-21
+- Fayl endirmə meneceri (MediaStore və SAF xüsusi qovluq seçimi), daxili PDF oxuyucu, Etkinlik bölməsində yeni İndirilenler altparametri (ayarlar, quraşdırılmış veb tətbiqlər və son 30 günün faylları), 30 günlük veb keçmiş, sabit ölçülü/hizalı menyu və popuplar, axtarış mühərriklərinin orijinal loqoları və yanıb-sönməyən parallaks keçid animasiyaları.
+
 ## [v0.1.4.4] - 2026-12-20
 - Material 3 keçid və toxunma animasiyaları, Android Audio Focus idarəetməsi, digər tətbiqlərlə paralel media seçimi və bildiriş panelində media örtük şəkli (artwork) dəstəyi əlavə edildi.
 
