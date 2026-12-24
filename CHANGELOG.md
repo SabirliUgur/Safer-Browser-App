@@ -2,6 +2,11 @@
 
 Səfər Browser buraxılış tarixçəsi.
 
+## [v0.1.4.8] - 2026-12-25
+- Səhifədaxili tərcümə GeckoView mühərrikinə keçirildi, hədəf dil seçimi əlavə edildi, dondurma və işləməyən səhifələr problemi aradan qaldırıldı
+
+  Tərcümə artıq translate.google.com proxy səhifəsi ilə deyil, cihazdaxili mühərriklə aparılır: səhifə öz skriptlərini və düzümünü saxlayır, hədəf dil siyahıdan seçilir və "Orijinalı göstər" ilə geri qayıtmaq mümkündür. Buraxılış skripti də sırf ASCII-yə keçirildi, nəşr olunan mətn geri oxunub yoxlanılır və -DryRun rejimi əlavə edildi.
+
 ## [v0.1.4.7] - 2026-12-25
 - Sayt icazə dialoqu (kamera/mikrofon/lokasiya), Android runtime icazə körpüsü, çıxışda məlumat təmizləmə, DoH düzəlişləri (Cloudflare/Quad9), 6 dildə 101 çatışmayan açar tamamlandı
 
