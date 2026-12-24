@@ -3,7 +3,7 @@
 Səfər Browser buraxılış tarixçəsi.
 
 ## [v0.1.4.7] - 2026-12-25
-- Sayt icazÉ™ dialoqu (kamera/mikrofon/lokasiya), Android runtime icazÉ™ kÃ¶rpÃ¼sÃ¼, Ã§Ä±xÄ±ÅŸda mÉ™lumat tÉ™mizlÉ™mÉ™, DoH dÃ¼zÉ™liÅŸlÉ™ri (Cloudflare/Quad9), 6 dildÉ™ 101 Ã§atÄ±ÅŸmayan aÃ§ar tamamlandÄ±
+- Sayt icazə dialoqu (kamera/mikrofon/lokasiya), Android runtime icazə körpüsü, çıxışda məlumat təmizləmə, DoH düzəlişləri (Cloudflare/Quad9), 6 dildə 101 çatışmayan açar tamamlandı
 
 ## [v0.1.4.6] - 2026-12-24
 - GeckoView 162 upgrade, Shield 3.0 (AdBlock Tester 78/100), Bugsnag & banner blocking, De-AMP and tracking redirect bypass, Content Filtering subscriptions, opt-in social media embed blocking, external .xpi consent/settings/popup controls, PWA security hardening, IME viewport fix, and experimental DoH in Privacy & Security.
