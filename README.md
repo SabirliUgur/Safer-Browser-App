@@ -1,8 +1,8 @@
-# Səfər Browser — Android Releases
+# SÉ™fÉ™r Browser â€” Android Releases
 
-Məxfilik yönümlü, GeckoView mühərrikli, daxili reklam bloklayıcılı və biometrik şifrə anbarlı Android brauzeri.
+MÉ™xfilik yÃ¶nÃ¼mlÃ¼, GeckoView mÃ¼hÉ™rrikli, daxili reklam bloklayÄ±cÄ±lÄ± vÉ™ biometrik ÅŸifrÉ™ anbarlÄ± Android brauzeri.
 
-## Son Versiya: **v0.1.4.6** (2026-12-24)
-- **Yeniliklər:** GeckoView 162 upgrade, Shield 3.0 (AdBlock Tester 78/100), Bugsnag & banner blocking, De-AMP and tracking redirect bypass, Content Filtering subscriptions, opt-in social media embed blocking, external .xpi consent/settings/popup controls, PWA security hardening, IME viewport fix, and experimental DoH in Privacy & Security.
-- **Birbaşa Endirmə:** [Safer-v0.1.4.6.apk](https://github.com/SabirliUgur/Safer-Browser-App/releases/download/v0.1.4.6/Safer-v0.1.4.6.apk)
-- **Bütün Buraxılışlar və Dəyişikliklər:** [Releases](https://github.com/SabirliUgur/Safer-Browser-App/releases) · [CHANGELOG.md](./CHANGELOG.md)
+## Son Versiya: **v0.1.4.7** (2026-12-25)
+- **YeniliklÉ™r:** Sayt icazÉ™ dialoqu (kamera/mikrofon/lokasiya), Android runtime icazÉ™ kÃ¶rpÃ¼sÃ¼, Ã§Ä±xÄ±ÅŸda mÉ™lumat tÉ™mizlÉ™mÉ™, DoH dÃ¼zÉ™liÅŸlÉ™ri (Cloudflare/Quad9), 6 dildÉ™ 101 Ã§atÄ±ÅŸmayan aÃ§ar tamamlandÄ±
+- **BirbaÅŸa EndirmÉ™:** [Safer-v0.1.4.7.apk](https://github.com/SabirliUgur/Safer-Browser-App/releases/download/v0.1.4.7/Safer-v0.1.4.7.apk)
+- **BÃ¼tÃ¼n BuraxÄ±lÄ±ÅŸlar vÉ™ DÉ™yiÅŸikliklÉ™r:** [Releases](https://github.com/SabirliUgur/Safer-Browser-App/releases) Â· [CHANGELOG.md](./CHANGELOG.md)
