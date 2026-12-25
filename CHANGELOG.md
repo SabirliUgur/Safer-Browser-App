@@ -2,6 +2,11 @@
 
 Səfər Browser buraxılış tarixçəsi.
 
+## [v0.1.5.0] - 2026-12-25
+- Oflayn Tetris səhifəsi, xəbər axışı oflayn bildirişi, Mozilla Add-ons mağazası və məxfilik təkmilləşdirmələri
+
+  Zümrüd temalı oflayn Tetris oyunu (`↺` və `↻` döndürmə düymələri, sürüşdürmə/toxunma jestləri, səs effektləri), oflayn xəbər kartı və status zolağı, `Eklentiler` bölməsində Mozilla Add-ons mağazasına yönləndirmə və birbaşa `.xpi` quraşdırılması, Safe Browsing tam bayraqları + istifadəçi açarı, `Çıxışda təmizlə` təsdiq dialoqu, çerez banneri scroll-kilidi açılması, `@@||` / domen-əsaslı filtr qaydaları və `Etkinlik → Tarama Verileri` sayt üzrə `clearDataFromHost` təmizləməsi əlavə olundu.
+
 ## [v0.1.4.9] - 2026-12-25
 - Rəsmi RSS/Atom lentləri ilə 9 bölgəli xəbər axışı, sonsuz sürüşdürmə, yuxarı qayıt düyməsi, 3 nöqtəli menyu və Google AdMob Native reklam / UMP razılıq inteqrasiyası
 
