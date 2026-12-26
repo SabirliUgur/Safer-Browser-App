@@ -1,71 +1,87 @@
 {
-  "version": "1.0.0",
-  "lastUpdated": "2026-12-15",
+  "version": "2.0.0",
+  "lastUpdated": "2026-12-26",
   "languages": {
     "az": {
       "tos": {
         "title": "İstifadə Şərtləri",
-        "lastUpdated": "Son yenilənmə: 15 Dekabr 2026",
-        "summary": "Səfər Brauzerdən istifadə etməklə aşağıdakı şərtləri qəbul etmiş olursunuz.",
+        "lastUpdated": "Son yenilənmə: 26 Dekabr 2026",
+        "summary": "Səfər Brauzerdən (v0.1.5.0 və sonrakı versiyalar) istifadə etməklə aşağıdakı istifadə və lisenziya şərtlərini qəbul etmiş olursunuz.",
         "sections": [
           {
             "heading": "1. Şərtlərin Qəbulu",
-            "body": "Səfər Brauzeri (bundan sonra \"Tətbiq\") cihazınızda quraşdırmaqla və ya istifadə etməklə bu İstifadə Şərtləri və Məxfilik Siyasəti ilə razılaşırsınız. Bu şərtlərlə razı deyilsinizsə, tətbiqdən istifadə etməyin."
+            "body": "Səfər Brauzeri (bundan sonra \"Tətbiq\") cihazınızda quraşdırmaqla və ya istifadə etməklə bu İstifadə Şərtləri, Lisenziya Şərtləri və Məxfilik Siyasəti ilə razılaşırsınız. Bu şərtlərlə razı deyilsinizsə, tətbiqdən istifadəni dayandırın."
           },
           {
-            "heading": "2. Məxfilik Yönümlü Mühərrik və Funksiyalar",
-            "body": "Səfər Brauzer Mozilla GeckoView mühərriki üzərində qurulub və gücləndirilmiş izləmə qoruması (ETP), Yalnız-HTTPS rejimi, Qlobal Məxfilik Nəzarəti (GPC), sessiyanın dərhal təmizlənməsi (Yandır və Sil) və yerli şifrələnmiş biometrik şifrə anbarı kimi təhlükəsizlik alətləri təqdim edir."
+            "heading": "2. Brauzer Mühərriki və Funksiyalar",
+            "body": "Səfər Brauzer Mozilla GeckoView mühərriki üzərində qurulub və gücləndirilmiş izləmə qoruması (ETP Strict), Total Cookie Protection, sıçrayış izləməsinin qarşısının alınması (Bounce Tracking Protection), URL sorğu parametrlərinin təmizlənməsi, barmaq izi qoruması (Fingerprinting Protection), WebRTC lokal IP maskalaması, Yalnız-HTTPS rejimi, Qlobal Məxfilik Nəzarəti (GPC), istəyə bağlı DNS-over-HTTPS (Cloudflare, Quad9), Safe Browsing, cihazdaxili tərcümə, sessiya təmizləməsi (Yandır və Sil, Çıxışda Təmizlə və sayt üzrə data silinməsi), arxa plan media oxutması, PWA quraşdırılması, yerli şifrələnmiş Biometrik Şifrə Anbarı və Android Avtomatik Doldurma (Autofill) xidməti təqdim edir."
           },
           {
             "heading": "3. İstifadəçi Məsuliyyəti və Qanuni İstifadə",
-            "body": "Tətbiqdən yalnız qüvvədə olan qanunlara uyğun məqsədlər üçün istifadə etməlisiniz. Ziyarət etdiyiniz veb saytlar, endirdiyiniz fayllar, quraşdırdığınız Firefox (.xpi) əlavələri və ya yaratdığınız UserScript skriptlərinin məzmunu və təhlükəsizliyinə görə istifadəçi özü məsuliyyət daşıyır."
+            "body": "Tətbiqdən yalnız qüvvədə olan qanunlara uyğun məqsədlər üçün istifadə etməlisiniz. Ziyarət etdiyiniz veb saytlar, endirdiyiniz fayllar, quraşdırdığınız Firefox (.xpi) əlavələri (o cümlədən Mozilla Add-ons — addons.mozilla.org üzərindən), yaratdığınız UserScript skriptləri, abunə olduğunuz filtr siyahıları və idxal etdiyiniz CSV/JSON şifrə fayllarının məzmunu və təhlükəsizliyinə görə istifadəçi özü məsuliyyət daşıyır."
           },
           {
-            "heading": "4. Üçüncü Tərəf Xidmətləri və Əlavələr",
-            "body": "Brauzerdə seçilən axtarış mühərrikləri (DuckDuckGo, Google, Bing, Yahoo, Yandex, Brave Search, Startpage), daxil olduğunuz veb saytlar və quraşdırdığınız xarici genişlənmələr müvafiq üçüncü tərəflərin öz şərtləri və məxfilik siyasətləri ilə tənzimlənir."
+            "heading": "4. Üçüncü Tərəf Xidmətləri, Xəbərlər və Reklamlar",
+            "body": "Brauzerdə seçilən axtarış mühərrikləri (DuckDuckGo, Google, Bing, Yahoo, Yandex, Brave Search, Startpage), daxil olduğunuz veb saytlar, Mozilla Add-ons (addons.mozilla.org) və xarici genişlənmələr müvafiq üçüncü tərəflərin öz şərtləri ilə tənzimlənir. Yeni vərəq səhifəsindəki isteğe bağlı xəbər lentində göstərilən başlıqlar və keçidlər müstəqil xəbər nəşrlərinin (RSS/Atom) mülkiyyətidir. Xəbər lenti adi vərəqlərdə aktiv olduqda Google AdMob vasitəsilə qeyri-fərdiləşdirilmiş native reklamlar (npa=1, Google UMP razılıq mexanizmi ilə) göstərilə bilər; Gizli (Incognito) vərəqlərdə və ya xəbər lenti söndürüldükdə reklamlar göstərilmir."
           },
           {
-            "heading": "5. Açıq Mənbə Komponentləri",
-            "body": "Səfər Brauzer Mozilla GeckoView (MPL-2.0) və digər açıq mənbəli kitabxanalardan istifadə edir. Müvafiq lisenziya bildirişləri tətbiq daxilində \"Açıq Mənbə Lisenziyaları\" bölməsində tam şəkildə göstərilir."
+            "heading": "5. Tətbiq Lisenziyası və Mülkiyyət Hüquqları",
+            "body": "Ayrı açıq mənbə lisenziya faylı başqa cür göstərmədikcə, Səfər Brauzerin orijinal mənbə kodu, istifadəçi interfeysi, dizaynı, adı və loqosu tərtibatçının müstəsna mülkiyyətidir və bütün hüquqlar qorunur. Sizə Tətbiqdən şəxsi, qeyri-kommersiya məqsədli istifadə üçün məhdud, geri çağırıla bilən, qeyri-eksklüziv lisenziya verilir. Qanunvericiliyin və ya müvafiq açıq mənbə lisenziyalarının açıq icazə verdiyi hallar istisna olmaqla, Tətbiqin icazəsiz yenidən paylanması, satışı və ya kommersiya məqsədli dəyişdirilməsi qadağandır."
           },
           {
-            "heading": "6. Zəmanətdən İmtina və Məsuliyyət Məhdudiyyəti",
-            "body": "Tətbiq \"OLDUĞU KİMİ\" və \"MÖVCUD OLDUĞU KİMİ\" təqdim edilir. Qanunvericiliyin icazə verdiyi maksimum həddə tərtibatçı fasiləsiz işləmə, üçüncü tərəf saytların uyğunluğu və ya dolayı zərərlərə görə zəmanət vermir."
+            "heading": "6. Açıq Mənbə Komponentləri və Üçüncü Tərəf SDK-ları",
+            "body": "Səfər Brauzer Mozilla GeckoView (MPL-2.0), Android Jetpack/Compose, Room, DataStore, OkHttp, Coil və AboutLibraries kimi açıq mənbəli kitabxanalardan, eləcə də Google Play Services Ads (AdMob) və Google User Messaging Platform (UMP) SDK-larından istifadə edir. Açıq mənbəli komponentlərə aid tam lisenziya mətnləri və müəllif hüquqları tətbiq daxilində \"Açıq Mənbə Lisenziyaları\" (AboutLibraries) bölməsində göstərilir və müvafiq açıq mənbə lisenziyaları (MPL-2.0, Apache-2.0 və s.) öz komponentləri üçün bu Tətbiq Lisenziyasından üstün tutulur."
           },
           {
-            "heading": "7. Şərtlərin Yenilənməsi",
-            "body": "Bu İstifadə Şərtləri tətbiqin yeni versiyaları ilə yenilənə bilər. Yeniləmələrdən sonra tətbiqdən istifadəyə davam etməyiniz yenilənmiş şərtləri qəbul etdiyiniz anlamına gəlir."
+            "heading": "7. Zəmanətdən İmtina və Məsuliyyət Məhdudiyyəti",
+            "body": "Tətbiq \"OLDUĞU KİMİ\" və \"MÖVCUD OLDUĞU KİMİ\" heç bir zəmanət verilmədən təqdim edilir. Qanunvericiliyin icazə verdiyi maksimum həddə tərtibatçı fasiləsiz işləmə, üçüncü tərəf saytların, əlavələrin, filtr siyahılarının, RSS xəbər mənbələrinin və ya reklam şəbəkələrinin uyğunluğu və ya dolayı/nəticəvi zərərlərə görə məsuliyyət daşımır."
+          },
+          {
+            "heading": "8. Şərtlərin Yenilənməsi",
+            "body": "Bu İstifadə və Lisenziya Şərtləri tətbiqin yeni versiyaları ilə yenilənə bilər. Yeniləmələrdən sonra tətbiqdən istifadəyə davam etməyiniz yenilənmiş şərtləri qəbul etdiyiniz anlamına gəlir."
           }
         ]
       },
       "privacy": {
         "title": "Məxfilik Siyasəti",
-        "lastUpdated": "Son yenilənmə: 15 Dekabr 2026",
-        "summary": "Səfər Brauzer baxış tarixçənizi, axtarışlarınızı və şifrələrinizi toplamır və xarici serverlərə göndərmir.",
+        "lastUpdated": "Son yenilənmə: 26 Dekabr 2026",
+        "summary": "Səfər Brauzer baxış tarixçənizi, axtarışlarınızı və şifrələrinizi tərtibatçı serverlərinə göndərmir. Şəbəkə sorğuları və reklamlar yalnız aşağıda şəffaf şəkildə göstərilən hallarda icra olunur.",
         "sections": [
           {
-            "heading": "1. Sıfır Telemetriya və Şəxsi Məlumatların Toplanmaması",
-            "body": "Səfər Brauzer baxış tarixçənizi, ziyarət etdiyiniz ünvanları, əlfəcinlərinizi, axtarış sorğularınızı və ya istifadəçi davranışınızı izləyən heç bir telemetriya və ya analitika toplamır, saxlamır və satmır."
+            "heading": "1. Tərtibatçı Telemetriyasının Olmaması",
+            "body": "Səfər Brauzer baxış tarixçənizi, ziyarət etdiyiniz ünvanları, əlfəcinlərinizi, axtarış sorğularınızı və ya davranış analitikanızı tərtibatçının idarə etdiyi heç bir serverə toplamır, saxlamır, satmır və ötürmür."
           },
           {
-            "heading": "2. Cihazdaxili Lokal Saxlama",
-            "body": "Brauzer parametrləri (DataStore Preferences), baxış tarixçəsi, sayt icazələri, sürətli keçidlər və UserScript skriptləri yalnız sizin cihazınızda lokal yaddaşda saxlanılır. İstənilən vaxt \"Sessiyanı Yandır və Sil\" və ya \"Tarixçəni Təmizlə\" funksiyası ilə bütün sessiya məlumatlarını, kukiləri və keşi dərhal silə bilərsiniz."
+            "heading": "2. Cihazdaxili Lokal Saxlama, Təmizləmə və Ehtiyat Nüsxə",
+            "body": "Parametrlər (DataStore), baxış tarixçəsi, endirmə qeydləri, sayt icazələri, UserScript skriptləri və quraşdırılmış veb tətbiqlər (PWA) yalnız cihazınızın lokal Room verilənlər bazasında (safer_vault_browser.db) saxlanılır. Tətbiqdə Android bulud ehtiyat nüsxələməsi deaktiv edilib (allowBackup=false). \"Sessiyanı Yandır və Sil\", \"Tarixçəni Təmizlə\", \"Çıxışda Təmizlə\" və sayt üzrə kukilərin/yaddaşın silinməsi (clearDataFromHost) ilə məlumatları istənilən vaxt təmizləyə bilərsiniz."
           },
           {
             "heading": "3. Gizli Rejim (Incognito) və FLAG_SECURE",
-            "body": "Gizli vərəqlər baxış tarixçəsini qeyd etmir, kukiləri təcrid edir və ekran görüntüsü ilə ekran yazılmasının qarşısını almaq üçün sistem səviyyəli FLAG_SECURE qorumasını aktivləşdirir."
+            "body": "Gizli vərəqlər baxış tarixçəsini qeyd etmir, kukiləri təcrid edir, xəbər lentini və AdMob reklamlarını yükləmir və ya göstərmir, yerli ünvan sətri təkliflərində tarixçədən istifadə etmir və ekran görüntüsü ilə ekran yazılmasının qarşısını almaq üçün sistem səviyyəli FLAG_SECURE qorumasını aktivləşdirir."
           },
           {
-            "heading": "4. Biometrik Şifrə Anbarı",
-            "body": "Şifrə anbarında saxladığınız giriş məlumatları Android Keystore və AES-256-GCM şifrələməsi ilə qorunur, yalnız biometrik təsdiqdən (barmaq izi, üz tanıma və ya cihaz PIN-i) sonra lokal olaraq açılır və heç vaxt cihazdan kənara göndərilmir."
+            "heading": "4. Biometrik Şifrə Anbarı və Autofill Xidməti",
+            "body": "Şifrə anbarında saxladığınız istifadəçi adları və şifrələr Android Keystore və AES-256-GCM şifrələməsi ilə (hər sahə üçün unikal təsadüfi IV) cihaz daxilində qorunur. İstəyə bağlı lokal ana şifrə və bərpa açarı PBKDF2WithHmacSHA256 (100.000 iterasiya) ilə lokal heşlənir, isteğe bağlı bərpa e-poçtu yalnız cihazda saxlanılır. Məlumatlar yalnız biometrik təsdiq, cihaz PIN-i/kilidi və ya lokal ana şifrə ilə açılır və cihazdan kənara göndərilmir. Android Avtomatik Doldurma (Autofill) xidməti və CSV/JSON şifrə idxalı tamamilə cihaz daxilində işləyir."
           },
           {
-            "heading": "5. Şəbəkə Sorğuları və Üçüncü Tərəf Bağlantıları",
-            "body": "Ünvan sətrində yazdığınız sorğular və ya aktivləşdirilmiş axtarış təklifləri yalnız seçdiyiniz axtarış mühərrikinə göndərilir. Tətbiq yeniləmələrini yoxlayarkən cihaz GitHub Releases API (SabirliUgur/Safer-Browser-App) üzərindən yalnız ən son buraxılış versiyasını sorğulayır."
+            "heading": "5. Xəbər Lenti və Reklam SDK-ları (AdMob & UMP)",
+            "body": "Yalnız adi (Gizli olmayan) vərəqlərdə xəbər lenti aktiv olduqda cihazınız seçilmiş regionun RSS/Atom mənbələrinə kukisiz birbaşa HTTPS sorğuları (CookieJar.NO_COOKIES) göndərir. Xəbər lentində göstərilən native reklamlar üçün Google AdMob (npa=1 — qeyri-fərdiləşdirilmiş reklamlar) və Google User Messaging Platform (UMP) SDK-larından istifadə olunur. Ölçmə başlatması təxirə salınıb (DELAY_APP_MEASUREMENT_INIT=true) və reklam sorğuları yalnız UMP razılıq yoxlamasından sonra göndərilir. Ayarlardan Xəbər Lentini söndürmək həm RSS sorğularını, həm də AdMob reklam yükləməsini dayandırır. Reklamların çatdırılması və fırıldaqçılığın qarşısının alınması zamanı Google cihaz/şəbəkə texniki məlumatlarını (məs., IP ünvanı, cihaz növü, reklamla qarşılıqlı əlaqə) öz məxfilik siyasətinə uyğun emal edə bilər. Tələb olunan regionlarda Başlanğıc Səhifəsi ayarlarından Məxfilik Seçimləri (Privacy Options) formasına daxil ola bilərsiniz."
           },
           {
-            "heading": "6. Cihaz İcazələri",
-            "body": "Kamera, mikrofon və məkan icazələri yalnız saytlar tərəfindən tələb edildikdə və Təhlükəsizlik Panelindən sizin verdiyiniz qərar əsasında tətbiq olunur."
+            "heading": "6. DoH, Safe Browsing, Filtr Abunəlikləri və Əlavələr",
+            "body": "DNS-over-HTTPS (DoH) aktiv edildikdə (standart olaraq söndürülüb) DNS sorğularınız Cloudflare və ya Quad9 provayderinə şifrəli HTTPS üzərindən göndərilir; qatı rejimdə açıq DNS ehtiyatı olmadan IP ünvanları (1.1.1.1 / 9.9.9.9) istifadə olunur. Safe Browsing aktiv olduqda GeckoView zərərli, fişinq, istənməyən və təhlükəli sayt siyahılarını yoxlayır. İstifadəçi tərəfindən əlavə edilən HTTPS filtr siyahıları SSRF/yönləndirmə və 5 MB ölçü qorunması ilə endirilir və yalnız lokal keşlənir. Firefox əlavələrini (.xpi) nəzərdən keçirmək və ya quraşdırmaq addons.mozilla.org və ya istifadəçinin göstərdiyi HTTPS .xpi ünvanlarına müraciət edir; quraşdırma yalnız açıq icazə/gizli rejim təsdiqi ilə aparılır və texniki/qarşılıqlı əlaqə məlumatı toplanması söndürülür."
+          },
+          {
+            "heading": "7. Cihazdaxili Tərcümə",
+            "body": "Səhifə tərcüməsi Mozilla GeckoView-un cihazdaxili tərcümə mühərriki ilə yerinə yetirilir. Zəruri dil modelləri cihazınıza endirilir; səhifə mətni xarici tərcümə proksi serverlərinə göndərilmir."
+          },
+          {
+            "heading": "8. Axtarış Mühərrikləri, Təkliflər və Yeniləmə Yoxlaması",
+            "body": "Ünvan sətrində yazdığınız axtarış sorğuları seçdiyiniz axtarış mühərrikinə göndərilir. İstəyə bağlı uzaqdan axtarış təklifləri aktiv olduqda (Ayarlardan söndürülə bilər), sorğular seçilmiş mühərrikin təklif ünvanına göndərilir və nəticə boş olduqda DuckDuckGo-ya (DuckDuckGo seçilibsə Google-a) keçid edilir. Tətbiq yeniləmələrini yoxlayarkən cihaz yalnız ictimai GitHub Releases API (SabirliUgur/Safer-Browser-App) üzərindən ən son buraxılış versiyasını sorğulayır."
+          },
+          {
+            "heading": "9. Cihaz İcazələri",
+            "body": "Kamera, mikrofon və məkan icazələri yalnız saytlar tələb etdikdə soruşulur və Təhlükəsizlik Panelindəki sayt üzrə qərarlarınıza (Bir dəfə icazə ver / Həmişə / Blokla) tabe olur. Biometrik icazə Şifrə Anbarı üçün, Ön Plan Xidməti (media playback) və Bildiriş icazələri arxa plan media nəzarəti üçün, Qısayol Əlavə Etmə icazəsi PWA qısayolları üçün, REQUEST_INSTALL_PACKAGES icazəsi isə yalnız istifadəçinin başlatdığı APK yeniləmələri/endirmələri üçün istifadə olunur."
           }
         ]
       }
@@ -73,67 +89,83 @@
     "en": {
       "tos": {
         "title": "Terms of Service",
-        "lastUpdated": "Last updated: December 15, 2026",
-        "summary": "By using Səfər Browser, you agree to the following terms and conditions.",
+        "lastUpdated": "Last updated: December 26, 2026",
+        "summary": "By using Səfər Browser (v0.1.5.0 and later), you agree to the following terms of use and license conditions.",
         "sections": [
           {
             "heading": "1. Acceptance of Terms",
-            "body": "By installing or using Səfər Browser (\"the App\"), you agree to be bound by these Terms of Service and our Privacy Policy. If you do not agree with these terms, please discontinue use of the App."
+            "body": "By installing or using Səfər Browser (\"the App\"), you agree to be bound by these Terms of Service, License Terms, and our Privacy Policy. If you do not agree with these terms, please discontinue use of the App."
           },
           {
-            "heading": "2. Privacy-First Browser Engine",
-            "body": "Səfər Browser is built on Mozilla GeckoView and provides privacy and security tools including Enhanced Tracking Protection (ETP Strict), HTTPS-Only mode, Global Privacy Control (GPC), instant session wipe (Burn Session), and a local encrypted Biometric Credential Vault."
+            "heading": "2. Browser Engine & Core Features",
+            "body": "Səfər Browser is built on Mozilla GeckoView and provides Enhanced Tracking Protection (ETP Strict), Total Cookie Protection, Bounce Tracking Protection, Query Parameter Stripping, Fingerprinting Protection, WebRTC local IP obfuscation, HTTPS-Only mode, Global Privacy Control (GPC), optional DNS-over-HTTPS (Cloudflare, Quad9), Safe Browsing, on-device translation, session wiping (Burn Session, Clear on Exit, and per-site data clearing), background media playback, PWA installation, a locally encrypted Biometric Credential Vault, and an Android Autofill Service."
           },
           {
             "heading": "3. Acceptable Use & User Responsibility",
-            "body": "You agree to use the App only for lawful purposes. You are solely responsible for the websites you visit, files you download, third-party Firefox (.xpi) add-ons you install, and custom UserScripts you run."
+            "body": "You agree to use the App only for lawful purposes. You are solely responsible for the websites you visit, files you download, third-party Firefox (.xpi) add-ons you install (including via Mozilla Add-ons at addons.mozilla.org), custom UserScripts you run, filter list subscriptions you add, and CSV/JSON credential files you import."
           },
           {
-            "heading": "4. Third-Party Websites & Services",
-            "body": "Selected search engines (DuckDuckGo, Google, Bing, Yahoo, Yandex, Brave Search, Startpage), external websites, and third-party extensions operate independently and are governed by their own terms and privacy policies."
+            "heading": "4. Third-Party Services, News Content & Advertising",
+            "body": "Selected search engines (DuckDuckGo, Google, Bing, Yahoo, Yandex, Brave Search, Startpage), external websites, Mozilla Add-ons (addons.mozilla.org), and third-party extensions are governed by their own terms and policies. Headlines and links displayed in the optional New Tab news feed remain the property of their respective RSS/Atom publishers. When the news feed is enabled on standard tabs, non-personalized native ads (npa=1) may be served via Google AdMob with Google UMP consent management; ads are never shown in Incognito tabs or when the news feed is turned off."
           },
           {
-            "heading": "5. Open Source Software",
-            "body": "Səfər Browser incorporates open-source components such as Mozilla GeckoView (MPL-2.0) and Android Jetpack libraries. Full attributions and license texts are available inside the App under Open Source Licenses."
+            "heading": "5. Application License & Proprietary Rights",
+            "body": "Unless otherwise stated in a separate open-source license file, Səfər Browser's original source code, user interface, design, branding, and logo are the property of the developer, with all rights reserved. You are granted a limited, revocable, non-exclusive license to use the App for personal, non-commercial purposes. Unauthorized redistribution, resale, or commercial modification is prohibited except as permitted by applicable law or governing open-source licenses."
           },
           {
-            "heading": "6. Disclaimer of Warranties & Limitation of Liability",
-            "body": "The App is provided \"AS IS\" and \"AS AVAILABLE\" without warranties of any kind. To the maximum extent permitted by applicable law, the developer is not liable for indirect, incidental, or consequential damages resulting from use of the App."
+            "heading": "6. Open Source Components & Third-Party SDKs",
+            "body": "Səfər Browser incorporates open-source libraries including Mozilla GeckoView (MPL-2.0), Android Jetpack/Compose, Room, DataStore, OkHttp, Coil, and AboutLibraries, as well as third-party SDKs including Google Play Services Ads (AdMob) and Google User Messaging Platform (UMP). Complete open-source attributions and license texts are available inside the App under Open Source Licenses (AboutLibraries). Open-source licenses (such as MPL-2.0 and Apache-2.0) take precedence for their respective components."
           },
           {
-            "heading": "7. Changes to These Terms",
-            "body": "These Terms of Service may be updated alongside new releases of the App. Continued use after updates takes effect constitutes acceptance of the revised terms."
+            "heading": "7. Disclaimer of Warranties & Limitation of Liability",
+            "body": "The App is provided \"AS IS\" and \"AS AVAILABLE\" without warranties of any kind. To the maximum extent permitted by applicable law, the developer is not liable for uninterrupted operation, compatibility of third-party websites, extensions, filter lists, RSS feeds, or ad networks, or indirect, incidental, or consequential damages."
+          },
+          {
+            "heading": "8. Changes to These Terms",
+            "body": "These Terms of Service and License Terms may be updated alongside new releases of the App. Continued use after updates take effect constitutes acceptance of the revised terms."
           }
         ]
       },
       "privacy": {
         "title": "Privacy Policy",
-        "lastUpdated": "Last updated: December 15, 2026",
-        "summary": "Səfər Browser does not collect, track, or transmit your browsing history, searches, or passwords to developer servers.",
+        "lastUpdated": "Last updated: December 26, 2026",
+        "summary": "Səfər Browser does not send your browsing history, searches, or passwords to developer servers. Network requests and ad delivery occur only as transparently disclosed below.",
         "sections": [
           {
-            "heading": "1. Zero Telemetry & No Personal Data Collection",
-            "body": "Səfər Browser does not collect, sell, or upload browsing history, visited URLs, search queries, bookmarks, or behavioral analytics to any developer-controlled servers."
+            "heading": "1. Zero Developer Telemetry",
+            "body": "Səfər Browser does not collect, store, sell, or upload your browsing history, visited URLs, search queries, bookmarks, or behavioral analytics to any developer-controlled servers."
           },
           {
-            "heading": "2. On-Device Local Storage",
-            "body": "Preferences (DataStore), browsing history, per-site permissions, quick shortcuts, and UserScripts are stored strictly on your device. You can wipe cookies, cache, site storage, and browsing history at any time using Burn & Wipe Session or Clear History."
+            "heading": "2. On-Device Local Storage, Clearing & Backup Policy",
+            "body": "Preferences (DataStore), browsing history, download records, per-site permissions, UserScripts, and installed PWAs are stored strictly in your device's local Room database (safer_vault_browser.db). Android cloud backups are disabled (allowBackup=false). You can wipe cookies, cache, site storage, and history at any time using Burn Session, Clear History, Clear on Exit, or per-site data clearing (clearDataFromHost)."
           },
           {
             "heading": "3. Incognito Mode & FLAG_SECURE",
-            "body": "Incognito tabs do not record browsing history, isolate site cookies, and enforce Android's FLAG_SECURE screen protection to block screenshots and screen recording while active."
+            "body": "Incognito tabs do not record browsing history, isolate site cookies, do not load or display the news feed or AdMob ads, exclude history from local omnibox suggestions, and enforce Android's FLAG_SECURE screen protection to block screenshots and screen recording while active."
           },
           {
-            "heading": "4. Biometric Credential Vault",
-            "body": "Saved logins in Səfər Vault are encrypted on-device using Android Keystore and AES-256-GCM. Credentials can only be decrypted locally after biometric or device credential authentication and never leave your device."
+            "heading": "4. Biometric Credential Vault & Autofill Service",
+            "body": "Saved usernames and passwords in Səfər Vault are encrypted on-device using Android Keystore and AES-256-GCM with a unique random IV per field. Optional local master passwords and recovery keys are hashed locally using PBKDF2WithHmacSHA256 (100,000 iterations), and any optional recovery email is stored strictly on-device. Credentials are decrypted locally only after biometric, device PIN/lock, or local master password verification and never leave your device. The Android Autofill Service and CSV/JSON password importer operate strictly on-device."
           },
           {
-            "heading": "5. Network Connections & Search Providers",
-            "body": "Search queries and optional search suggestions are sent only to the search engine you select. When checking for app updates, Səfər queries the public GitHub Releases endpoint (SabirliUgur/Safer-Browser-App) solely to check version availability."
+            "heading": "5. News Feed & Advertising SDKs (AdMob & UMP)",
+            "body": "Only when the New Tab news feed is enabled on standard (non-Incognito) tabs, your device fetches RSS/Atom XML feeds directly over HTTPS without cookies (CookieJar.NO_COOKIES) from selected regional publishers. The news feed uses Google AdMob (configured with npa=1 for non-personalized ads) and the Google User Messaging Platform (UMP) SDK. App measurement initialization is delayed (DELAY_APP_MEASUREMENT_INIT=true), and ad requests are made only after consent checks. Disabling the News Feed in Settings stops both RSS requests and AdMob ad loading. Google may process technical device/network metadata (such as IP address, device type, and ad interaction metrics) for ad delivery and fraud prevention under Google's Privacy Policy. Where required, you may update your choices through the Privacy Options form in Home Page settings."
           },
           {
-            "heading": "6. Device Permissions",
-            "body": "Camera, microphone, and location permissions are requested only when a website requires them and are governed by your explicit per-site settings in the Security Dashboard."
+            "heading": "6. DoH, Safe Browsing, Filter Subscriptions & Add-ons",
+            "body": "When DNS-over-HTTPS (DoH) is enabled (off by default), DNS queries are sent over encrypted HTTPS to Cloudflare or Quad9; strict mode uses IP endpoints (1.1.1.1 / 9.9.9.9) without plaintext DNS fallback. When Safe Browsing is enabled, GeckoView checks URLs against malware, phishing, unwanted, and harmful site lists. User-added HTTPS filter lists are downloaded with SSRF/redirect and 5 MB size protections and cached locally. Browsing or installing Firefox add-ons (.xpi) contacts addons.mozilla.org or user-specified HTTPS .xpi URLs, with explicit user permission and private-mode prompts and technical/interaction data collection disabled."
+          },
+          {
+            "heading": "7. On-Device Translation",
+            "body": "Page translation runs inside GeckoView's built-in on-device translation engine. Required language models are downloaded locally, and webpage text is not transmitted to external translation proxy servers."
+          },
+          {
+            "heading": "8. Search Providers, Autocomplete Suggestions & Update Checks",
+            "body": "Search queries are sent only to the search engine you select. When optional remote search suggestions are enabled (which can be disabled in Settings), queries are sent to the selected engine's suggest endpoint and fall back to DuckDuckGo (or Google if DuckDuckGo is selected) when empty. When checking for app updates, Səfər queries only the public GitHub Releases API (SabirliUgur/Safer-Browser-App) to check version availability."
+          },
+          {
+            "heading": "9. Device Permissions",
+            "body": "Camera, microphone, and location permissions are requested only when a website asks for them and follow your per-site prompt decisions (Allow once / Always / Block) in the Security Dashboard. Biometric access protects the Vault; foreground media playback and notifications support background audio/video controls; shortcut installation supports PWAs; and REQUEST_INSTALL_PACKAGES is used solely for user-initiated APK updates or downloads."
           }
         ]
       }
@@ -141,67 +173,83 @@
     "tr": {
       "tos": {
         "title": "Kullanım Şartları",
-        "lastUpdated": "Son güncelleme: 15 Aralık 2026",
-        "summary": "Səfər Tarayıcıyı kullanarak aşağıdaki şartları kabul etmiş olursunuz.",
+        "lastUpdated": "Son güncelleme: 26 Aralık 2026",
+        "summary": "Səfər Tarayıcıyı (v0.1.5.0 ve sonrası) kullanarak aşağıdaki kullanım ve lisans şartlarını kabul etmiş olursunuz.",
         "sections": [
           {
             "heading": "1. Şartların Kabulü",
-            "body": "Səfər Tarayıcıyı (\"Uygulama\") yükleyerek veya kullanarak bu Kullanım Şartlarını ve Gizlilik Politikasını kabul etmiş sayılırsınız. Şartları kabul etmiyorsanız lütfen uygulamayı kullanmayın."
+            "body": "Səfər Tarayıcıyı (\"Uygulama\") yükleyerek veya kullanarak bu Kullanım Şartlarını, Lisans Şartlarını ve Gizlilik Politikasını kabul etmiş sayılırsınız. Şartları kabul etmiyorsanız lütfen uygulamayı kullanmayı bırakın."
           },
           {
-            "heading": "2. Gizlilik Odaklı Tarayıcı Altyapısı",
-            "body": "Səfər Tarayıcı, Mozilla GeckoView motoru üzerine inşa edilmiştir ve Gelişmiş İzlenme Koruması (ETP), Yalnızca HTTPS modu, Küresel Gizlilik Kontrolü (GPC), tek dokunuşla oturum silme ve yerel şifreli Biyometrik Şifre Kasası gibi araçlar sunar."
+            "heading": "2. Tarayıcı Motoru ve Temel Özellikler",
+            "body": "Səfər Tarayıcı, Mozilla GeckoView motoru üzerine kuruludur ve Gelişmiş İzlenme Koruması (ETP Strict), Total Cookie Protection, sıçrama izleme koruması (Bounce Tracking Protection), sorgu parametresi temizleme, parmak izi koruması (Fingerprinting Protection), WebRTC yerel IP maskeleme, Yalnızca HTTPS modu, Küresel Gizlilik Kontrolü (GPC), isteğe bağlı DNS-over-HTTPS (Cloudflare, Quad9), Safe Browsing, cihaz içi çeviri, oturum silme (Yak ve Sil, Çıkışta Temizle ve site bazlı veri silme), arka planda medya oynatma, PWA kurulumu, yerel şifreli Biyometrik Şifre Kasası ve Android Otomatik Doldurma (Autofill) hizmeti sunar."
           },
           {
             "heading": "3. Kullanıcı Sorumluluğu",
-            "body": "Uygulamayı yalnızca yürürlükteki yasalara uygun şekilde kullanmalısınız. Ziyaret ettiğiniz web siteleri, indirdiğiniz dosyalar, yüklediğiniz Firefox (.xpi) eklentileri ve özel UserScript betiklerinin güvenliği ve içeriğinden kullanıcı sorumludur."
+            "body": "Uygulamayı yalnızca yürürlükteki yasalara uygun şekilde kullanmalısınız. Ziyaret ettiğiniz web siteleri, indirdiğiniz dosyalar, yüklediğiniz Firefox (.xpi) eklentileri (Mozilla Add-ons — addons.mozilla.org dahil), özel UserScript betikleri, filtre abonelikleri ve içe aktarılan CSV/JSON şifre dosyalarının güvenliği ve içeriğinden kullanıcı sorumludur."
           },
           {
-            "heading": "4. Üçüncü Taraf Hizmetler",
-            "body": "Seçtiğiniz arama motorları (DuckDuckGo, Google, Bing, Yahoo, Yandex, Brave Search, Startpage), ziyaret edilen web siteleri ve harici eklentiler kendi şartları ve gizlilik politikalarına tabidir."
+            "heading": "4. Üçüncü Taraf Hizmetler, Haberler ve Reklamlar",
+            "body": "Seçtiğiniz arama motorları (DuckDuckGo, Google, Bing, Yahoo, Yandex, Brave Search, Startpage), ziyaret edilen web siteleri, Mozilla Add-ons (addons.mozilla.org) ve harici eklentiler kendi şartlarına tabidir. Yeni sekme haber akışındaki başlık ve bağlantılar ilgili RSS/Atom yayıncılarına aittir. Haber akışı standart sekmelerde açıkken Google AdMob aracılığıyla kişiselleştirilmemiş native reklamlar (npa=1, Google UMP izin yönetimiyle) gösterilebilir; Gizli sekmelerde veya haber akışı kapalıyken reklam gösterilmez."
           },
           {
-            "heading": "5. Açık Kaynak Bileşenler",
-            "body": "Səfər Tarayıcı, Mozilla GeckoView (MPL-2.0) ve Android Jetpack kütüphaneleri dahil açık kaynaklı yazılımlar içerir. İlgili lisans bildirimleri uygulama içindeki Açık Kaynak Lisansları bölümünde yer alır."
+            "heading": "5. Uygulama Lisansı ve Mülkiyet Hakları",
+            "body": "Ayrı bir açık kaynak lisans dosyası belirtilmedikçe Səfər Tarayıcı'nın özgün kaynak kodu, arayüzü, tasarımı, adı ve logosu geliştiriciye aittir ve tüm hakları saklıdır. Size kişisel, ticari olmayan kullanım için sınırlı, geri alınabilir ve münhasır olmayan bir lisans verilir. Yürürlükteki hukuk veya geçerli açık kaynak lisansları izin vermedikçe izinsiz yeniden dağıtım, satış veya ticari değişiklik yasaktır."
           },
           {
-            "heading": "6. Garanti Reddi ve Sorumluluk Sınırı",
-            "body": "Uygulama \"OLDUĞU GİBİ\" sunulmaktadır. Uygulanabilir hukukun izin verdiği azami ölçüde geliştirici, kesintisiz çalışma veya dolaylı zararlardan sorumlu tutulamaz."
+            "heading": "6. Açık Kaynak Bileşenler ve Üçüncü Taraf SDK'lar",
+            "body": "Səfər Tarayıcı; Mozilla GeckoView (MPL-2.0), Android Jetpack/Compose, Room, DataStore, OkHttp, Coil ve AboutLibraries gibi açık kaynaklı kütüphanelerin yanı sıra Google Play Services Ads (AdMob) ve Google User Messaging Platform (UMP) SDK'larını içerir. Tam lisans bildirimleri uygulama içindeki Açık Kaynak Lisansları (AboutLibraries) bölümünde yer alır ve ilgili bileşenler için açık kaynak lisansları (MPL-2.0, Apache-2.0 vb.) önceliklidir."
           },
           {
-            "heading": "7. Şartlardaki Değişiklikler",
-            "body": "Bu şartlar yeni uygulama sürümleriyle güncellenebilir. Güncellemeden sonra uygulamayı kullanmaya devam etmeniz yeni şartları kabul ettiğiniz anlamına gelir."
+            "heading": "7. Garanti Reddi ve Sorumluluk Sınırı",
+            "body": "Uygulama \"OLDUĞU GİBİ\" ve \"MEVCUT OLDUĞU ŞEKİLDE\" sunulmaktadır. Uygulanabilir hukukun izin verdiği azami ölçüde geliştirici; kesintisiz çalışma, üçüncü taraf siteler, eklentiler, filtre listeleri, RSS kaynakları, reklam ağları veya dolaylı/sonuçsal zararlardan sorumlu tutulamaz."
+          },
+          {
+            "heading": "8. Şartlardaki Değişiklikler",
+            "body": "Bu Kullanım ve Lisans Şartları yeni uygulama sürümleriyle güncellenebilir. Güncellemeden sonra uygulamayı kullanmaya devam etmeniz yeni şartları kabul ettiğiniz anlamına gelir."
           }
         ]
       },
       "privacy": {
         "title": "Gizlilik Politikası",
-        "lastUpdated": "Son güncelleme: 15 Aralık 2026",
-        "summary": "Səfər Tarayıcı tarama geçmişinizi, aramalarınızı veya şifrelerinizi toplamaz ve harici sunuculara göndermez.",
+        "lastUpdated": "Son güncelleme: 26 Aralık 2026",
+        "summary": "Səfər Tarayıcı tarama geçmişinizi, aramalarınızı veya şifrelerinizi geliştirici sunucularına göndermez. Ağ istekleri ve reklam gösterimi yalnızca aşağıda açıklanan şekilde gerçekleşir.",
         "sections": [
           {
-            "heading": "1. Sıfır Telemetri ve Veri Toplamama",
-            "body": "Səfər Tarayıcı; tarama geçmişinizi, ziyaret ettiğiniz adresleri, arama sorgularınızı veya kullanım alışkanlıklarınızı geliştirici sunucularına aktarmaz, saklamaz ve üçüncü taraflara satmaz."
+            "heading": "1. Geliştirici Telemetrisi Yoktur",
+            "body": "Səfər Tarayıcı; tarama geçmişinizi, ziyaret ettiğiniz adresleri, yer imlerinizi, arama sorgularınızı veya davranışsal istatistiklerinizi geliştirici kontrolündeki hiçbir sunucuya aktarmaz, saklamaz ve satmaz."
           },
           {
-            "heading": "2. Cihaz İçi Yerel Depolama",
-            "body": "Tercihler (DataStore), tarama geçmişi, site izinleri, hızlı kısayollar ve UserScript betikleri yalnızca cihazınızda yerel olarak saklanır. Çerezleri, önbelleği ve geçmişi istediğiniz zaman tek dokunuşla tamamen silebilirsiniz."
+            "heading": "2. Cihaz İçi Yerel Depolama, Temizleme ve Yedekleme",
+            "body": "Tercihler (DataStore), tarama geçmişi, indirme kayıtları, site izinleri, UserScript betikleri ve PWA kayıtları yalnızca cihazınızdaki yerel Room veritabanında (safer_vault_browser.db) saklanır. Android bulut yedeklemesi kapalıdır (allowBackup=false). Yak ve Sil, Geçmişi Temizle, Çıkışta Temizle ve site bazlı veri silme (clearDataFromHost) ile verileri istediğiniz zaman silebilirsiniz."
           },
           {
             "heading": "3. Gizli Mod ve FLAG_SECURE",
-            "body": "Gizli sekmeler geçmiş tutmaz, site çerezlerini izole eder ve aktifken ekran görüntüsü ile ekran kaydını engellemek için sistem düzeyinde FLAG_SECURE korumasını etkinleştirir."
+            "body": "Gizli sekmeler geçmiş tutmaz, site çerezlerini izole eder, haber akışını ve AdMob reklamlarını yüklemez veya göstermez, yerel adres çubuğu önerilerinde geçmişi kullanmaz ve aktifken ekran görüntüsü ile ekran kaydını engellemek için sistem düzeyinde FLAG_SECURE korumasını etkinleştirir."
           },
           {
-            "heading": "4. Biyometrik Şifre Kasası",
-            "body": "Səfər Kasasına kaydedilen şifreler Android Keystore ve AES-256-GCM şifrelemesi ile korunur; yalnızca biyometrik doğrulama ile cihaz üzerinde çözülür ve asla cihaz dışına çıkarılmaz."
+            "heading": "4. Biyometrik Şifre Kasası ve Autofill",
+            "body": "Səfər Kasasına kaydedilen kullanıcı adları ve şifreler Android Keystore ve AES-256-GCM şifrelemesi ile (alan başına benzersiz rastgele IV) korunur. İsteğe bağlı yerel ana şifre ve kurtarma anahtarı PBKDF2WithHmacSHA256 (100.000 yineleme) ile yerel olarak özetlenir; isteğe bağlı kurtarma e-postası yalnızca cihazda tutulur. Veriler yalnızca biyometrik doğrulama, cihaz PIN'i/kilidi veya yerel ana şifre ile cihaz üzerinde çözülür ve cihaz dışına çıkmaz. Android Autofill ve CSV/JSON şifre içe aktarma tamamen cihaz içinde çalışır."
           },
           {
-            "heading": "5. Ağ Bağlantıları ve Güncelleme Denetimi",
-            "body": "Arama sorguları ve isteğe bağlı arama önerileri yalnızca seçtiğiniz arama motoruna iletilir. Uygulama güncellemesi kontrol edildiğinde yalnızca GitHub Releases API (SabirliUgur/Safer-Browser-App) üzerinden sürüm bilgisi sorgulanır."
+            "heading": "5. Haber Akışı ve Reklam SDK'ları (AdMob & UMP)",
+            "body": "Yalnızca standart (Gizli olmayan) sekmelerde haber akışı açıkken cihazınız seçili bölgesel yayıncıların RSS/Atom akışlarını çerezsiz doğrudan HTTPS (CookieJar.NO_COOKIES) ile alır. Haber akışındaki native reklamlar için Google AdMob (npa=1 kişiselleştirilmemiş reklam) ve Google UMP SDK kullanılır. Ölçüm başlatma geciktirilmiştir (DELAY_APP_MEASUREMENT_INIT=true) ve reklam istekleri yalnızca izin kontrolünden sonra gönderilir. Ayarlardan Haber Akışını kapatmak hem RSS isteklerini hem de AdMob reklam yüklemesini durdurur. Google, reklam sunumu ve sahtecilik önleme için teknik cihaz/ağ verilerini (IP adresi, cihaz türü, etkileşimler) kendi gizlilik politikasına göre işleyebilir. Gerekli bölgelerde Başlangıç Sayfası ayarlarından Gizlilik Seçenekleri formunu açabilirsiniz."
           },
           {
-            "heading": "6. Cihaz İzinleri",
-            "body": "Kamera, mikrofon ve konum izinleri yalnızca web siteleri talep ettiğinde ve Güvenlik Merkezindeki site izin ayarlarınıza göre uygulanır."
+            "heading": "6. DoH, Safe Browsing, Filtre Abonelikleri ve Eklentiler",
+            "body": "DNS-over-HTTPS (DoH) açıkken (varsayılan olarak kapalıdır) DNS sorguları şifreli HTTPS ile Cloudflare veya Quad9'a iletilir; katı modda düz metin DNS yedeği olmadan IP uç noktaları (1.1.1.1 / 9.9.9.9) kullanılır. Safe Browsing açıkken GeckoView zararlı, oltalama, istenmeyen ve tehlikeli site listelerini kontrol eder. Kullanıcı tarafından eklenen HTTPS filtre listeleri SSRF/yönlendirme ve 5 MB boyut korumalarıyla indirilip yerelde önbelleğe alınır. Firefox eklentilerine (.xpi) göz atmak veya yüklemek addons.mozilla.org ya da kullanıcı tarafından belirtilen HTTPS .xpi adreslerine bağlanır; yükleme yalnızca açık izin ve gizli mod onayıyla yapılır ve teknik/etkileşim verisi toplama kapalıdır."
+          },
+          {
+            "heading": "7. Cihaz İçi Çeviri",
+            "body": "Sayfa çevirisi GeckoView'un yerleşik cihaz içi çeviri motoruyla yapılır. Gerekli dil modelleri yerel olarak indirilir; sayfa metni harici çeviri proxy sunucularına gönderilmez."
+          },
+          {
+            "heading": "8. Arama Motorları, Öneriler ve Güncelleme Denetimi",
+            "body": "Arama sorguları yalnızca seçtiğiniz arama motoruna iletilir. İsteğe bağlı uzaktan arama önerileri açıkken (Ayarlardan kapatılabilir), sorgular seçili motorun öneri uç noktasına gönderilir ve boş sonuçta DuckDuckGo'ya (DuckDuckGo seçiliyse Google'a) düşer. Güncelleme kontrolü yalnızca halka açık GitHub Releases API (SabirliUgur/Safer-Browser-App) üzerinden sürüm bilgisini sorgular."
+          },
+          {
+            "heading": "9. Cihaz İzinleri",
+            "body": "Kamera, mikrofon ve konum izinleri yalnızca web siteleri talep ettiğinde sorulur ve Güvenlik Merkezindeki site bazlı kararlarınıza (Bir kez izin ver / Her zaman / Engelle) göre uygulanır. Biyometrik izin Kasa için, ön plan medya hizmeti ve bildirimler arka plan medya kontrolü için, kısayol izni PWA'lar için ve REQUEST_INSTALL_PACKAGES izni yalnızca kullanıcı tarafından başlatılan APK güncellemeleri/indirmeleri için kullanılır."
           }
         ]
       }
@@ -209,67 +257,83 @@
     "de": {
       "tos": {
         "title": "Nutzungsbedingungen",
-        "lastUpdated": "Stand: 15. Dezember 2026",
-        "summary": "Durch die Nutzung von Səfər Browser erklären Sie sich mit den folgenden Bedingungen einverstanden.",
+        "lastUpdated": "Stand: 26. Dezember 2026",
+        "summary": "Durch die Nutzung von Səfər Browser (ab v0.1.5.0) erklären Sie sich mit den folgenden Nutzungs- und Lizenzbedingungen einverstanden.",
         "sections": [
           {
             "heading": "1. Annahme der Bedingungen",
-            "body": "Mit der Installation oder Nutzung von Səfər Browser (\"die App\") stimmen Sie diesen Nutzungsbedingungen und der Datenschutzerklärung zu. Wenn Sie nicht einverstanden sind, nutzen Sie die App bitte nicht."
+            "body": "Mit der Installation oder Nutzung von Səfər Browser (\"die App\") stimmen Sie diesen Nutzungs- und Lizenzbedingungen sowie der Datenschutzerklärung zu. Wenn Sie nicht einverstanden sind, nutzen Sie die App bitte nicht."
           },
           {
-            "heading": "2. Datenschutzorientierte Browser-Funktionen",
-            "body": "Səfər Browser basiert auf Mozilla GeckoView und bietet erweiterten Tracking-Schutz (ETP), Nur-HTTPS-Modus, Global Privacy Control (GPC), sofortiges Sitzungslöschen sowie einen lokal verschlüsselten biometrischen Passwort-Tresor."
+            "heading": "2. Browser-Engine & Hauptfunktionen",
+            "body": "Səfər Browser basiert auf Mozilla GeckoView und bietet erweiterten Tracking-Schutz (ETP Strict), Total Cookie Protection, Bounce-Tracking-Schutz, Entfernung von Tracking-Parametern, Fingerprinting-Schutz, WebRTC-IP-Maskierung, Nur-HTTPS-Modus, Global Privacy Control (GPC), optionales DNS-over-HTTPS (Cloudflare, Quad9), Safe Browsing, lokale Übersetzung, Sitzungslöschung (Burn Session, Löschen beim Beenden und Löschen pro Website), Hintergrund-Medienwiedergabe, PWA-Installation, einen lokal verschlüsselten biometrischen Passwort-Tresor sowie einen Android-Autofill-Dienst."
           },
           {
             "heading": "3. Verantwortung der Nutzer",
-            "body": "Sie verpflichten sich, die App ausschließlich im Rahmen geltender Gesetze zu nutzen. Für besuchte Websites, heruntergeladene Dateien, installierte Firefox-Erweiterungen (.xpi) und eigene UserScripts sind Sie selbst verantwortlich."
+            "body": "Sie verpflichten sich, die App ausschließlich im Rahmen geltender Gesetze zu nutzen. Für besuchte Websites, heruntergeladene Dateien, installierte Firefox-Erweiterungen (.xpi, einschließlich über Mozilla Add-ons auf addons.mozilla.org), eigene UserScripts, Filterlisten-Abonnements und importierte CSV/JSON-Dateien sind Sie selbst verantwortlich."
           },
           {
-            "heading": "4. Dienste Dritter",
-            "body": "Ausgewählte Suchmaschinen (DuckDuckGo, Google, Bing, Yahoo, Yandex, Brave Search, Startpage), externe Websites und Drittanbieter-Erweiterungen unterliegen den jeweiligen Bedingungen und Datenschutzrichtlinien ihrer Anbieter."
+            "heading": "4. Dienste Dritter, Nachrichten & Werbung",
+            "body": "Ausgewählte Suchmaschinen (DuckDuckGo, Google, Bing, Yahoo, Yandex, Brave Search, Startpage), externe Websites, Mozilla Add-ons (addons.mozilla.org) und Erweiterungen unterliegen den jeweiligen Richtlinien ihrer Anbieter. Inhalte im optionalen News-Feed stammen von unabhängigen RSS/Atom-Herausgebern. Bei aktiviertem News-Feed in normalen Tabs können über Google AdMob nicht-personalisierte Anzeigen (npa=1) mit Google-UMP-Einwilligungsabfrage angezeigt werden; in Inkognito-Tabs oder bei deaktiviertem News-Feed erscheinen keine Anzeigen."
           },
           {
-            "heading": "5. Open-Source-Software",
-            "body": "Səfər Browser verwendet Open-Source-Komponenten wie Mozilla GeckoView (MPL-2.0) und Android-Jetpack-Bibliotheken. Vollständige Lizenzhinweise finden Sie im Bereich Open-Source-Lizenzen."
+            "heading": "5. App-Lizenz & Eigentumsrechte",
+            "body": "Sofern keine separate Open-Source-Lizenzdatei etwas anderes bestimmt, bleiben Quellcode, Benutzeroberfläche, Design, Name und Logo von Səfər Browser Eigentum des Entwicklers (alle Rechte vorbehalten). Sie erhalten eine beschränkte, widerrufliche, nicht-exklusive Lizenz für die persönliche, nicht-kommerzielle Nutzung. Unerlaubte Weiterverbreitung, Weiterverkauf oder kommerzielle Änderung ist untersagt, soweit nicht gesetzlich oder durch Open-Source-Lizenzen gestattet."
           },
           {
-            "heading": "6. Haftungsbeschränkung",
-            "body": "Die App wird \"WIE BESEHEN\" ohne ausdrückliche oder stillschweigende Gewährleistung bereitgestellt, soweit gesetzlich zulässig."
+            "heading": "6. Open-Source-Komponenten & Drittanbieter-SDKs",
+            "body": "Səfər Browser verwendet Open-Source-Bibliotheken wie Mozilla GeckoView (MPL-2.0), Android Jetpack/Compose, Room, DataStore, OkHttp, Coil und AboutLibraries sowie Drittanbieter-SDKs wie Google Play Services Ads (AdMob) und Google User Messaging Platform (UMP). Vollständige Hinweise finden Sie in der App unter Open-Source-Lizenzen (AboutLibraries). Für Open-Source-Komponenten gelten deren jeweilige Lizenzen (z. B. MPL-2.0, Apache-2.0) vorrangig."
           },
           {
-            "heading": "7. Änderungen",
-            "body": "Diese Nutzungsbedingungen können mit künftigen App-Versionen aktualisiert werden. Die fortgesetzte Nutzung gilt als Zustimmung zu den aktualisierten Bedingungen."
+            "heading": "7. Haftungsbeschränkung",
+            "body": "Die App wird \"WIE BESEHEN\" und \"WIE VERFÜGBAR\" ohne ausdrückliche oder stillschweigende Gewährleistung bereitgestellt. Soweit gesetzlich zulässig, haftet der Entwickler nicht für unterbrechungsfreien Betrieb, Drittanbieter-Websites, Erweiterungen, Filterlisten, RSS-Feeds, Werbenetzwerke oder mittelbare Schäden."
+          },
+          {
+            "heading": "8. Änderungen",
+            "body": "Diese Nutzungs- und Lizenzbedingungen können mit künftigen App-Versionen aktualisiert werden. Die fortgesetzte Nutzung gilt als Zustimmung zu den aktualisierten Bedingungen."
           }
         ]
       },
       "privacy": {
         "title": "Datenschutzerklärung",
-        "lastUpdated": "Stand: 15. Dezember 2026",
-        "summary": "Səfər Browser erhebt keine Telemetrie und sendet weder Ihren Verlauf noch Ihre Passwörter an Entwicklerserver.",
+        "lastUpdated": "Stand: 26. Dezember 2026",
+        "summary": "Səfər Browser sendet weder Ihren Verlauf noch Ihre Passwörter an Entwicklerserver. Netzwerkabrufe und Werbeeinblendungen erfolgen nur wie unten offengelegt.",
         "sections": [
           {
-            "heading": "1. Keine Telemetrie & keine Datenerfassung",
-            "body": "Səfər Browser erfasst, speichert oder verkauft keinen Browserverlauf, keine besuchten URLs, Suchanfragen oder Nutzungsstatistiken auf externen Entwicklerservern."
+            "heading": "1. Keine Entwickler-Telemetrie",
+            "body": "Səfər Browser erfasst, speichert, verkauft oder überträgt keinen Browserverlauf, keine besuchten URLs, Suchanfragen, Lesezeichen oder Nutzungsstatistiken an vom Entwickler betriebene Server."
           },
           {
-            "heading": "2. Lokale Speicherung auf dem Gerät",
-            "body": "Einstellungen (DataStore), Browserverlauf, Website-Berechtigungen, Schnellzugriffe und UserScripts werden ausschließlich lokal auf Ihrem Gerät gespeichert und können jederzeit gelöscht werden."
+            "heading": "2. Lokale Speicherung, Löschung & Backup-Richtlinie",
+            "body": "Einstellungen (DataStore), Verlauf, Downloads, Website-Berechtigungen, UserScripts und PWAs werden ausschließlich lokal in der Room-Datenbank (safer_vault_browser.db) gespeichert. Android-Cloud-Backups sind deaktiviert (allowBackup=false). Mit Burn Session, Verlauf löschen, Löschen beim Beenden und Website-Daten löschen (clearDataFromHost) können Daten jederzeit entfernt werden."
           },
           {
             "heading": "3. Inkognito-Modus & FLAG_SECURE",
-            "body": "Inkognito-Tabs speichern keinen Verlauf, isolieren Cookies und aktivieren FLAG_SECURE zum Schutz vor Screenshots und Bildschirmaufnahmen."
+            "body": "Inkognito-Tabs speichern keinen Verlauf, isolieren Cookies, laden und zeigen keinen News-Feed und keine AdMob-Anzeigen, schließen den Verlauf aus lokalen Adressleisten-Vorschlägen aus und aktivieren FLAG_SECURE zum Schutz vor Screenshots und Bildschirmaufnahmen."
           },
           {
-            "heading": "4. Biometrischer Passwort-Tresor",
-            "body": "Im Tresor gespeicherte Zugangsdaten werden mit Android Keystore und AES-256-GCM verschlüsselt, nur nach biometrischer Authentifizierung lokal entschlüsselt und verlassen niemals das Gerät."
+            "heading": "4. Biometrischer Tresor & Autofill",
+            "body": "Zugangsdaten werden lokal mit Android Keystore und AES-256-GCM (eindeutiger zufälliger IV pro Feld) verschlüsselt. Ein optionales lokales Master-Passwort und ein Wiederherstellungsschlüssel werden lokal mit PBKDF2WithHmacSHA256 (100.000 Iterationen) gehasht; eine optionale Wiederherstellungs-E-Mail bleibt nur auf dem Gerät. Daten werden nur lokal nach biometrischer Prüfung, Geräte-PIN oder lokalem Master-Passwort entschlüsselt. Autofill und CSV/JSON-Import arbeiten rein lokal."
           },
           {
-            "heading": "5. Netzwerkverbindungen",
-            "body": "Suchanfragen und optionale Suchvorschläge werden nur an die von Ihnen gewählte Suchmaschine gesendet. Die Update-Prüfung fragt lediglich die GitHub-Releases-API (SabirliUgur/Safer-Browser-App) ab."
+            "heading": "5. News-Feed & Werbe-SDKs (AdMob & UMP)",
+            "body": "Nur bei aktiviertem News-Feed in normalen (nicht Inkognito-)Tabs lädt Ihr Gerät RSS/Atom-Feeds direkt per HTTPS ohne Cookies (CookieJar.NO_COOKIES). Native Anzeigen nutzen Google AdMob (npa=1, nicht-personalisiert) und Google UMP mit verzögerter Messinitialisierung (DELAY_APP_MEASUREMENT_INIT=true) nach Einwilligungsprüfung. Das Deaktivieren des News-Feeds in den Einstellungen stoppt sowohl RSS-Abrufe als auch AdMob-Anzeigen. Google kann technische Metadaten (IP-Adresse, Gerätetyp, Interaktionen) gemäß eigener Datenschutzerklärung verarbeiten. Datenschutzoptionen stehen bei Bedarf in den Startseiten-Einstellungen bereit."
           },
           {
-            "heading": "6. Geräteberechtigungen",
-            "body": "Kamera-, Mikrofon- und Standortberechtigungen werden nur bei Bedarf angefordert und über Ihre Website-Einstellungen im Sicherheitscenter gesteuert."
+            "heading": "6. DoH, Safe Browsing, Filterlisten & Add-ons",
+            "body": "Bei aktiviertem DoH (standardmäßig aus) gehen DNS-Anfragen verschlüsselt an Cloudflare oder Quad9; der strikte Modus nutzt IP-Endpunkte (1.1.1.1 / 9.9.9.9) ohne unverschlüsselten DNS-Fallback. Safe Browsing prüft URLs anhand der GeckoView-Schutzlisten (Malware, Phishing, unerwünscht, schädlich). Externe HTTPS-Filterlisten werden mit SSRF-/Weiterleitungs- und 5-MB-Schutz lokal zwischengespeichert. Firefox-Add-ons (.xpi) kontaktieren addons.mozilla.org oder angegebene HTTPS-.xpi-URLs nur nach expliziter Berechtigungs-/Inkognito-Abfrage und mit deaktivierter Telemetrie."
+          },
+          {
+            "heading": "7. Lokale Übersetzung",
+            "body": "Seitenübersetzungen laufen über die integrierte On-Device-Engine von GeckoView. Sprachmodelle werden lokal geladen; Seiteninhalte gehen nicht an externe Übersetzungs-Proxys."
+          },
+          {
+            "heading": "8. Suchmaschinen, Vorschläge & Updates",
+            "body": "Suchanfragen gehen nur an die gewählte Suchmaschine. Bei aktivierten Remote-Suchvorschlägen (in den Einstellungen abschaltbar) wird deren Vorschlags-Endpunkt genutzt und bei leerem Ergebnis auf DuckDuckGo (bzw. Google bei DuckDuckGo) zurückgefallen. Die Update-Prüfung fragt lediglich die öffentliche GitHub-Releases-API (SabirliUgur/Safer-Browser-App) ab."
+          },
+          {
+            "heading": "9. Geräteberechtigungen",
+            "body": "Kamera-, Mikrofon- und Standortberechtigungen werden nur auf Website-Anfrage gemäß Ihren Entscheidungen (Einmalig / Immer / Blockieren) im Sicherheitszentrum erteilt. Biometrie schützt den Tresor; Vordergrunddienste/Benachrichtigungen unterstützen Mediensteuerung; Verknüpfungen dienen PWAs; REQUEST_INSTALL_PACKAGES gilt nur für nutzerinitiierte APK-Updates/Downloads."
           }
         ]
       }
@@ -277,67 +341,83 @@
     "es": {
       "tos": {
         "title": "Términos de uso",
-        "lastUpdated": "Última actualización: 15 de diciembre de 2026",
-        "summary": "Al usar Səfər Browser, aceptas los siguientes términos y condiciones.",
+        "lastUpdated": "Última actualización: 26 de diciembre de 2026",
+        "summary": "Al usar Səfər Browser (v0.1.5.0 y posteriores), aceptas los siguientes términos de uso y licencia.",
         "sections": [
           {
             "heading": "1. Aceptación de los términos",
-            "body": "Al instalar o utilizar Səfər Browser (\"la Aplicación\"), aceptas cumplir estos Términos de uso y la Política de privacidad. Si no estás de acuerdo, deja de utilizar la Aplicación."
+            "body": "Al instalar o utilizar Səfər Browser (\"la Aplicación\"), aceptas cumplir estos Términos de uso, Condiciones de licencia y la Política de privacidad. Si no estás de acuerdo, deja de utilizar la Aplicación."
           },
           {
-            "heading": "2. Navegador centrado en la privacidad",
-            "body": "Səfər Browser funciona con el motor Mozilla GeckoView e incluye protección antirrastreo mejorada (ETP), modo solo HTTPS, Control Global de Privacidad (GPC), borrado inmediato de sesión y bóveda biométrica cifrada local."
+            "heading": "2. Motor y funciones principales",
+            "body": "Səfər Browser funciona con Mozilla GeckoView e incluye protección antirrastreo mejorada (ETP Strict), Total Cookie Protection, protección contra rastreo por rebote, limpieza de parámetros de consulta, protección contra huellas digitales, ofuscación de IP local WebRTC, modo solo HTTPS, Global Privacy Control (GPC), DNS-over-HTTPS opcional (Cloudflare, Quad9), Safe Browsing, traducción en el dispositivo, borrado de sesión (Quemar sesión, Borrar al salir y borrado por sitio), reproducción multimedia en segundo plano, instalación de PWA, bóveda biométrica cifrada local y servicio Autofill de Android."
           },
           {
             "heading": "3. Uso aceptable y responsabilidad",
-            "body": "Debes usar la Aplicación conforme a la ley vigente. Eres el único responsable de los sitios que visitas, archivos que descargas, complementos Firefox (.xpi) que instalas y scripts UserScript que ejecutas."
+            "body": "Debes usar la Aplicación conforme a la ley vigente. Eres responsable de los sitios visitados, descargas, complementos Firefox (.xpi, incluso desde Mozilla Add-ons en addons.mozilla.org), UserScripts, suscripciones de filtros y archivos CSV/JSON importados."
           },
           {
-            "heading": "4. Servicios de terceros",
-            "body": "Los motores de búsqueda seleccionados (DuckDuckGo, Google, Bing, Yahoo, Yandex, Brave Search, Startpage), sitios web externos y extensiones de terceros se rigen por sus propias políticas."
+            "heading": "4. Servicios de terceros, noticias y publicidad",
+            "body": "Los motores de búsqueda (DuckDuckGo, Google, Bing, Yahoo, Yandex, Brave Search, Startpage), sitios externos, Mozilla Add-ons (addons.mozilla.org) y extensiones se rigen por sus propias políticas. Los titulares del feed de noticias opcional pertenecen a sus editores RSS/Atom. Cuando está activo en pestañas normales, pueden mostrarse anuncios nativos no personalizados (npa=1) mediante Google AdMob con consentimiento Google UMP; nunca se muestran en pestañas de incógnito ni con el feed desactivado."
           },
           {
-            "heading": "5. Software de código abierto",
-            "body": "Səfər Browser incluye componentes de código abierto como Mozilla GeckoView (MPL-2.0) y bibliotecas Android Jetpack. Los avisos completos están disponibles en Licencias de código abierto."
+            "heading": "5. Licencia de la aplicación y derechos",
+            "body": "Salvo que exista un archivo de licencia de código abierto independiente, el código fuente original, la interfaz, el diseño, la marca y el logotipo de Səfər Browser pertenecen al desarrollador con todos los derechos reservados. Se concede una licencia limitada, revocable y no exclusiva para uso personal y no comercial. La redistribución, reventa o modificación comercial sin autorización está prohibida salvo lo permitido por la ley o las licencias de código abierto."
           },
           {
-            "heading": "6. Exención de garantías y responsabilidad",
-            "body": "La Aplicación se proporciona \"TAL CUAL\" sin garantías de ningún tipo dentro de los límites permitidos por la legislación aplicable."
+            "heading": "6. Software de código abierto y SDK de terceros",
+            "body": "Səfər Browser integra componentes de código abierto como Mozilla GeckoView (MPL-2.0), Android Jetpack/Compose, Room, DataStore, OkHttp, Coil y AboutLibraries, además de Google Play Services Ads (AdMob) y Google User Messaging Platform (UMP). Los avisos completos figuran en Licencias de código abierto (AboutLibraries), y las licencias de código abierto (MPL-2.0, Apache-2.0, etc.) prevalecen para sus respectivos componentes."
           },
           {
-            "heading": "7. Modificaciones",
+            "heading": "7. Exención de garantías y responsabilidad",
+            "body": "La Aplicación se proporciona \"TAL CUAL\" y \"SEGÚN DISPONIBILIDAD\" sin garantías de ningún tipo dentro de los límites permitidos por la ley aplicable, sin responsabilidad por operación ininterrumpida, sitios de terceros, extensiones, filtros, RSS, redes publicitarias o daños indirectos."
+          },
+          {
+            "heading": "8. Modificaciones",
             "body": "Estos términos pueden actualizarse con nuevas versiones de la Aplicación. El uso continuado implica la aceptación de los cambios."
           }
         ]
       },
       "privacy": {
         "title": "Política de privacidad",
-        "lastUpdated": "Última actualización: 15 de diciembre de 2026",
-        "summary": "Səfər Browser no recopila telemetría ni envía tu historial o contraseñas a servidores del desarrollador.",
+        "lastUpdated": "Última actualización: 26 de diciembre de 2026",
+        "summary": "Səfər Browser no envía tu historial ni contraseñas a servidores del desarrollador. Las conexiones externas y anuncios se detallan a continuación.",
         "sections": [
           {
-            "heading": "1. Cero telemetría y sin recopilación de datos",
-            "body": "Səfər Browser no recopila, almacena ni vende tu historial de navegación, URLs visitadas, búsquedas ni métricas de uso en servidores externos."
+            "heading": "1. Cero telemetría del desarrollador",
+            "body": "Səfər Browser no recopila, almacena, vende ni envía tu historial, URLs visitadas, búsquedas, marcadores ni métricas de uso a servidores controlados por el desarrollador."
           },
           {
-            "heading": "2. Almacenamiento local en el dispositivo",
-            "body": "Las preferencias (DataStore), el historial, los permisos por sitio, los accesos rápidos y los UserScripts se guardan únicamente en tu dispositivo y pueden borrarse al instante en cualquier momento."
+            "heading": "2. Almacenamiento local, borrado y copias de seguridad",
+            "body": "Preferencias (DataStore), historial, descargas, permisos por sitio, UserScripts y PWAs se almacenan localmente en Room (safer_vault_browser.db). Las copias de seguridad en la nube de Android están desactivadas (allowBackup=false). Puedes borrar datos en cualquier momento con Quemar sesión, Borrar historial, Borrar al salir o borrado por sitio (clearDataFromHost)."
           },
           {
             "heading": "3. Modo incógnito y FLAG_SECURE",
-            "body": "Las pestañas de incógnito no guardan historial, aíslan las cookies de terceros y activan FLAG_SECURE para impedir capturas y grabaciones de pantalla."
+            "body": "Las pestañas de incógnito no guardan historial, aíslan cookies, no cargan ni muestran el feed de noticias ni anuncios AdMob, excluyen el historial de las sugerencias locales y activan FLAG_SECURE para impedir capturas y grabaciones de pantalla."
           },
           {
-            "heading": "4. Bóveda biométrica de contraseñas",
-            "body": "Las credenciales guardadas se cifran localmente mediante Android Keystore y AES-256-GCM, se descifran solo tras autenticación biométrica y nunca salen de tu dispositivo."
+            "heading": "4. Bóveda biométrica y Autofill",
+            "body": "Las credenciales se cifran localmente con Android Keystore y AES-256-GCM (IV único por campo). La contraseña maestra local opcional y la clave de recuperación se resumen localmente con PBKDF2WithHmacSHA256 (100.000 iteraciones) y el correo opcional permanece solo en el dispositivo. Se descifran únicamente tras autenticación biométrica, PIN o contraseña maestra local y nunca salen del dispositivo. Autofill e importación CSV/JSON operan localmente."
           },
           {
-            "heading": "5. Conexiones de red",
-            "body": "Las búsquedas y sugerencias opcionales se envían únicamente al buscador elegido. La comprobación de actualizaciones consulta únicamente la API pública de GitHub Releases (SabirliUgur/Safer-Browser-App)."
+            "heading": "5. Feed de noticias y SDK de anuncios (AdMob y UMP)",
+            "body": "Solo al activar el feed de noticias en pestañas normales (no incógnito), el dispositivo descarga feeds RSS/Atom por HTTPS sin cookies (CookieJar.NO_COOKIES). Los anuncios nativos usan Google AdMob (npa=1, no personalizados) y Google UMP con inicialización diferida (DELAY_APP_MEASUREMENT_INIT=true) tras verificar el consentimiento. Desactivar el feed en Ajustes detiene tanto las solicitudes RSS como AdMob. Google puede procesar metadatos técnicos (IP, dispositivo, interacciones) según su política de privacidad. Las opciones de privacidad están disponibles en Ajustes de página de inicio cuando corresponde."
           },
           {
-            "heading": "6. Permisos del dispositivo",
-            "body": "Los permisos de cámara, micrófono y ubicación se solicitan solo cuando un sitio los requiere y se controlan desde el Centro de seguridad."
+            "heading": "6. DoH, Safe Browsing, listas de filtros y complementos",
+            "body": "Con DoH activo (desactivado por defecto), las consultas DNS van cifradas a Cloudflare o Quad9; el modo estricto usa endpoints IP (1.1.1.1 / 9.9.9.9) sin respaldo DNS en texto plano. Safe Browsing verifica listas de malware, phishing, software no deseado y dañino en GeckoView. Las listas HTTPS externas se descargan con protección SSRF/redirección y límite de 5 MB y se almacenan localmente. Explorar o instalar complementos Firefox (.xpi) contacta addons.mozilla.org o URLs HTTPS .xpi indicadas por el usuario, con avisos explícitos de permisos y sin recopilación de datos técnicos."
+          },
+          {
+            "heading": "7. Traducción en el dispositivo",
+            "body": "La traducción se ejecuta en el motor integrado de GeckoView. Los modelos de idioma se descargan localmente sin enviar las páginas a proxies externos."
+          },
+          {
+            "heading": "8. Buscadores, sugerencias y actualizaciones",
+            "body": "Las búsquedas van solo al buscador elegido. Si se activan las sugerencias remotas opcionales (desactivables en Ajustes), se consulta al buscador elegido con respaldo en DuckDuckGo (o Google si DuckDuckGo está seleccionado). La comprobación de actualizaciones consulta solo la API pública de GitHub Releases (SabirliUgur/Safer-Browser-App)."
+          },
+          {
+            "heading": "9. Permisos del dispositivo",
+            "body": "Cámara, micrófono y ubicación se solicitan solo cuando un sitio los pide y siguen tus decisiones por sitio (Permitir una vez / Siempre / Bloquear) en el Centro de seguridad. Biometría protege la bóveda; servicios en primer plano/notificaciones controlan medios; accesos directos permiten PWAs; y REQUEST_INSTALL_PACKAGES solo gestiona APKs iniciados por el usuario."
           }
         ]
       }
@@ -345,67 +425,83 @@
     "fr": {
       "tos": {
         "title": "Conditions d'utilisation",
-        "lastUpdated": "Dernière mise à jour : 15 décembre 2026",
-        "summary": "En utilisant Səfər Browser, vous acceptez les conditions suivantes.",
+        "lastUpdated": "Dernière mise à jour : 26 décembre 2026",
+        "summary": "En utilisant Səfər Browser (v0.1.5.0 et versions ultérieures), vous acceptez les conditions d'utilisation et de licence suivantes.",
         "sections": [
           {
             "heading": "1. Acceptation des conditions",
-            "body": "En installant ou en utilisant Səfər Browser (« l'Application »), vous acceptez les présentes Conditions d'utilisation et la Politique de confidentialité. Si vous n'êtes pas d'accord, veuillez cesser d'utiliser l'Application."
+            "body": "En installant ou en utilisant Səfər Browser (« l'Application »), vous acceptez les présentes Conditions d'utilisation, Conditions de licence et la Politique de confidentialité. Si vous n'êtes pas d'accord, cessez d'utiliser l'Application."
           },
           {
-            "heading": "2. Navigateur axé sur la confidentialité",
-            "body": "Səfər Browser repose sur Mozilla GeckoView et propose la protection renforcée contre le pistage (ETP), le mode HTTPS uniquement, le Global Privacy Control (GPC), l'effacement instantané de session et un coffre biométrique chiffré local."
+            "heading": "2. Moteur et fonctionnalités principales",
+            "body": "Səfər Browser repose sur Mozilla GeckoView et inclut la protection renforcée contre le pistage (ETP Strict), Total Cookie Protection, la protection contre le pistage par rebond, le nettoyage des paramètres d'URL, la protection contre l'empreinte numérique, le masquage IP local WebRTC, le mode HTTPS uniquement, le Global Privacy Control (GPC), DNS-over-HTTPS optionnel (Cloudflare, Quad9), Safe Browsing, la traduction locale, l'effacement de session (Brûler la session, Effacer à la sortie et par site), la lecture multimédia en arrière-plan, les PWA, un coffre biométrique chiffré local et le service Android Autofill."
           },
           {
             "heading": "3. Utilisation responsable",
-            "body": "Vous vous engagez à utiliser l'Application conformément aux lois applicables. Vous êtes seul responsable des sites visités, des fichiers téléchargés, des extensions Firefox (.xpi) installées et des UserScripts exécutés."
+            "body": "Vous êtes seul responsable des sites visités, fichiers téléchargés, extensions Firefox (.xpi, y compris via Mozilla Add-ons sur addons.mozilla.org), UserScripts, abonnements de filtres et fichiers CSV/JSON importés."
           },
           {
-            "heading": "4. Services tiers",
-            "body": "Les moteurs de recherche choisis (DuckDuckGo, Google, Bing, Yahoo, Yandex, Brave Search, Startpage), les sites web tiers et les extensions externes relèvent de leurs propres conditions et politiques de confidentialité."
+            "heading": "4. Services tiers, actualités et publicité",
+            "body": "Les moteurs de recherche (DuckDuckGo, Google, Bing, Yahoo, Yandex, Brave Search, Startpage), sites externes, Mozilla Add-ons (addons.mozilla.org) et extensions relèvent de leurs propres conditions. Les articles du fil d'actualité optionnel appartiennent à leurs éditeurs RSS/Atom. Lorsque le fil est actif dans les onglets standard, des annonces natives non personnalisées (npa=1) peuvent être affichées via Google AdMob avec consentement UMP ; aucune annonce n'apparaît en navigation privée ou lorsque le fil est désactivé."
           },
           {
-            "heading": "5. Logiciels open source",
-            "body": "Səfər Browser intègre des composants open source, dont Mozilla GeckoView (MPL-2.0) et les bibliothèques Android Jetpack. Les mentions complètes figurent dans la section Licences open source."
+            "heading": "5. Licence de l'application et droits",
+            "body": "Sauf licence open source distincte, le code source original, l'interface, le design, la marque et le logo de Səfər Browser appartiennent au développeur (tous droits réservés). Une licence limitée, révocable et non exclusive vous est accordée pour un usage personnel et non commercial. Toute redistribution, revente ou modification commerciale non autorisée est interdite sauf autorisation légale ou open source."
           },
           {
-            "heading": "6. Exclusion de garantie et responsabilité",
-            "body": "L'Application est fournie « EN L'ÉTAT », sans garantie d'aucune sorte, dans toute la mesure permise par la loi applicable."
+            "heading": "6. Logiciels open source et SDK tiers",
+            "body": "Səfər Browser intègre Mozilla GeckoView (MPL-2.0), Android Jetpack/Compose, Room, DataStore, OkHttp, Coil et AboutLibraries, ainsi que Google Play Services Ads (AdMob) et Google User Messaging Platform (UMP). Les mentions complètes figurent dans Licences open source (AboutLibraries), et les licences open source (MPL-2.0, Apache-2.0, etc.) prévalent pour leurs composants respectifs."
           },
           {
-            "heading": "7. Mises à jour des conditions",
+            "heading": "7. Exclusion de garantie et responsabilité",
+            "body": "L'Application est fournie « EN L'ÉTAT » et « SELON DISPONIBILITÉ », sans garantie d'aucune sorte, dans toute la mesure permise par la loi applicable, sans responsabilité quant au fonctionnement ininterrompu, aux sites tiers, extensions, filtres, flux RSS, réseaux publicitaires ou dommages indirects."
+          },
+          {
+            "heading": "8. Mises à jour des conditions",
             "body": "Ces conditions peuvent être modifiées lors de futures mises à jour. La poursuite de l'utilisation vaut acceptation des conditions révisées."
           }
         ]
       },
       "privacy": {
         "title": "Politique de confidentialité",
-        "lastUpdated": "Dernière mise à jour : 15 décembre 2026",
-        "summary": "Səfər Browser ne collecte aucune télémétrie et ne transmet ni votre historique ni vos mots de passe.",
+        "lastUpdated": "Dernière mise à jour : 26 décembre 2026",
+        "summary": "Səfər Browser ne transmet ni votre historique ni vos mots de passe aux serveurs du développeur. Les connexions réseau et publicités sont décrites ci-dessous.",
         "sections": [
           {
-            "heading": "1. Zéro télémétrie et aucune collecte",
-            "body": "Səfər Browser ne collecte, ne conserve et ne vend ni votre historique de navigation, ni les URL visitées, ni vos recherches sur des serveurs du développeur."
+            "heading": "1. Zéro télémétrie développeur",
+            "body": "Səfər Browser ne collecte, ne conserve, ne vend et ne transfère ni votre historique, ni les URL visitées, ni vos recherches, ni vos statistiques vers des serveurs contrôlés par le développeur."
           },
           {
-            "heading": "2. Stockage local sur l'appareil",
-            "body": "Les paramètres (DataStore), l'historique, les autorisations par site, les raccourcis rapides et les UserScripts restent stockés localement sur votre appareil et peuvent être effacés à tout moment."
+            "heading": "2. Stockage local, effacement et sauvegarde",
+            "body": "Paramètres (DataStore), historique, téléchargements, autorisations par site, UserScripts et PWA restent dans la base Room locale (safer_vault_browser.db). La sauvegarde cloud Android est désactivée (allowBackup=false). Vous pouvez tout effacer à tout moment via Brûler la session, Effacer l'historique, Effacer à la sortie ou par site (clearDataFromHost)."
           },
           {
             "heading": "3. Navigation privée et FLAG_SECURE",
-            "body": "Les onglets privés n'enregistrent aucun historique, isolent les cookies et activent la protection FLAG_SECURE contre les captures et enregistrements d'écran."
+            "body": "Les onglets privés n'enregistrent aucun historique, isolent les cookies, ne chargent ni n'affichent le fil d'actualité ou les annonces AdMob, excluent l'historique des suggestions locales et activent FLAG_SECURE contre les captures et enregistrements d'écran."
           },
           {
-            "heading": "4. Coffre biométrique",
-            "body": "Les identifiants enregistrés sont chiffrés localement via Android Keystore et AES-256-GCM, déchiffrés uniquement après authentification biométrique et ne quittent jamais votre appareil."
+            "heading": "4. Coffre biométrique et Autofill",
+            "body": "Les identifiants sont chiffrés localement via Android Keystore et AES-256-GCM (IV unique par champ). Le mot de passe maître local optionnel et la clé de récupération sont hachés localement avec PBKDF2WithHmacSHA256 (100 000 itérations) et l'e-mail optionnel reste sur l'appareil. Le déchiffrement a lieu localement après authentification biométrique, code PIN ou mot de passe maître local. Autofill et import CSV/JSON fonctionnent localement."
           },
           {
-            "heading": "5. Connexions réseau",
-            "body": "Les requêtes et suggestions de recherche sont envoyées uniquement au moteur sélectionné. La vérification des mises à jour interroge uniquement l'API publique GitHub Releases (SabirliUgur/Safer-Browser-App)."
+            "heading": "5. Fil d'actualité et SDK publicitaires (AdMob & UMP)",
+            "body": "Uniquement si le fil d'actualité est activé sur des onglets standard, l'appareil récupère les flux RSS/Atom en HTTPS sans cookies (CookieJar.NO_COOKIES). Les annonces natives utilisent Google AdMob (npa=1, non personnalisées) et Google UMP avec initialisation différée (DELAY_APP_MEASUREMENT_INIT=true) après contrôle du consentement. Désactiver le fil d'actualité dans les Paramètres arrête les requêtes RSS et le chargement AdMob. Google peut traiter des métadonnées techniques (IP, appareil, interactions) selon sa politique de confidentialité. Les options de confidentialité sont accessibles dans les paramètres de la page d'accueil lorsque requis."
           },
           {
-            "heading": "6. Autorisations de l'appareil",
-            "body": "L'accès à la caméra, au microphone et à la localisation n'est demandé que lorsqu'un site le requiert et reste géré depuis le Centre de sécurité."
+            "heading": "6. DoH, Safe Browsing, listes de filtres et extensions",
+            "body": "Lorsque DoH est activé (désactivé par défaut), les requêtes DNS sont chiffrées vers Cloudflare ou Quad9 ; le mode strict utilise les points d'accès IP (1.1.1.1 / 9.9.9.9) sans repli DNS en clair. Safe Browsing vérifie les listes de logiciels malveillants, phishing et sites indésirables dans GeckoView. Les listes HTTPS externes sont téléchargées avec protection SSRF/redirection et limite de 5 Mo puis stockées localement. L'installation d'extensions Firefox (.xpi) contacte addons.mozilla.org ou l'URL HTTPS .xpi fournie, avec invite d'autorisation explicite et collecte de données techniques désactivée."
+          },
+          {
+            "heading": "7. Traduction sur l'appareil",
+            "body": "La traduction s'exécute via le moteur intégré de GeckoView. Les modèles de langue sont téléchargés localement sans proxy externe."
+          },
+          {
+            "heading": "8. Moteurs de recherche, suggestions et mises à jour",
+            "body": "Les recherches sont envoyées uniquement au moteur sélectionné. Si les suggestions distantes optionnelles sont activées (désactivables dans les Paramètres), les requêtes vont vers le moteur choisi avec repli sur DuckDuckGo (ou Google si DuckDuckGo est sélectionné). La vérification des mises à jour interroge uniquement l'API publique GitHub Releases (SabirliUgur/Safer-Browser-App)."
+          },
+          {
+            "heading": "9. Autorisations de l'appareil",
+            "body": "Caméra, microphone et localisation sont demandés uniquement à la requête d'un site selon vos choix par site (Une fois / Toujours / Bloquer) dans le Centre de sécurité. La biométrie protège le coffre ; les services média/notifications gèrent la lecture en arrière-plan ; les raccourcis servent aux PWA ; REQUEST_INSTALL_PACKAGES concerne uniquement les APK lancés par l'utilisateur."
           }
         ]
       }
@@ -413,67 +509,83 @@
     "it": {
       "tos": {
         "title": "Termini di utilizzo",
-        "lastUpdated": "Ultimo aggiornamento: 15 dicembre 2026",
-        "summary": "Utilizzando Səfər Browser accetti i seguenti termini e condizioni.",
+        "lastUpdated": "Ultimo aggiornamento: 26 dicembre 2026",
+        "summary": "Utilizzando Səfər Browser (v0.1.5.0 e successive) accetti i seguenti termini di utilizzo e di licenza.",
         "sections": [
           {
             "heading": "1. Accettazione dei termini",
-            "body": "Installando o utilizzando Səfər Browser (\"l'App\"), accetti i presenti Termini di utilizzo e l'Informativa sulla privacy. Se non sei d'accordo, interrompi l'utilizzo dell'App."
+            "body": "Installando o utilizzando Səfər Browser (\"l'App\"), accetti i presenti Termini di utilizzo, Condizioni di licenza e l'Informativa sulla privacy. Se non sei d'accordo, interrompi l'utilizzo dell'App."
           },
           {
-            "heading": "2. Motore orientato alla privacy",
-            "body": "Səfər Browser si basa su Mozilla GeckoView e offre protezione antitracciamento avanzata (ETP), modalità solo HTTPS, Global Privacy Control (GPC), cancellazione immediata della sessione e una cassaforte biometrica cifrata locale."
+            "heading": "2. Motore e funzionalità principali",
+            "body": "Səfər Browser si basa su Mozilla GeckoView e offre protezione antitracciamento (ETP Strict), Total Cookie Protection, protezione dal bounce tracking, rimozione dei parametri di tracciamento, protezione dal fingerprinting, offuscamento IP locale WebRTC, modalità solo HTTPS, Global Privacy Control (GPC), DNS-over-HTTPS opzionale (Cloudflare, Quad9), Safe Browsing, traduzione sul dispositivo, cancellazione sessione (Brucia sessione, Cancella all'uscita e per sito), riproduzione multimediale in background, PWA, cassaforte biometrica cifrata locale e servizio Android Autofill."
           },
           {
             "heading": "3. Uso consentito e responsabilità",
-            "body": "L'utente accetta di utilizzare l'App nel rispetto delle leggi vigenti ed è l'unico responsabile dei siti visitati, dei file scaricati, dei componenti Firefox (.xpi) installati e degli UserScript eseguiti."
+            "body": "Sei l'unico responsabile dei siti visitati, file scaricati, componenti Firefox (.xpi, incluso tramite Mozilla Add-ons su addons.mozilla.org), UserScript, elenchi filtri sottoscritti e file CSV/JSON importati."
           },
           {
-            "heading": "4. Servizi di terze parti",
-            "body": "I motori di ricerca selezionati (DuckDuckGo, Google, Bing, Yahoo, Yandex, Brave Search, Startpage), i siti web esterni e le estensioni di terze parti sono regolati dai rispettivi termini e informative."
+            "heading": "4. Servizi di terze parti, notizie e pubblicità",
+            "body": "Motori di ricerca (DuckDuckGo, Google, Bing, Yahoo, Yandex, Brave Search, Startpage), siti esterni, Mozilla Add-ons (addons.mozilla.org) ed estensioni seguono le rispettive informative. I contenuti del feed notizie opzionale appartengono agli editori RSS/Atom. Quando attivo nelle schede standard, possono apparire annunci nativi non personalizzati (npa=1) tramite Google AdMob con consenso UMP; mai nelle schede in incognito o con feed disattivato."
           },
           {
-            "heading": "5. Componenti open source",
-            "body": "Səfər Browser include software open source tra cui Mozilla GeckoView (MPL-2.0) e librerie Android Jetpack. I testi delle licenze sono consultabili nella sezione Licenze open source."
+            "heading": "5. Licenza dell'app e diritti",
+            "body": "Salvo diversa licenza open source separata, il codice sorgente originale, l'interfaccia, il design, il nome e il logo di Səfər Browser sono di proprietà dello sviluppatore (tutti i diritti riservati). Viene concessa una licenza limitata, revocabile e non esclusiva per uso personale e non commerciale."
           },
           {
-            "heading": "6. Esclusione di garanzie",
-            "body": "L'App è fornita \"COSÌ COM'È\" senza garanzie di alcun tipo, nei limiti consentiti dalla legge applicabile."
+            "heading": "6. Componenti open source e SDK di terze parti",
+            "body": "Səfər Browser integra Mozilla GeckoView (MPL-2.0), Android Jetpack/Compose, Room, DataStore, OkHttp, Coil e AboutLibraries, oltre a Google Play Services Ads (AdMob) e Google User Messaging Platform (UMP). I testi completi sono disponibili in Licenze open source (AboutLibraries) e le licenze open source (MPL-2.0, Apache-2.0, ecc.) prevalgono per i rispettivi componenti."
           },
           {
-            "heading": "7. Modifiche ai termini",
+            "heading": "7. Esclusione di garanzie",
+            "body": "L'App è fornita \"COSÌ COM'È\" e \"COME DISPONIBILE\" senza garanzie di alcun tipo, nei limiti consentiti dalla legge applicabile, senza responsabilità per continuità, siti terzi, estensioni, filtri, RSS, reti pubblicitarie o danni indiretti."
+          },
+          {
+            "heading": "8. Modifiche ai termini",
             "body": "I presenti termini possono essere aggiornati nelle versioni future dell'App. L'uso continuato implica l'accettazione delle modifiche."
           }
         ]
       },
       "privacy": {
         "title": "Informativa sulla privacy",
-        "lastUpdated": "Ultimo aggiornamento: 15 dicembre 2026",
-        "summary": "Səfər Browser non raccoglie telemetria e non invia cronologia o password a server esterni.",
+        "lastUpdated": "Ultimo aggiornamento: 26 dicembre 2026",
+        "summary": "Səfər Browser non invia cronologia o password ai server dello sviluppatore. Le connessioni di rete e la pubblicità sono descritte di seguito.",
         "sections": [
           {
-            "heading": "1. Zero telemetria e nessuna raccolta dati",
-            "body": "Səfər Browser non raccoglie, conserva o vende la cronologia di navigazione, gli URL visitati, le ricerche o statistiche d'uso su server dello sviluppatore."
+            "heading": "1. Zero telemetria sviluppatore",
+            "body": "Səfər Browser non raccoglie, conserva, vende o invia cronologia, URL visitati, ricerche, segnalibri o statistiche d'uso su server controllati dallo sviluppatore."
           },
           {
-            "heading": "2. Archiviazione locale sul dispositivo",
-            "body": "Preferenze (DataStore), cronologia, permessi per sito, scorciatoie rapide e UserScript vengono salvati esclusivamente sul dispositivo e possono essere cancellati in qualsiasi momento."
+            "heading": "2. Archiviazione locale, cancellazione e backup",
+            "body": "Preferenze (DataStore), cronologia, download, permessi per sito, UserScript e PWA restano nel database Room locale (safer_vault_browser.db). Il backup cloud Android è disabilitato (allowBackup=false). Puoi eliminare i dati in qualsiasi momento tramite Brucia sessione, Cancella cronologia, Cancella all'uscita o per sito (clearDataFromHost)."
           },
           {
             "heading": "3. Modalità in incognito e FLAG_SECURE",
-            "body": "Le schede in incognito non registrano cronologia, isolano i cookie e attivano FLAG_SECURE per bloccare screenshot e registrazioni dello schermo."
+            "body": "Le schede in incognito non registrano cronologia, isolano i cookie, non caricano né mostrano il feed notizie o annunci AdMob, escludono la cronologia dai suggerimenti locali e attivano FLAG_SECURE per bloccare screenshot e registrazioni dello schermo."
           },
           {
-            "heading": "4. Cassaforte biometrica delle password",
-            "body": "Le credenziali salvate sono cifrate localmente tramite Android Keystore e AES-256-GCM, vengono decifrate solo previa autenticazione biometrica e non lasciano mai il dispositivo."
+            "heading": "4. Cassaforte biometrica e Autofill",
+            "body": "Le credenziali sono cifrate localmente tramite Android Keystore e AES-256-GCM (IV univoco per campo). Password principale locale opzionale e chiave di recupero sono sottoposte a hash locale con PBKDF2WithHmacSHA256 (100.000 iterazioni) e l'email opzionale resta solo sul dispositivo. La decifratura avviene localmente dopo autenticazione biometrica, PIN o password principale locale. Autofill e importazione CSV/JSON operano localmente."
           },
           {
-            "heading": "5. Connessioni di rete",
-            "body": "Le ricerche e i suggerimenti opzionali vengono inviati esclusivamente al motore scelto. Il controllo aggiornamenti interroga solo l'API pubblica GitHub Releases (SabirliUgur/Safer-Browser-App)."
+            "heading": "5. Feed notizie e SDK pubblicitari (AdMob & UMP)",
+            "body": "Solo quando il feed notizie è attivo su schede standard, il dispositivo scarica feed RSS/Atom via HTTPS senza cookie (CookieJar.NO_COOKIES). Gli annunci nativi usano Google AdMob (npa=1, non personalizzati) e Google UMP con inizializzazione ritardata (DELAY_APP_MEASUREMENT_INIT=true) dopo il controllo del consenso. Disattivare il feed nelle Impostazioni interrompe sia le richieste RSS che AdMob. Google può trattare metadati tecnici (IP, dispositivo, interazioni) secondo la propria informativa. Le opzioni privacy sono disponibili nelle impostazioni della pagina iniziale ove richiesto."
           },
           {
-            "heading": "6. Permessi del dispositivo",
-            "body": "I permessi per fotocamera, microfono e posizione vengono utilizzati solo su richiesta dei siti e secondo le tue scelte nel Centro sicurezza."
+            "heading": "6. DoH, Safe Browsing, elenchi filtri ed estensioni",
+            "body": "Con DoH attivo (disattivato per impostazione predefinita), le query DNS vengono inviate in modo cifrato a Cloudflare o Quad9; la modalità rigorosa usa endpoint IP (1.1.1.1 / 9.9.9.9) senza fallback DNS in chiaro. Safe Browsing controlla gli elenchi GeckoView di malware, phishing e siti dannosi. Gli elenchi HTTPS esterni vengono scaricati con protezione SSRF/reindirizzamento e limite di 5 MB e salvati localmente. L'installazione di estensioni Firefox (.xpi) contatta addons.mozilla.org o URL HTTPS .xpi indicati dall'utente, previa conferma esplicita e senza raccolta di dati tecnici."
+          },
+          {
+            "heading": "7. Traduzione sul dispositivo",
+            "body": "La traduzione utilizza il motore integrato di GeckoView. I modelli linguistici vengono scaricati localmente senza proxy esterni."
+          },
+          {
+            "heading": "8. Motori di ricerca, suggerimenti e aggiornamenti",
+            "body": "Le ricerche vengono inviate solo al motore scelto. Se i suggerimenti remoti opzionali sono attivi (disattivabili nelle Impostazioni), le query vanno al motore selezionato con fallback su DuckDuckGo (o Google se DuckDuckGo è selezionato). Il controllo aggiornamenti interroga solo l'API pubblica GitHub Releases (SabirliUgur/Safer-Browser-App)."
+          },
+          {
+            "heading": "9. Permessi del dispositivo",
+            "body": "Fotocamera, microfono e posizione vengono richiesti solo su domanda del sito secondo le tue scelte per sito (Una volta / Sempre / Blocca) nel Centro sicurezza. La biometria protegge la cassaforte; servizi multimediali/notifiche gestiscono l'audio in background; scorciatoie supportano PWA; REQUEST_INSTALL_PACKAGES riguarda solo APK avviati dall'utente."
           }
         ]
       }
@@ -481,67 +593,83 @@
     "pl": {
       "tos": {
         "title": "Warunki korzystania",
-        "lastUpdated": "Ostatnia aktualizacja: 15 grudnia 2026",
-        "summary": "Korzystając z przeglądarki Səfər, akceptujesz poniższe warunki.",
+        "lastUpdated": "Ostatnia aktualizacja: 26 grudnia 2026",
+        "summary": "Korzystając z przeglądarki Səfər (v0.1.5.0 i nowszych), akceptujesz poniższe warunki korzystania i licencji.",
         "sections": [
           {
             "heading": "1. Akceptacja warunków",
-            "body": "Instalując lub używając przeglądarki Səfər („Aplikacja”), akceptujesz niniejsze Warunki korzystania oraz Politykę prywatności. Jeśli się z nimi nie zgadzasz, nie korzystaj z Aplikacji."
+            "body": "Instalując lub używając przeglądarki Səfər („Aplikacja”), akceptujesz niniejsze Warunki korzystania, Warunki licencji oraz Politykę prywatności. Jeśli się z nimi nie zgadzasz, nie korzystaj z Aplikacji."
           },
           {
-            "heading": "2. Funkcje ochrony prywatności",
-            "body": "Przeglądarka Səfər oparta jest na silniku Mozilla GeckoView i zapewnia wzmocnioną ochronę przed śledzeniem (ETP), tryb tylko HTTPS, Global Privacy Control (GPC), natychmiastowe czyszczenie sesji oraz lokalny szyfrowany sejf biometryczny."
+            "heading": "2. Silnik i główne funkcje",
+            "body": "Przeglądarka Səfər oparta jest na silniku Mozilla GeckoView i zapewnia ochronę przed śledzeniem (ETP Strict), Total Cookie Protection, ochronę przed śledzeniem przekierowań, usuwanie parametrów śledzących, ochronę przed fingerprintingiem, maskowanie lokalnego IP WebRTC, tryb tylko HTTPS, Global Privacy Control (GPC), opcjonalne DNS-over-HTTPS (Cloudflare, Quad9), Safe Browsing, tłumaczenie na urządzeniu, czyszczenie sesji (Spal sesję, Wyczyść przy wyjściu i dla witryny), odtwarzanie multimediów w tle, instalację PWA, lokalny szyfrowany sejf biometryczny i usługę Android Autofill."
           },
           {
             "heading": "3. Odpowiedzialność użytkownika",
-            "body": "Użytkownik zobowiązuje się korzystać z Aplikacji zgodnie z obowiązującym prawem i ponosi wyłączną odpowiedzialność za odwiedzane witryny, pobierane pliki, instalowane dodatki Firefox (.xpi) oraz uruchamiane skrypty UserScript."
+            "body": "Użytkownik ponosi wyłączną odpowiedzialność za odwiedzane witryny, pobierane pliki, dodatki Firefox (.xpi, w tym z Mozilla Add-ons na addons.mozilla.org), skrypty UserScript, subskrypcje filtrów oraz importowane pliki CSV/JSON."
           },
           {
-            "heading": "4. Usługi podmiotów trzecich",
-            "body": "Wybrane wyszukiwarki (DuckDuckGo, Google, Bing, Yahoo, Yandex, Brave Search, Startpage), zewnętrzne strony internetowe i rozszerzenia podlegają własnym regulaminom i politykom prywatności."
+            "heading": "4. Usługi podmiotów trzecich, wiadomości i reklamy",
+            "body": "Wybrane wyszukiwarki (DuckDuckGo, Google, Bing, Yahoo, Yandex, Brave Search, Startpage), zewnętrzne strony, Mozilla Add-ons (addons.mozilla.org) i rozszerzenia podlegają własnym regulaminom. Nagłówki w opcjonalnym kanale wiadomości należą do wydawców RSS/Atom. Gdy kanał jest włączony na standardowych kartach, mogą być wyświetlane niespersonalizowane reklamy natywne (npa=1) Google AdMob ze zgodą UMP; reklamy nigdy nie pojawiają się w trybie incognito ani przy wyłączonym kanale."
           },
           {
-            "heading": "5. Oprogramowanie open source",
-            "body": "Səfər wykorzystuje komponenty open source, w tym Mozilla GeckoView (MPL-2.0) oraz biblioteki Android Jetpack. Pełne informacje o licencjach znajdują się w sekcji Licencje open source."
+            "heading": "5. Licencja aplikacji i prawa własności",
+            "body": "O ile odrębna licencja open source nie stanowi inaczej, oryginalny kod źródłowy, interfejs, wygląd, nazwa i logo Səfər należą do twórcy (wszelkie prawa zastrzeżone). Użytkownik otrzymuje ograniczoną, odwołalną, niewyłączną licencję do użytku osobistego i niekomercyjnego."
           },
           {
-            "heading": "6. Wyłączenie gwarancji",
-            "body": "Aplikacja jest dostarczana „TAK JAK JEST”, bez jakichkolwiek gwarancji w maksymalnym zakresie dopuszczalnym przez prawo."
+            "heading": "6. Oprogramowanie open source i SDK podmiotów trzecich",
+            "body": "Səfər wykorzystuje Mozilla GeckoView (MPL-2.0), Android Jetpack/Compose, Room, DataStore, OkHttp, Coil i AboutLibraries oraz Google Play Services Ads (AdMob) i Google User Messaging Platform (UMP). Pełne informacje znajdują się w sekcji Licencje open source (AboutLibraries), a licencje open source (MPL-2.0, Apache-2.0 itp.) mają pierwszeństwo dla odpowiednich komponentów."
           },
           {
-            "heading": "7. Zmiany warunków",
-            "body": "Warunki korzystania mogą być aktualizowane wraz z kolejnymi wydaniami Aplikacji. Dalsze korzystanie oznacza akceptację zaktualizowanych warunków."
+            "heading": "7. Wyłączenie gwarancji",
+            "body": "Aplikacja jest dostarczana „TAK JAK JEST” i „W MIARĘ DOSTĘPNOŚCI”, bez jakichkolwiek gwarancji w maksymalnym zakresie dopuszczalnym przez prawo, bez odpowiedzialności za ciągłość działania, witryny zewnętrzne, rozszerzenia, filtry, kanały RSS, sieci reklamowe ani szkody pośrednie."
+          },
+          {
+            "heading": "8. Zmiany warunków",
+            "body": "Warunki mogą być aktualizowane wraz z kolejnymi wydaniami Aplikacji. Dalsze korzystanie oznacza akceptację zmian."
           }
         ]
       },
       "privacy": {
         "title": "Polityka prywatności",
-        "lastUpdated": "Ostatnia aktualizacja: 15 grudnia 2026",
-        "summary": "Przeglądarka Səfər nie zbiera telemetrii i nie wysyła historii ani haseł na zewnętrzne serwery.",
+        "lastUpdated": "Ostatnia aktualizacja: 26 grudnia 2026",
+        "summary": "Przeglądarka Səfər nie wysyła historii ani haseł na serwery twórcy. Połączenia sieciowe i reklamy opisano poniżej.",
         "sections": [
           {
-            "heading": "1. Brak telemetrii i gromadzenia danych",
-            "body": "Przeglądarka Səfər nie gromadzi, nie przechowuje ani nie sprzedaje historii przeglądania, odwiedzanych adresów URL, zapytań ani statystyk użycia na serwerach twórcy."
+            "heading": "1. Brak telemetrii twórcy",
+            "body": "Przeglądarka Səfər nie gromadzi, nie przechowuje, nie sprzedaje ani nie wysyła historii, odwiedzanych adresów URL, zapytań, zakładek ani statystyk użycia na serwery kontrolowane przez twórcę."
           },
           {
-            "heading": "2. Przechowywanie lokalne na urządzeniu",
-            "body": "Ustawienia (DataStore), historia przeglądania, uprawnienia witryn, skróty i skrypty UserScript są zapisywane wyłącznie lokalnie na Twoim urządzeniu i można je usunąć w dowolnym momencie."
+            "heading": "2. Przechowywanie lokalne, czyszczenie i kopie zapasowe",
+            "body": "Ustawienia (DataStore), historia, pobrania, uprawnienia witryn, skrypty UserScript i PWA są zapisywane lokalnie w bazie Room (safer_vault_browser.db). Kopie zapasowe w chmurze Android są wyłączone (allowBackup=false). Dane można usunąć w dowolnym momencie przez Spal sesję, Wyczyść historię, Wyczyść przy wyjściu lub czyszczenie dla witryny (clearDataFromHost)."
           },
           {
             "heading": "3. Tryb incognito i FLAG_SECURE",
-            "body": "Karty incognito nie zapisują historii, izolują pliki cookie i aktywują flagę FLAG_SECURE chroniącą przed zrzutami i nagrywaniem ekranu."
+            "body": "Karty incognito nie zapisują historii, izolują pliki cookie, nie ładują ani nie wyświetlają kanału wiadomości ani reklam AdMob, wykluczają historię z lokalnych podpowiedzi i aktywują flagę FLAG_SECURE chroniącą przed zrzutami i nagrywaniem ekranu."
           },
           {
-            "heading": "4. Biometryczny sejf haseł",
-            "body": "Zapisane dane logowania są szyfrowane lokalnie przy użyciu Android Keystore i AES-256-GCM, odszyfrowywane wyłącznie po uwierzytelnieniu biometrycznym i nigdy nie opuszczają urządzenia."
+            "heading": "4. Biometryczny sejf haseł i Autofill",
+            "body": "Dane logowania są szyfrowane lokalnie przez Android Keystore i AES-256-GCM (unikalny losowy IV na pole). Opcjonalne lokalne hasło główne i klucz odzyskiwania są haszowane lokalnie przez PBKDF2WithHmacSHA256 (100 000 iteracji), a opcjonalny e-mail pozostaje wyłącznie na urządzeniu. Odszyfrowanie następuje lokalnie po uwierzytelnieniu biometrycznym, PIN-em lub lokalnym hasłem głównym. Autofill i import CSV/JSON działają lokalnie."
           },
           {
-            "heading": "5. Połączenia sieciowe",
-            "body": "Zapytania i opcjonalne podpowiedzi wyszukiwania są wysyłane wyłącznie do wybranej wyszukiwarki. Sprawdzanie aktualizacji odpytuje jedynie publiczne API GitHub Releases (SabirliUgur/Safer-Browser-App)."
+            "heading": "5. Kanał wiadomości i SDK reklam (AdMob & UMP)",
+            "body": "Wyłącznie gdy kanał wiadomości jest aktywny na standardowych kartach, urządzenie pobiera kanały RSS/Atom przez HTTPS bez plików cookie (CookieJar.NO_COOKIES). Reklamy natywne wykorzystują Google AdMob (npa=1, niespersonalizowane) i Google UMP z opóźnioną inicjalizacją (DELAY_APP_MEASUREMENT_INIT=true) po sprawdzeniu zgody. Wyłączenie kanału w Ustawieniach zatrzymuje zarówno żądania RSS, jak i AdMob. Google może przetwarzać dane techniczne (IP, urządzenie, interakcje) zgodnie ze swoją polityką. Opcje prywatności są dostępne w ustawieniach strony głównej tam, gdzie to wymagane."
           },
           {
-            "heading": "6. Uprawnienia urządzenia",
-            "body": "Dostęp do aparatu, mikrofonu i lokalizacji jest stosowany wyłącznie na żądanie witryn zgodnie z ustawieniami w Centrum bezpieczeństwa."
+            "heading": "6. DoH, Safe Browsing, listy filtrów i dodatki",
+            "body": "Gdy DoH jest włączone (domyślnie wyłączone), zapytania DNS trafiają w formie zaszyfrowanej do Cloudflare lub Quad9; tryb ścisły używa punktów IP (1.1.1.1 / 9.9.9.9) bez zwykłego DNS. Safe Browsing sprawdza listy złośliwego oprogramowania, phishingu i niechcianych witryn w GeckoView. Zewnętrzne listy HTTPS są pobierane z ochroną SSRF/przekierowań i limitem 5 MB oraz zapisywane lokalnie. Instalacja dodatków Firefox (.xpi) łączy się z addons.mozilla.org lub podanym adresem HTTPS .xpi po wyraźnym potwierdzeniu i z wyłączonym zbieraniem danych technicznych."
+          },
+          {
+            "heading": "7. Tłumaczenie na urządzeniu",
+            "body": "Tłumaczenie działa w wbudowanym silniku GeckoView. Modele językowe są pobierane lokalnie bez zewnętrznych serwerów proxy."
+          },
+          {
+            "heading": "8. Wyszukiwarki, podpowiedzi i aktualizacje",
+            "body": "Zapytania trafiają wyłącznie do wybranej wyszukiwarki. Gdy włączone są opcjonalne zdalne podpowiedzi (można je wyłączyć w Ustawieniach), zapytania trafiają do wybranej wyszukiwarki z rezerwą na DuckDuckGo (lub Google, jeśli wybrano DuckDuckGo). Sprawdzanie aktualizacji odpytuje wyłącznie publiczne API GitHub Releases (SabirliUgur/Safer-Browser-App)."
+          },
+          {
+            "heading": "9. Uprawnienia urządzenia",
+            "body": "Aparat, mikrofon i lokalizacja są żądane tylko na prośbę witryny zgodnie z decyzjami dla witryny (Raz / Zawsze / Blokuj) w Centrum bezpieczeństwa. Biometria chroni sejf; usługi multimedialne/powiadomienia obsługują odtwarzanie w tle; skróty służą PWA; REQUEST_INSTALL_PACKAGES dotyczy wyłącznie plików APK uruchamianych przez użytkownika."
           }
         ]
       }
@@ -549,67 +677,83 @@
     "ru": {
       "tos": {
         "title": "Условия использования",
-        "lastUpdated": "Последнее обновление: 15 декабря 2026",
-        "summary": "Используя браузер Səfər, вы соглашаетесь со следующими условиями.",
+        "lastUpdated": "Последнее обновление: 26 декабря 2026",
+        "summary": "Используя браузер Səfər (v0.1.5.0 и новее), вы соглашаетесь со следующими условиями использования и лицензии.",
         "sections": [
           {
             "heading": "1. Принятие условий",
-            "body": "Устанавливая или используя браузер Səfər («Приложение»), вы соглашаетесь с настоящими Условиями использования и Политикой конфиденциальности. Если вы не согласны с ними, прекратите использование Приложения."
+            "body": "Устанавливая или используя браузер Səfər («Приложение»), вы соглашаетесь с настоящими Условиями использования, Лицензионными условиями и Политикой конфиденциальности. Если вы не согласны, прекратите использование Приложения."
           },
           {
-            "heading": "2. Приватный браузерный движок",
-            "body": "Браузер Səfər построен на движке Mozilla GeckoView и предоставляет усиленную защиту от отслеживания (ETP), режим «Только HTTPS», Global Privacy Control (GPC), мгновенную очистку сессии и локальный зашифрованный биометрический сейф паролей."
+            "heading": "2. Движок и основные функции",
+            "body": "Браузер Səfər построен на Mozilla GeckoView и предоставляет усиленную защиту от отслеживания (ETP Strict), Total Cookie Protection, защиту от отслеживания перенаправлений, очистку параметров запросов, защиту от цифрового отпечатка, маскировку локального IP WebRTC, режим «Только HTTPS», Global Privacy Control (GPC), опциональный DNS-over-HTTPS (Cloudflare, Quad9), Safe Browsing, перевод на устройстве, очистку сессии (Сжечь сессию, Очистка при выходе и по сайтам), фоновое воспроизведение медиа, установку PWA, локальный зашифрованный биометрический сейф паролей и службу Android Autofill."
           },
           {
             "heading": "3. Ответственность пользователя",
-            "body": "Вы обязуетесь использовать Приложение только в законных целях и несёте полную ответственность за посещаемые сайты, загружаемые файлы, устанавливаемые дополнения Firefox (.xpi) и пользовательские скрипты UserScript."
+            "body": "Вы несёте полную ответственность за посещаемые сайты, загружаемые файлы, дополнения Firefox (.xpi, включая Mozilla Add-ons на addons.mozilla.org), пользовательские скрипты UserScript, подписки на списки фильтров и импортируемые файлы CSV/JSON."
           },
           {
-            "heading": "4. Сторонние сервисы",
-            "body": "Выбранные поисковые системы (DuckDuckGo, Google, Bing, Yahoo, Yandex, Brave Search, Startpage), внешние сайты и сторонние расширения действуют по собственным правилам и политикам конфиденциальности."
+            "heading": "4. Сторонние сервисы, новости и реклама",
+            "body": "Выбранные поисковые системы (DuckDuckGo, Google, Bing, Yahoo, Yandex, Brave Search, Startpage), внешние сайты, Mozilla Add-ons (addons.mozilla.org) и расширения действуют по собственным правилам. Материалы в опциональной ленте новостей принадлежат соответствующим RSS/Atom-издателям. При включённой ленте на обычных вкладках могут показываться неперсонализированные нативные объявления (npa=1) Google AdMob с согласием UMP; в режиме инкогнито или при отключённой ленте реклама не показывается."
           },
           {
-            "heading": "5. Открытое программное обеспечение",
-            "body": "Səfər использует компоненты с открытым исходным кодом, включая Mozilla GeckoView (MPL-2.0) и библиотеки Android Jetpack. Полные лицензионные уведомления доступны в разделе «Лицензии открытого ПО»."
+            "heading": "5. Лицензия на приложение и права",
+            "body": "Если отдельным файлом лицензии с открытым исходным кодом не указано иное, исходный код, интерфейс, дизайн, название и логотип Səfər принадлежат разработчику (все права защищены). Вам предоставляется ограниченная, отзывная, неисключительная лицензия для личного некоммерческого использования. Несанкционированное распространение, перепродажа или коммерческое изменение запрещены, если иное не разрешено законом или открытыми лицензиями."
           },
           {
-            "heading": "6. Отказ от гарантий",
-            "body": "Приложение предоставляется «КАК ЕСТЬ» без каких-либо гарантий в максимальной степени, допустимой применимым законодательством."
+            "heading": "6. Открытое ПО и сторонние SDK",
+            "body": "Səfər использует библиотеки с открытым исходным кодом: Mozilla GeckoView (MPL-2.0), Android Jetpack/Compose, Room, DataStore, OkHttp, Coil и AboutLibraries, а также сторонние SDK Google Play Services Ads (AdMob) и Google User Messaging Platform (UMP). Полные лицензионные тексты доступны в разделе «Лицензии открытого ПО» (AboutLibraries), а открытые лицензии (MPL-2.0, Apache-2.0 и др.) имеют приоритет для соответствующих компонентов."
           },
           {
-            "heading": "7. Изменение условий",
+            "heading": "7. Отказ от гарантий",
+            "body": "Приложение предоставляется «КАК ЕСТЬ» и «ПО МЕРЕ ДОСТУПНОСТИ» без каких-либо гарантий в максимальной степени, допустимой применимым законодательством, без ответственности за бесперебойную работу, сторонние сайты, расширения, фильтры, RSS, рекламные сети или косвенные убытки."
+          },
+          {
+            "heading": "8. Изменение условий",
             "body": "Настоящие условия могут обновляться с выходом новых версий Приложения. Продолжение использования означает согласие с обновлёнными условиями."
           }
         ]
       },
       "privacy": {
         "title": "Политика конфиденциальности",
-        "lastUpdated": "Последнее обновление: 15 декабря 2026",
-        "summary": "Браузер Səfər не собирает телеметрию и не передаёт вашу историю или пароли на внешние серверы.",
+        "lastUpdated": "Последнее обновление: 26 декабря 2026",
+        "summary": "Браузер Səfər не передаёт историю или пароли на серверы разработчика. Сетевые запросы и реклама раскрываются ниже.",
         "sections": [
           {
-            "heading": "1. Нулевая телеметрия и отсутствие сбора данных",
-            "body": "Браузер Səfər не собирает, не хранит и не продаёт историю просмотров, посещённые адреса, поисковые запросы и статистику использования на серверах разработчика."
+            "heading": "1. Нулевая телеметрия разработчика",
+            "body": "Браузер Səfər не собирает, не хранит, не продаёт и не передаёт историю просмотров, посещённые адреса, поисковые запросы, закладки и статистику использования на серверы разработчика."
           },
           {
-            "heading": "2. Локальное хранение на устройстве",
-            "body": "Настройки (DataStore), история просмотров, разрешения сайтов, быстрые закладки и UserScript хранятся исключительно локально на вашем устройстве и могут быть полностью удалены в любой момент."
+            "heading": "2. Локальное хранение, очистка и резервное копирование",
+            "body": "Настройки (DataStore), история, загрузки, разрешения сайтов, UserScript и PWA хранятся локально в базе Room (safer_vault_browser.db). Облачное резервное копирование Android отключено (allowBackup=false). Данные можно удалить в любой момент через «Сжечь сессию», «Очистить историю», «Очищать при выходе» или очистку по сайту (clearDataFromHost)."
           },
           {
             "heading": "3. Режим инкогнито и FLAG_SECURE",
-            "body": "Вкладки инкогнито не сохраняют историю, изолируют сторонние куки и включают системную защиту FLAG_SECURE от снимков и записи экрана."
+            "body": "Вкладки инкогнито не сохраняют историю, изолируют куки, не загружают и не показывают ленту новостей и рекламу AdMob, исключают историю из локальных подсказок и включают системную защиту FLAG_SECURE от снимков и записи экрана."
           },
           {
-            "heading": "4. Биометрический сейф паролей",
-            "body": "Сохранённые учётные данные шифруются локально с помощью Android Keystore и AES-256-GCM, расшифровываются только после биометрической проверки и никогда не покидают устройство."
+            "heading": "4. Биометрический сейф и Autofill",
+            "body": "Учётные данные шифруются локально с помощью Android Keystore и AES-256-GCM (уникальный случайный IV для каждого поля). Опциональный локальный мастер-пароль и ключ восстановления хешируются локально через PBKDF2WithHmacSHA256 (100 000 итераций), а опциональный email хранится только на устройстве. Расшифровка происходит локально после биометрической проверки, PIN-кода или локального мастер-пароля. Autofill и импорт CSV/JSON работают локально."
           },
           {
-            "heading": "5. Сетевые запросы",
-            "body": "Поисковые запросы и необязательные подсказки отправляются только выбранной вами поисковой системе. При проверке обновлений приложение обращается только к публичному API GitHub Releases (SabirliUgur/Safer-Browser-App)."
+            "heading": "5. Лента новостей и рекламные SDK (AdMob & UMP)",
+            "body": "Только при включённой ленте новостей на обычных вкладках устройство запрашивает RSS/Atom-потоки напрямую по HTTPS без куки (CookieJar.NO_COOKIES). Нативные объявления используют Google AdMob (npa=1, неперсонализированные) и Google UMP с отложенной инициализацией (DELAY_APP_MEASUREMENT_INIT=true) после проверки согласия. Отключение ленты в Настройках останавливает как RSS-запросы, так и загрузку AdMob. Google может обрабатывать технические данные (IP, устройство, взаимодействия) согласно своей политике. Настройки конфиденциальности доступны в параметрах главной страницы при необходимости."
           },
           {
-            "heading": "6. Разрешения устройства",
-            "body": "Доступ к камере, микрофону и геолокации предоставляется только по запросу сайтов и согласно вашим настройкам в Центре безопасности."
+            "heading": "6. DoH, Safe Browsing, списки фильтров и дополнения",
+            "body": "При включённом DoH (отключён по умолчанию) DNS-запросы шифруются и отправляются в Cloudflare или Quad9; строгий режим использует IP-адреса (1.1.1.1 / 9.9.9.9) без обычного DNS. Safe Browsing проверяет списки вредоносных, фишинговых и нежелательных сайтов в GeckoView. Внешние HTTPS-списки фильтров загружаются с защитой SSRF/редиректов и лимитом 5 МБ и хранятся локально. Установка дополнений Firefox (.xpi) обращается к addons.mozilla.org или указанным HTTPS .xpi-адресам после явного запроса разрешений и с отключённым сбором технических данных."
+          },
+          {
+            "heading": "7. Перевод на устройстве",
+            "body": "Перевод страниц выполняется встроенным движком GeckoView. Языковые модели загружаются локально без отправки страниц на внешние прокси."
+          },
+          {
+            "heading": "8. Поисковые системы, подсказки и обновления",
+            "body": "Поисковые запросы отправляются только выбранной системе. При включённых удалённых подсказках (отключаются в Настройках) запросы идут к выбранной системе с резервом на DuckDuckGo (или Google, если выбран DuckDuckGo). Проверка обновлений обращается только к публичному API GitHub Releases (SabirliUgur/Safer-Browser-App)."
+          },
+          {
+            "heading": "9. Разрешения устройства",
+            "body": "Доступ к камере, микрофону и геолокации запрашивается только по требованию сайта в соответствии с вашими решениями (Один раз / Всегда / Блокировать) в Центре безопасности. Биометрия защищает сейф; фоновые службы и уведомления обеспечивают управление медиа; ярлыки используются для PWA; REQUEST_INSTALL_PACKAGES — только для APK по инициативе пользователя."
           }
         ]
       }
