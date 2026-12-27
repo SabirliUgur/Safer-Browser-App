@@ -2,6 +2,14 @@
 
 Səfər Browser buraxılış tarixçəsi.
 
+## [v0.1.7.0] - 2026-12-28
+- Alt panel jestləri, sayt üzrə qaranlıq rejim istisnası, Klassik/Yeni qaranlıq rejim seçimi, canlı status göstəricisi, deklarativ OTA adapter yeniləməsi və SHA-256 bütövlük yoxlanışlı daxili endirmə meneceri
+
+  Ünvan sətrini sola/sağa sürüşdürməklə qonşu vərəqlərə sürətli keçid və yuxarı sürüşdürməklə Vərəqlər Şəbəkəsini açmaq əlavə edildi.
+  Ünvan sətri qalxan menyusunda aktiv sayt üçün Ağıllı Qaranlıq Rejim açarı və canlı rejim statusu (`native` / `fallback` / `classic`) göstərilir.
+  Veb qaranlıq rejim Ayarlarda `Klassik` və `Yeni` (saytın öz qaranlıq rejimini üstün tutan, gündüz rejimində avtomatik qayıdan və gündəlik avtomatik OTA adapter yeniləməsi olan) olaraq iki üsula ayrıldı.
+  Daxili Endirmə Menecerinə axtarış, kateqoriya filtrləri, endirməni ləğv etmə/yenidən cəhd və diskdəki faylı canlı yoxlayan SHA-256 bütövlük doğrulaması əlavə edildi.
+
 ## [v0.1.6.5] - 2026-12-27
 - Yeni ünvan sətri dizaynı, avtomatik PWA aşkarlanması və keçid düyməsi, yerli proqram açma ikonu, zoom vərəq animasiyaları
 
