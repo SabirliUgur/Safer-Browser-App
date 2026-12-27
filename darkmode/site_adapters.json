@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "version": "1.0.0",
+  "updatedAt": "2026-12-28",
+  "adapters": [
+    {
+      "id": "yt_pref_theme",
+      "domains": ["youtube.com", "m.youtube.com"],
+      "cookieParam": {
+        "cookieName": "PREF",
+        "paramKey": "f6",
+        "darkValue": "400",
+        "lightValue": "40000"
+      }
+    },
+    {
+      "id": "wiki_skin_theme",
+      "domains": ["wikipedia.org", "wiktionary.org", "wikiquote.org"],
+      "htmlClass": {
+        "darkClass": "skin-theme-clientpref-night",
+        "lightClass": "skin-theme-clientpref-day"
+      }
+    },
+    {
+      "id": "gh_color_mode",
+      "domains": ["github.com"],
+      "htmlAttr": {
+        "attr": "data-color-mode",
+        "darkValue": "dark",
+        "lightValue": "light"
+      }
+    }
+  ]
+}
