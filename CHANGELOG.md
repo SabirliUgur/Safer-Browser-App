@@ -2,6 +2,13 @@
 
 Səfər Browser buraxılış tarixçəsi.
 
+## [v0.1.6.5] - 2026-12-27
+- Yeni ünvan sətri dizaynı, avtomatik PWA aşkarlanması və keçid düyməsi, yerli proqram açma ikonu, zoom vərəq animasiyaları
+
+  - **Ünvan sətri yenidən dizaynı:** Baxış rejimində əlfəcin ulduzu, təhlükəsizlik kilid işarəsi, mərkəzdə yalnız sadə domen və yeniləmə düyməsi; domenə toxunduqda tam URL avtomatik seçilir, axtarış mühərriki seçicisi, kopyalama və təmizləmə düymələri açılır.
+  - **PWA və yerli proqram inteqrasiyası:** HTTPS saytlarda avtomatik manifest aşkarlanması (`↓`), minimalist təsdiq dialoqu, yalnız sistem təsdiqindən sonra yadda saxlama, quraşdırılmış PWA saytlarında ünvan sətrində `→]` keçid düyməsi, silmə təsdiqi + sistem qısa yolunun deaktiv edilməsi və quraşdırılmış yerli Android proqramlarının ikonu ilə birbaşa açılış.
+  - **Vərəqlər və animasiyalar:** Samsung Internet tərzində zoom vərəq keçid animasiyaları, canlı səhifə önizləmə şəkilləri, sağa-sola sürüşdürərək vərəq bağlama və alt vərəq düyməsinə basıb saxladıqda yeni normal/gizli vərəq açılışı.
+
 ## [v0.1.6.0] - 2026-12-26
 - Sıfır-serverli .safervault fayl sinxronizasiyası, lokal Wi-Fi / QR P2P mübadiləsi, əlfəcinlər və şəffaf .xpi eklenti icazələri
 
